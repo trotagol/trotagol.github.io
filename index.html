@@ -113,7 +113,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:11px 6px;text-align:left
 @media (max-width:374px){.arco{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);padding:14px 8px 8px;gap:8px 4px}.arco button{font-size:14.500px;font-stretch:76%;padding:4px}.por{width:52px;margin-left:-26px}}
 @media (max-width:350px){.sg{font-size:15px}.bot{gap:4px}}
 @media (min-width:760px){:root{--nav:0px}nav{bottom:auto;top:0;left:auto;right:max(16px,calc(50vw - 320px));background:none;border:0;z-index:7;color:var(--kt)}nav .w{height:56px;gap:4px;padding:0}nav a{display:flex;align-items:center;padding:0 11px;font-size:15px;color:inherit;opacity:.86}nav svg{display:none}nav a[aria-current]{color:inherit;opacity:1}nav a[aria-current]::before{top:auto;bottom:8px;left:11px;right:11px;background:currentColor}body:has(.sin) nav{color:var(--tinta)}header .w,.esc .w,.marcador .w,.jb .w,.acta .w,.w{max-width:676px}header .racha{display:none}main{padding-bottom:60px}#hoja{margin:auto;border-radius:10px}.cromos{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media (prefers-reduced-motion:no-preference){.sg.u{animation:en .26s cubic-bezier(.2,.8,.3,1.1)}@keyframes en{from{transform:translateX(-16px);opacity:.2}}.barra i{transition:width .9s cubic-bezier(.2,.8,.2,1)}.ya .cr{animation:cr .4s cubic-bezier(.3,1.300,.5,1) both;animation-delay:calc(.5s + min(var(--i),8)*.09s)}@keyframes cr{from{transform:rotateY(90deg);opacity:0}}@keyframes gira{from{transform:rotateY(-160deg) scale(.7)}}.carga svg{animation:gi 1s linear infinite}@keyframes gi{to{rotate:360deg}}.tie{animation:ti .35s}@keyframes ti{25%{translate:-7px}50%{translate:6px}75%{translate:-4px}}.tiro .bal{animation:bal .42s cubic-bezier(.2,.7,.3,1) both}@keyframes bal{from{left:50%;bottom:-54px;scale:1}}.tiro .por{animation:por .42s cubic-bezier(.2,.7,.3,1) both}@keyframes por{from{left:50%;bottom:-2px;rotate:0deg}}.tiro .bien{animation:mos .1s .4s both}@keyframes mos{from{background:var(--sup);color:var(--tinta)}}}
+@media (prefers-reduced-motion:no-preference){.sg.u{animation:en .26s cubic-bezier(.2,.8,.3,1.1)}@keyframes en{from{transform:translateX(-16px);opacity:.2}}.barra i{transition:width .9s cubic-bezier(.2,.8,.2,1)}.ya .cr{animation:cr .4s cubic-bezier(.3,1.300,.5,1) both;animation-delay:calc(.5s + min(var(--i),8)*.09s)}@keyframes cr{from{transform:rotateY(90deg);opacity:0}}.carga svg{animation:gi 1s linear infinite}@keyframes gi{to{rotate:360deg}}.tie{animation:ti .35s}@keyframes ti{25%{translate:-7px}50%{translate:6px}75%{translate:-4px}}.tiro .bal{animation:bal .42s cubic-bezier(.2,.7,.3,1) both}@keyframes bal{from{left:50%;bottom:-54px;scale:1}}.tiro .por{animation:por .42s cubic-bezier(.2,.7,.3,1) both}@keyframes por{from{left:50%;bottom:-2px;rotate:0deg}}.tiro .bien{animation:mos .1s .4s both}@keyframes mos{from{background:var(--sup);color:var(--tinta)}}}
 @media (prefers-reduced-motion:reduce){#hoja{transition:none}.gc .cr{animation:none}}
 
 /* ==== el estadio ==== */
@@ -435,7 +435,7 @@ h1,h2,h3,.ju b,.am b,.x,.gran,.rotulo h1{word-spacing:.09em}
 .asf{position:absolute;inset:0;background-size:cover;background-position:50% 40%}
 /* el túnel de La Copa */
 .pd-tu{position:absolute;inset:0;z-index:7;overflow:hidden;background:#060a18;text-align:center;color:#fff;transition:opacity .35s,transform .35s}.pd-tu.va{opacity:0;transform:scale(1.300)}.pd-tu .fondo{top:0;height:100%;background-size:cover;background-position:50% 60%;animation:tun 4.800s cubic-bezier(.3,.1,.4,1) both}@keyframes tun{from{transform:scale(1);filter:brightness(.5)}to{transform:scale(1.550);filter:brightness(1.150)}}.pd-tu .ray{position:absolute;left:50%;top:30%;width:140vmax;height:140vmax;margin:-70vmax;border-radius:50%;background:repeating-conic-gradient(#ffe08a 0 6deg,#0000 6deg 18deg);-webkit-mask:radial-gradient(#000 4%,#0000 46%);mask:radial-gradient(#000 4%,#0000 46%);opacity:.2;animation:rueda 46s linear infinite}
-.pd-tu img{position:absolute;left:50%;top:calc(9vh + env(safe-area-inset-top));margin-left:-60px;filter:drop-shadow(0 14px 18px #000b);animation:dsub .7s .2s both}.pd-t1{position:absolute;left:14px;right:14px;top:calc(9vh + 158px + env(safe-area-inset-top));font-size:min(52px,calc((100vw - 32px)/(var(--n)*.690)));font-weight:900;font-stretch:124%;letter-spacing:-.03em;line-height:1;color:#ffcf1a;text-shadow:0 4px 0 #8a4d00,0 12px 26px #000c;animation:salta2 .5s .5s cubic-bezier(.2,1.500,.4,1) both}.pd-ma{position:absolute;left:0;right:0;bottom:15vh;display:flex;justify-content:center;gap:3vw}.pd-ma span{width:min(43vw,230px);animation:anda .52s ease-in-out infinite alternate,llega 3.800s cubic-bezier(.2,.6,.3,1) both}.pd-ma span+span{animation-delay:-.26s,0s}.pd-ma svg{display:block;filter:drop-shadow(0 18px 14px #000c)}@keyframes anda{from{translate:0 0;rotate:-1.200deg}to{translate:0 -9px;rotate:1.200deg}}@keyframes llega{from{scale:.45;opacity:.2}to{scale:1;opacity:1}}.pd-tu p{position:absolute;left:16px;right:16px;bottom:9.500vh;font-weight:800;font-size:17px;text-shadow:0 1px 6px #000}.pd-tu .txt{position:absolute;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));margin:auto;color:#fff;width:max-content}
+.pd-tu img{position:absolute;left:50%;top:calc(9vh + env(safe-area-inset-top));margin-left:-60px;filter:drop-shadow(0 14px 18px #000b);animation:dsub .7s .2s both}.pd-t1{position:absolute;left:14px;right:14px;top:calc(9vh + 158px + env(safe-area-inset-top));font-size:min(52px,calc((100vw - 32px)/(var(--n)*.690)));font-weight:900;font-stretch:124%;letter-spacing:-.03em;line-height:1;color:#ffcf1a;text-shadow:0 4px 0 #8a4d00,0 12px 26px #000c;animation:salta2 .5s .5s cubic-bezier(.2,1.500,.4,1) both}.pd-ma{position:absolute;left:0;right:0;bottom:15vh;display:flex;justify-content:center;gap:3vw}.pd-ma span{width:min(43vw,230px);animation:anda .52s ease-in-out infinite alternate,llega1 3.800s cubic-bezier(.2,.6,.3,1) both}.pd-ma span+span{animation-delay:-.26s,0s}.pd-ma svg{display:block;filter:drop-shadow(0 18px 14px #000c)}@keyframes anda{from{translate:0 0;rotate:-1.200deg}to{translate:0 -9px;rotate:1.200deg}}@keyframes llega1{from{scale:.45;opacity:.2}to{scale:1;opacity:1}}.pd-tu p{position:absolute;left:16px;right:16px;bottom:9.500vh;font-weight:800;font-size:17px;text-shadow:0 1px 6px #000}.pd-tu .txt{position:absolute;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));margin:auto;color:#fff;width:max-content}
 /* El Ascenso */
 .asc .asf{bottom:18%;background-position:50% 100%;-webkit-mask:linear-gradient(#000 72%,#0000);mask:linear-gradient(#000 72%,#0000)}.asc::before{content:"";position:absolute;left:0;right:0;top:0;height:calc(150*var(--u));background:linear-gradient(#070b1cd9,#070b1c00);z-index:1}.asc .rotulo h1 small{display:block;font-size:calc(15.500*var(--u));font-stretch:104%;letter-spacing:0;color:#fff;text-shadow:none;margin-top:calc(5*var(--u))}.asc .vs0{top:calc(272*var(--u))}.asc .vs0 b{text-shadow:0 1px 6px #000,0 0 3px #000}.asc .fza{margin:0 0 12px;padding:5px 0 6px}.asc .fza span{font-size:calc(36*var(--u))}.asc .fza i{font-size:15px}.asc .am{min-height:58px;padding-top:9px;padding-bottom:10px}
 .inf{padding-top:22px;padding-bottom:4px}.inf h2{font-size:21px;margin-bottom:11px}.inf0{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;align-items:center;padding:14px;border-radius:14px;background:var(--pz);box-shadow:var(--filo)}.inf0 svg{display:block;width:78px}.inf0 b{font-size:18px;font-weight:900;font-stretch:108%}.inf0 p{margin-top:3px;font-size:16px;line-height:1.35}
@@ -449,9 +449,9 @@ h1,h2,h3,.ju b,.am b,.x,.gran,.rotulo h1{word-spacing:.09em}
 .asc .vs0 .lgn{font-stretch:74%;font-size:calc(16*var(--u))}
 /* aciertos */
 .fst{position:fixed;inset:0;z-index:19;overflow:hidden;display:grid;align-content:center;justify-items:center;text-align:center;color:#fff;background:radial-gradient(80% 50% at 50% 42%,color-mix(in srgb,var(--fa) 58%,#0b361f),#071e12f2 80%);animation:entra .14s both;cursor:pointer}.fst.va{opacity:0;transition:opacity .2s}.fst.no{background:#070b1ceb}.fst .ray{position:absolute;left:50%;top:42%;width:160vmax;height:160vmax;margin:-80vmax;border-radius:50%;background:repeating-conic-gradient(#ffe9a8 0 6deg,#0000 6deg 18deg);-webkit-mask:radial-gradient(#000 4%,#0000 48%);mask:radial-gradient(#000 4%,#0000 48%);opacity:.5;animation:rueda 30s linear infinite}
-.fst-c{position:relative;width:min(66vw,38vh,300px);perspective:900px}.fst-c span{display:block;animation:vuel .62s cubic-bezier(.2,1.200,.4,1) both}.fst-c svg{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 18px #000a)}@keyframes vuel{from{transform:rotateY(-190deg) scale(.4);opacity:0}}.no .fst-c span{animation:cae0 .5s cubic-bezier(.4,0,.6,1.300) both;filter:grayscale(.85) brightness(.8)}@keyframes cae0{from{transform:translateY(-40px) rotate(6deg);opacity:0}}
+.fst-c{position:relative;width:min(66vw,38vh,300px);perspective:900px}.fst-c span{display:block;animation:vuel .62s cubic-bezier(.2,1.200,.4,1) both}.fst-c svg{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 18px #000a)}@keyframes vuel{from{transform:rotateY(-190deg) scale(.4);opacity:0}}.no .fst-c span{animation:cae7 .5s cubic-bezier(.4,0,.6,1.300) both;filter:grayscale(.85) brightness(.8)}@keyframes cae7{from{transform:translateY(-40px) rotate(6deg);opacity:0}}
 .fst-n{position:relative;margin-top:6px;padding:0 14px;font-weight:900;font-stretch:118%;letter-spacing:-.025em;line-height:1.04;font-size:min(46px,calc((100vw - 28px)/(var(--n)*.660)));text-shadow:0 3px 14px #000b;animation:dsub .3s .22s both}.fst strong{position:relative;margin-top:12px;font-size:74px;font-weight:900;font-stretch:122%;line-height:1;color:#ffcf1a;text-shadow:0 4px 0 #8a4d00,0 12px 26px #000b;animation:salta2 .45s .42s cubic-bezier(.2,1.600,.4,1) both}.fst em{position:relative;margin-top:10px;font-style:normal;font-weight:800;font-size:19px;animation:dsub .3s .6s both}.fst-p i{position:absolute;top:-16px;width:10px;height:16px;border-radius:2px;animation:fpap 1.200s linear both}@keyframes fpap{to{transform:translateY(108vh) rotate(720deg)}}
-.chi0{position:fixed;z-index:19;pointer-events:none}.chi0 i{position:absolute;width:9px;height:9px;margin:-4px;border-radius:50%;animation:chi 0.7s cubic-bezier(.1,.7,.3,1) both}@keyframes chi{from{transform:rotate(var(--a)) translateX(8px) scale(1.200)}to{transform:rotate(var(--a)) translateX(var(--l)) scale(0)}}.chi0 b{position:absolute;left:-90px;width:180px;bottom:20px;text-align:center;font-weight:900;font-stretch:116%;font-size:27px;line-height:1.05;color:#ffcf1a;text-shadow:0 2px 0 #7a4400,0 4px 14px #000c;animation:sube0 1.050s cubic-bezier(.2,.9,.3,1) both}.chi0 small{display:block;font-size:16px;color:#fff;text-shadow:0 1px 6px #000}@keyframes sube0{from{transform:translateY(18px) scale(.6);opacity:0}25%{transform:translateY(-6px) scale(1.080);opacity:1}70%{opacity:1}to{transform:translateY(-34px);opacity:0}}
+.chi0{position:fixed;z-index:19;pointer-events:none}.chi0 i{position:absolute;width:9px;height:9px;margin:-4px;border-radius:50%;animation:chi 0.7s cubic-bezier(.1,.7,.3,1) both}@keyframes chi{from{transform:rotate(var(--a)) translateX(8px) scale(1.200)}to{transform:rotate(var(--a)) translateX(var(--l)) scale(0)}}.chi0 b{position:absolute;left:-90px;width:180px;bottom:20px;text-align:center;font-weight:900;font-stretch:116%;font-size:27px;line-height:1.05;color:#ffcf1a;text-shadow:0 2px 0 #7a4400,0 4px 14px #000c;animation:sube9 1.050s cubic-bezier(.2,.9,.3,1) both}.chi0 small{display:block;font-size:16px;color:#fff;text-shadow:0 1px 6px #000}@keyframes sube9{from{transform:translateY(18px) scale(.6);opacity:0}25%{transform:translateY(-6px) scale(1.080);opacity:1}70%{opacity:1}to{transform:translateY(-34px);opacity:0}}
 .pop1{animation:pop1 .5s cubic-bezier(.2,1.600,.4,1)}@keyframes pop1{from{transform:scale(.7)}}.let .nu span{animation:volt .42s both}.let .nu span:nth-child(2){animation-delay:.15s}.let .nu span:nth-child(3){animation-delay:.3s}.let .nu span:nth-child(4){animation-delay:.45s}.let .nu span:nth-child(5){animation-delay:.6s}.let .nu span:nth-child(6){animation-delay:.75s}.let .nu span:nth-child(7){animation-delay:.9s}.let .nu span:nth-child(8){animation-delay:1.050s}.let .nu span:nth-child(n+9){animation-delay:1.200s}@keyframes volt{from{transform:rotateX(90deg)}60%{transform:rotateX(-14deg)}}
 .jbd{display:flex;align-items:center;gap:7px}.jbd #mu{width:38px;min-height:38px;padding:8px;border-radius:50%}.jbd #mu svg{display:block;width:100%}.jbd #mu[aria-pressed=false]{opacity:.6}
 .gan0{display:flex;flex-wrap:wrap;gap:9px 20px;margin-top:20px;font-size:16px;font-weight:600}.gan0 b{font-weight:900;font-size:20px;margin-left:5px}
@@ -545,7 +545,7 @@ body.tec1 main{padding-bottom:52vh}
 @media (prefers-reduced-motion:no-preference){.cap1 .mq{animation:asoma1 .8s cubic-bezier(.2,.9,.3,1.100) both}@keyframes asoma1{from{transform:translateY(60px) scale(.7);opacity:0}}.cap1 .ray,.sal0 .ray{animation:gr1 40s linear infinite}@keyframes gr1{to{rotate:360deg}}.lv0{animation:crece1 .5s cubic-bezier(.2,1.600,.4,1) both}.mq.grd{animation:flota1 6s ease-in-out infinite alternate}@keyframes flota1{to{transform:translateY(-7px)}}}
 .per{display:grid;place-items:center;grid-template-rows:minmax(0,1fr) auto;padding:calc(12px + env(safe-area-inset-top)) 14px calc(12px + env(safe-area-inset-bottom));background:radial-gradient(#4b3420,#1a100a)}.per-h{width:100%;height:100%;min-height:0;display:grid;place-items:center}.per canvas{display:block;width:min(100%,calc((100vh - 170px)*.729));height:auto;box-shadow:0 26px 50px #000b}.per-b{width:100%;max-width:440px;padding-top:12px;display:grid}@media (prefers-reduced-motion:no-preference){.per canvas{animation:rota1 1s cubic-bezier(.2,.7,.2,1) both}@keyframes rota1{from{transform:rotate(-1080deg) scale(.03)}to{transform:rotate(-1.500deg)}}}
 /* el club */
-.clu{position:relative;color:#fff;background:linear-gradient(#3d6fc4,#8fb8ee 62%,#c5dcf7);padding:calc(var(--c) + 4px) 0 6px;overflow:hidden}.clu-t{display:grid;grid-template-columns:64px minmax(0,1fr);gap:13px;align-items:center;position:relative;z-index:3}.clu-t h1{font-size:min(31px,calc((min(100vw,560px) - 117px)/(var(--n)*.610)));font-stretch:112%;letter-spacing:-.02em;line-height:1.05;white-space:nowrap;text-shadow:0 2px 6px #0d1730a6}.clu-t p{font-weight:700;font-size:17px;margin-top:4px;text-shadow:0 1px 4px #0d1730b3}.clu-t .bal0{width:21px;height:21px;vertical-align:-3px}.clu-m{position:relative;max-width:620px;margin:-22px auto 0}.clu-m canvas{display:block;width:108%;margin-left:-4%;height:auto}.clu-m button{position:absolute;padding:0;min-height:0;background:none;box-shadow:none;display:flex;align-items:flex-end;justify-content:center;pointer-events:auto}.clu-m span{flex:none;display:inline-flex;align-items:center;gap:6px;padding:4px 5px 4px 10px;border-radius:15px;background:#0a1024e0;color:#fff;font-size:13px;box-shadow:0 0 0 1.500px #ffffff80,0 5px 10px #0006;white-space:nowrap}.clu-m span b{font-weight:800;font-stretch:90%}.clu-m i{flex:none;white-space:nowrap;font-style:normal;min-width:21px;height:21px;border-radius:11px;padding:0 5px;display:grid;place-items:center;background:#ffcf1a;color:#0d1730;font-weight:900}.clu-m .eno i{background:#f47a2a;color:#fff}.clu-m em{font-style:normal}.clu-m .va0 span{background:#1c5fc0f0}.clu-o{position:relative;z-index:4;width:calc(100% - 36px);max-width:460px;margin:0 auto 14px}
+.clu{position:relative;color:#fff;background:linear-gradient(#3d6fc4,#8fb8ee 62%,#c5dcf7);padding:calc(var(--c) + 4px) 0 6px;overflow:hidden}.clu-t{display:grid;grid-template-columns:64px minmax(0,1fr);gap:13px;align-items:center;position:relative;z-index:3}.clu-t h1{font-size:min(31px,calc((min(100vw,560px) - 117px)/(var(--n)*.610)));font-stretch:112%;letter-spacing:-.02em;line-height:1.05;white-space:nowrap;text-shadow:0 2px 6px #0d1730a6}.clu-t p{font-weight:700;font-size:17px;margin-top:4px;text-shadow:0 1px 4px #0d1730b3}.clu-t .bal0{width:21px;height:21px;vertical-align:-3px;margin-right:6px}.clu-m{position:relative;max-width:620px;margin:-22px auto 0}.clu-m canvas{display:block;width:108%;margin-left:-4%;height:auto}.clu-m button{position:absolute;padding:0;min-height:0;background:none;box-shadow:none;display:flex;align-items:flex-end;justify-content:center;pointer-events:auto}.clu-m span{flex:none;display:inline-flex;align-items:center;gap:6px;padding:4px 5px 4px 10px;border-radius:15px;background:#0a1024e0;color:#fff;font-size:13px;box-shadow:0 0 0 1.500px #ffffff80,0 5px 10px #0006;white-space:nowrap}.clu-m span b{font-weight:800;font-stretch:90%}.clu-m i{flex:none;white-space:nowrap;font-style:normal;min-width:21px;height:21px;border-radius:11px;padding:0 5px;display:grid;place-items:center;background:#ffcf1a;color:#0d1730;font-weight:900}.clu-m .eno i{background:#f47a2a;color:#fff}.clu-m em{font-style:normal}.clu-m .va0 span{background:#1c5fc0f0}.clu-o{position:relative;z-index:4;width:calc(100% - 36px);max-width:460px;margin:0 auto 14px}
 .obs{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}.obs button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;width:100%;text-align:left;padding:13px 15px;border-radius:15px;background:var(--pz);box-shadow:var(--filo)}.obs b{font-weight:900;font-size:17.500px}.obs b small{font-weight:600;font-size:14px;color:var(--suave);margin-left:8px}.obs span{grid-column:1/-1;font-weight:500;font-size:15px;line-height:1.35;color:var(--suave)}.obs em{font-style:normal;font-weight:800;font-size:15px;white-space:nowrap}.obs .bal0{width:17px;height:17px;vertical-align:-3px;margin-right:3px}.obs .ti{font-style:normal;color:var(--rojo)}.ob0{margin-top:16px}.elg{outline:4px solid var(--amar);outline-offset:3px;border-radius:9px}
 /* las postales */
 .ptl{min-height:100vh;color:#fff;padding:calc(var(--c) + 8px) 0 30px;background:linear-gradient(#24130a80,#24130a26 30%,#24130a99),url(esc-mesa.webp) 50% 0/max(100%,560px) auto #2b160b}.ptl h1{font-size:34px;font-stretch:118%;letter-spacing:-.03em;text-shadow:0 2px 9px #000}.ptl h1+p{font-weight:600;font-size:16.500px;margin-top:6px;text-wrap:balance;text-shadow:0 1px 6px #000}.pos-n{display:grid;grid-template-columns:auto 1fr auto 1fr auto 1fr;gap:5px;align-items:center;margin-top:14px;padding:10px 12px;border-radius:13px;background:#0b0604b8;font-size:13px;font-weight:600;line-height:1.1}.pos-n b{font-size:23px;font-weight:900;color:#ffcf1a}.pos-n small{font-size:13px;color:#fff}.ptl ol{list-style:none;padding:0 18px;margin:20px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}.ptl li{transform:rotate(var(--g,0deg))}.ptl li button{display:block;width:100%;padding:0;background:none;box-shadow:none;color:#fff;text-align:center}.ptl li .pof{filter:drop-shadow(0 7px 8px #000a);border-radius:3px}.ptl .oro .pof{outline:3px solid #ffcf1a}.ptl li button span{display:block;margin-top:7px;font-size:14px;font-weight:700;text-shadow:0 1px 5px #000}.ptl li u{text-decoration:none;background:#d7261e;padding:3px 10px;border-radius:12px}.ptl .oro span{color:#ffcf1a}.ptl .fal{display:grid;place-items:center;aspect-ratio:3/2;border:2px dashed #ffffff73;border-radius:6px;padding:10px;text-align:center;font-size:14px;font-weight:600;line-height:1.25}.ptl .fal b{display:block;font-weight:900;font-size:16px}.ptl .l{color:#fff}
@@ -573,6 +573,32 @@ body.tec1 main{padding-bottom:52vh}
 .snd .hra select{width:auto;min-width:104px;min-height:46px;padding:8px 12px}#avp .txt{margin-top:4px}#hoja .snd{text-align:left}
 @media (max-width:350px){.icn{grid-template-columns:repeat(4,54px);gap:11px}.icn i,.icn img{width:54px;height:54px}}
 @media (max-width:424px){.tph .pre.pla2{flex-wrap:wrap}.tph .pre.pla2 .bals{flex-basis:100%}}
+/* jugadas nuevas: ¿quién soy?, la pared y la ráfaga */
+.pis0{list-style:none;margin:11px 0 0;padding:0;display:grid;gap:6px}.pis0 li{display:grid;grid-template-columns:27px minmax(0,1fr);gap:10px;align-items:center;min-height:39px;padding:5px 12px 5px 6px;border-radius:11px;background:#ffffff0d;font-weight:650;font-size:16.500px;line-height:1.2;transition:background .3s}.pis0 i{display:grid;place-items:center;width:27px;height:27px;border-radius:8px;font-style:normal;font-weight:900;font-size:14px;background:#ffffff14;color:#8d9cc6}.pis0 span{opacity:0;transform:translateX(-7px)}.pis0 .ve{background:#ffffff21;box-shadow:inset 0 0 0 1.500px #ffffff1f}.pis0 .ve i{background:#ffcf1a;color:#0d1730}.pis0 .ve span{opacity:1;transform:none;transition:opacity .3s,transform .3s}
+.f-soy .arco,.f-pared .arco{min-height:140px;margin-top:12px}.f-soy .arco button,.f-pared .arco button{min-height:52px}.f-soy .pd-j,.f-pared .pd-j{margin-top:10px}
+.prd{display:grid;grid-template-columns:minmax(0,1fr) 58px minmax(0,1fr);align-items:center;margin-top:10px;position:relative}.prd::before{content:"";position:absolute;left:24%;right:24%;top:37px;border-top:3px dashed #ffcf1a8c}.prd span{display:grid;justify-items:center;text-align:center;min-width:0;position:relative}.prd svg{width:66px;filter:drop-shadow(0 5px 7px #0007)}.prd b{font-size:15.500px;font-weight:850;line-height:1.1;margin-top:3px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.prd small{font-size:14.500px;font-weight:750;color:#ffcf1a;line-height:1.2;text-wrap:balance}.prd i{position:relative;display:grid;place-items:center;width:54px;height:54px;margin:-30px auto 0;border-radius:50%;font-style:normal;font-weight:900;font-size:29px;color:#0d1730;background:linear-gradient(#ffe45c,#ffbd0a);box-shadow:0 3px 0 #a86a00,0 0 0 5px #0d1636}
+.raf0{display:flex;justify-content:center;gap:9px;margin:9px 0 3px}.raf0 i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 2px #ffffff40}.raf0 svg{width:18px;height:18px;color:#fff}.raf0 .a{box-shadow:inset 0 0 0 3px #ffcf1a;background:#ffcf1a2e}.raf0 .g{background:#1fa85a;box-shadow:none}.raf0 .f{background:#d7261e;box-shadow:none}.raf .pd-pr{font-size:clamp(21px,6vw,25px)}
+.raf1{display:grid;justify-items:center;margin-top:8px}.raf1 svg{width:92px;filter:drop-shadow(0 7px 9px #0008)}.raf1 b{font-size:clamp(20px,5.800vw,24px);font-weight:900;font-stretch:106%;line-height:1.1;margin-top:3px;text-align:center}.rafb{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:13px}.rafb button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:66px;border-radius:16px;font-size:23px;color:#fff;box-shadow:inset 0 1px 0 #ffffff66,0 4px 0 #0006}.rafb .s{background:linear-gradient(#2fbf6c,#157a40)}.rafb .n{background:linear-gradient(#f0473c,#b41a11)}.rafb svg{width:25px;height:25px}.rafb b{font-weight:900}.rafb button:active:not(:disabled){transform:translateY(3px)}.raf.esp .rafb button:not(.ele):not(.bien){opacity:.26}.rafb .bien{outline:3px solid #fff;outline-offset:2px}
+.raf2{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:12px}.raf2 button{display:grid;justify-items:center;align-content:start;gap:5px;padding:12px 8px 13px;border-radius:17px;color:#fff;background:linear-gradient(#2c3e74,#18234a);box-shadow:inset 0 1px 0 #ffffff3d,0 4px 0 #03060f;min-height:148px}.raf2 svg{width:84px;filter:drop-shadow(0 6px 8px #0007)}.raf2 b{font-size:18px;font-weight:850;line-height:1.12;text-wrap:balance}.raf2 .bien{background:linear-gradient(#2fbf6c,#14733a)}.raf2 .fuera{background:linear-gradient(#f0473c,#b0170f)}.raf2 .ele:not(.bien):not(.fuera){outline:3px solid #ffcf1a}
+.pd-p{max-height:calc(100% - 92px - env(safe-area-inset-top));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.pd-p::-webkit-scrollbar{display:none}
+@media (max-height:700px){.pis0{gap:4px;margin-top:7px}.pis0 li{min-height:31px;padding:3px 9px 3px 4px;font-size:15px}.pis0 i{width:23px;height:23px}.f-soy .arco,.f-pared .arco{min-height:112px;padding:8px 9px 6px;gap:7px 5px}.f-soy .arco button,.f-pared .arco button{min-height:42px;font-size:15px}.f-soy .pd-j,.f-pared .pd-j{min-height:36px;padding:4px 16px;margin-top:7px}.raf1 svg{width:70px}.rafb button{min-height:56px}.raf2 button{min-height:126px}.raf2 svg{width:66px}.prd svg{width:54px}.prd::before{top:30px}}
+/* piernas, peticiones y el cofre del patrocinador */
+.pil{width:27px;height:16px;flex:none;vertical-align:-2px}.pil.p0{color:#ff7a68}.pil.p1{color:#ffb52e}.pil0{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:11px;padding:9px 13px;min-height:44px;border-radius:12px;background:#ffffff14;box-shadow:inset 0 0 0 1.500px #ffffff24;color:#fff;font-size:15px;font-weight:600;line-height:1.25;text-align:left}.pil0 b{font-weight:850}.pil1{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.pil1 li{display:flex;align-items:center;gap:7px;padding:7px 12px 7px 9px;border-radius:11px;background:color-mix(in srgb,var(--tinta) 8%,#0000);font-size:16px}.pil1 .p0,.alis .p0{color:var(--rojo)}.alis .p1{color:#d58a00}
+.hi-o{display:block;margin:9px auto 0;padding:9px 18px;min-height:44px;background:none;box-shadow:none;color:#dbe4fb;font-size:15.500px;font-weight:750;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff59}
+.campo .dt0{display:block;font-style:normal;font-size:max(10.500px,calc(11*var(--u)));font-weight:750;font-stretch:86%;color:#ffe07a;line-height:1.1;text-shadow:0 0 3px #06180d,0 1px 3px #06180d,0 0 6px #06180d;white-space:nowrap}.campo .pl1{position:absolute;left:-2%;top:3%;padding:2px 4px;border-radius:5px;background:#0d1730d9;line-height:0;text-decoration:none}.campo .pl1 .pil{width:19px;height:11px}.al-b>.pi1{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14.500px;margin-top:-7px;color:#d5e6d8}.al-2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.al-2>:only-child{grid-column:1/-1}.al-2>:not(:only-child){grid-template-columns:42px minmax(0,1fr);gap:8px;padding:8px 8px 8px 7px}.al-2>:not(:only-child) .mu{width:42px;height:42px}.al-2>:not(:only-child) .cof{width:48px;margin:-6px 0 -4px -3px}.al-2>:not(:only-child) b{font-size:15.500px;line-height:1.1}.al-2>:not(:only-child) small{font-size:13px;line-height:1.2;margin-top:2px}.al-2:empty{display:none}
+.alis button:disabled{opacity:.55}.alis s{text-decoration:none;font-weight:800;color:var(--ok)}
+.anf{margin-top:16px}.sala+.anf{padding-top:4px;padding-bottom:22px}.al0 .campo{padding-top:min(101%,566px)}.al0 .campo.condt{padding-top:min(110%,616px);margin-bottom:9px}.condt [data-pu="0"]{margin-top:11px}.anu{background:radial-gradient(90% 160% at 6% 50%,#a3217a,#5b1550 46%,#210f35)}.anu .cof{position:absolute;left:-5px;top:-3px;width:66px;filter:drop-shadow(0 7px 6px #000a)}.anu .tx small{color:#f3d3ec}.cof.c-anuncio::after{background:url(cofre-anuncio.webp) 0 0/400% 300% no-repeat}.cof.c-anuncio.ab::after{background-position:100% 100%}.t-anuncio{--tc:#ffb3e6;--td:#e0309c}.anu1 .cof{width:58px;margin:-6px 0 -4px}
+.tres.dos{grid-template-columns:repeat(2,minmax(0,150px));justify-content:center;text-align:center}.ed.e-0{background:#dfe6f5;color:#0d1730}.dorso.d0{color:#dfe8f7}
+.dbt{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:9px!important;font-size:15.500px;line-height:1.25}.dbt svg:not(.pil){width:20px;height:20px;flex:none}.dbt b{font-weight:850}
+.rev-g.l3{grid-template-columns:repeat(3,minmax(0,104px));justify-content:center}.rev-g.l4{grid-template-columns:repeat(4,minmax(0,92px));justify-content:center}
+.anc{position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;justify-content:flex-end;background:#070b1c;color:#fff;animation:entra .2s both;overflow:hidden}.anc.va{opacity:0;transition:opacity .2s}.anc-f{position:absolute;inset:0}.anc-f i{position:absolute;inset:-4%;background:50% 40%/cover no-repeat;animation:ancz 9s linear both}@keyframes ancz{from{transform:scale(1.02)}to{transform:scale(1.13)}}.anc-f::after{content:"";position:absolute;inset:0;background:linear-gradient(#060a1899,#060a1800 18%,#060a1800 34%,#060a18d9 66%,#060a18 88%)}.anc.pat{background:var(--pf)}.pat .anc-f::after{background:radial-gradient(90% 60% at 50% 34%,#ffffff2e,#fff0),linear-gradient(#0000 60%,#00000059)}
+.anc-t{position:absolute;left:18px;top:calc(18px + env(safe-area-inset-top));display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700}.anc-t b{padding:6px 10px;border-radius:7px;background:#fff;color:#0d1730;font-weight:850}.anc-t span{text-shadow:0 1px 4px #000c}.anc-x{position:absolute;right:14px;top:calc(12px + env(safe-area-inset-top));width:46px;height:46px;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center;color:#fff;background:#0a102499;box-shadow:inset 0 0 0 1.500px #ffffff4d}.anc-x svg{width:22px;height:22px}
+.anc-c{position:relative;z-index:1;padding:0 22px;max-width:560px;width:100%;margin:0 auto}.anc-m{position:absolute;right:6px;bottom:calc(100% - 26px);width:min(46vw,210px);z-index:-1}.anc-m .mu{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 18px #000a)}.anc-c h2{font-size:min(46px,calc(150vw/max(var(--n),8)));font-stretch:118%;letter-spacing:-.025em;line-height:1;text-wrap:balance;color:#ffcf1a}.pat .anc-c{color:var(--pl);text-align:center;margin:auto}.pat .anc-c h2{color:inherit}.anc-c p{margin-top:11px;font-weight:700;font-size:21px;line-height:1.25;text-wrap:balance}.anc-c small{display:block;margin-top:7px;font-size:16px;font-weight:600;color:#cfdaf6}.anc-c .l{display:inline-flex;align-items:center;margin-top:14px;padding:12px 20px;min-height:46px;border-radius:13px;font-weight:800;font-size:16px;color:#fff;background:#ffffff24;box-shadow:inset 0 0 0 1.500px #ffffff80;text-decoration:none}
+.anc-b{position:relative;width:100%;max-width:560px;margin:0 auto;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}.anc-l{display:block;height:5px;margin-bottom:14px;border-radius:3px;background:#ffffff33;overflow:hidden}.anc-l i{display:block;height:100%;width:0;background:#ffcf1a;border-radius:3px;transition:width .1s linear}.anc-b .am:disabled{opacity:1;color:#dbe4fb;background:#ffffff1f;box-shadow:inset 0 0 0 1.500px #ffffff33}.anc-b .am:disabled b{color:inherit}.anc.ya .anc-l{opacity:0}
+@media (max-height:640px){.anc-m{width:min(38vw,150px)}.anc-c p{font-size:18.500px}}
+.alis small .pil{display:inline-block;width:24px;height:14px;vertical-align:-2px}
+a.l:not(.fl0){display:inline-flex;align-items:center;justify-content:center}a.l.x{display:flex}
+@media (max-height:640px){.prt.dec:has(.pd-p.pre) .pd-x,.prt.dec:has(.pd-p.pre) .son{opacity:0;pointer-events:none;transition:opacity .2s}}
 
 </style>
 </head><body class="fuera">
@@ -621,7 +647,7 @@ const Api = (() => {
     if (NP) (x ? NP.set({ key: LS, value: JSON.stringify(x) }) : NP.remove({ key: LS })).catch(() => {
     });
   };
-  const TXT = { club_formato: "De 3 a 22 letras o números, sin símbolos raros.", club_no: "Ese nombre no se puede usar.", pancarta_no: "Con este jugador no hay pancartas.", obra_ya: "Ya hay una obra en marcha.", obra_division: "En esta división no se puede subir más.", ojeo_pronto: "El ojeador sigue de viaje.", sin_chivo: "Nico ya no suelta más nombres en este partido.", sin_premio: "Juega antes uno de los siete juegos de hoy: te da un partido.", sin_llaves: "Te falta una de las dos llaves.", final_manana: "Hoy ya has jugado la final. Mañana tienes otra oportunidad.", copa_hecha: "Ya has jugado La Copa de hoy. Mañana, más.", falta_exp: "Le falta experiencia. Juega partidos con él.", faltan_balones: "Te faltan balones. Se ganan jugando.", sin_partido: "Ese partido ya se ha cerrado.", otro_puesto: "Tiene que ser del mismo puesto.", sin_cofre: "No te queda ningún cofre por abrir.", copa_antes: "Juega antes algún juego de hoy: es el entrenamiento.", solo_dueno: "El escudo lo cambia quien creó el grupo.", apodo_formato: "El apodo lleva de 3 a 16 letras o números, sin espacios.", apodo_no: "Ese apodo no se puede usar.", apodo_usado: "Ese apodo ya está cogido.", correo_formato: "Revisa el correo.", correo_usado: "Ese correo ya tiene cuenta. Prueba a entrar.", clave_corta: "La contraseña necesita 8 caracteres o más.", acepta: "Tienes que aceptar las condiciones.", demasiados: "Demasiados intentos. Espera un rato.", credenciales: "Correo o contraseña incorrectos.", codigo_no: "No existe ningún grupo con ese código.", nombre_formato: "El nombre del grupo lleva de 2 a 30 caracteres.", repetido: "Eso ya lo has probado.", ocupada: "Esa casilla ya está resuelta.", otro_dia: "Ese reto ya se ha cerrado. Vuelve a Hoy.", sin_abrir: "Vuelve a abrir el juego.", no_vale: "Eso no vale aquí.", promesa_edad: "Para ser promesa tiene que haber nacido en 2003 o después.", red: "No hay conexión con el servidor. Inténtalo otra vez." };
+  const TXT = { club_formato: "De 3 a 22 letras o números, sin símbolos raros.", club_no: "Ese nombre no se puede usar.", pancarta_no: "Con este jugador no hay pancartas.", obra_ya: "Ya hay una obra en marcha.", obra_division: "En esta división no se puede subir más.", ojeo_pronto: "El ojeador sigue de viaje.", sin_chivo: "Nico ya no suelta más nombres en este partido.", fundido: "Ese jugador descansa este partido.", anuncio_tope: "Por hoy ya no quedan cofres del patrocinador. Mañana, tres más.", anuncio_pronto: "El anuncio no ha terminado. Prueba otra vez.", sin_premio: "Juega antes uno de los siete juegos de hoy: te da un partido.", sin_llaves: "Te falta una de las dos llaves.", final_manana: "Hoy ya has jugado la final. Mañana tienes otra oportunidad.", copa_hecha: "Ya has jugado La Copa de hoy. Mañana, más.", falta_exp: "Le falta experiencia. Juega partidos con él.", faltan_balones: "Te faltan balones. Se ganan jugando.", sin_partido: "Ese partido ya se ha cerrado.", otro_puesto: "Tiene que ser del mismo puesto.", sin_cofre: "No te queda ningún cofre por abrir.", copa_antes: "Juega antes algún juego de hoy: es el entrenamiento.", solo_dueno: "El escudo lo cambia quien creó el grupo.", apodo_formato: "El apodo lleva de 3 a 16 letras o números, sin espacios.", apodo_no: "Ese apodo no se puede usar.", apodo_usado: "Ese apodo ya está cogido.", correo_formato: "Revisa el correo.", correo_usado: "Ese correo ya tiene cuenta. Prueba a entrar.", clave_corta: "La contraseña necesita 8 caracteres o más.", acepta: "Tienes que aceptar las condiciones.", demasiados: "Demasiados intentos. Espera un rato.", credenciales: "Correo o contraseña incorrectos.", codigo_no: "No existe ningún grupo con ese código.", nombre_formato: "El nombre del grupo lleva de 2 a 30 caracteres.", repetido: "Eso ya lo has probado.", ocupada: "Esa casilla ya está resuelta.", otro_dia: "Ese reto ya se ha cerrado. Vuelve a Hoy.", sin_abrir: "Vuelve a abrir el juego.", no_vale: "Eso no vale aquí.", promesa_edad: "Para ser promesa tiene que haber nacido en 2003 o después.", red: "No hay conexión con el servidor. Inténtalo otra vez." };
   class Fallo extends Error {
     constructor(c) {
       super(TXT[c] || "Algo ha fallado. Inténtalo otra vez.");
@@ -1485,7 +1511,7 @@ async function postalCopa({ t, apodo, kit, camino, fin }) {
 }
 </script>
 <script>
-const NIVEL = { 1: "Clásico", 2: "Plata", 3: "Oro", 4: "Joya", 5: "Leyenda" }, EDI = { 1: "Brillante", 2: "Noche grande", 3: "Eterno" }, MASF = { 1: 5, 2: 9, 3: 14 };
+const NIVEL = { 1: "Clásico", 2: "Plata", 3: "Oro", 4: "Joya", 5: "Leyenda" }, EDI = { 0: "Normal", 1: "Brillante", 2: "Noche grande", 3: "Eterno" }, MASF = { 0: 0, 1: 5, 2: 9, 3: 14 };
 const SEL = Object.fromEntries(`ARG 7cc4ea fff 0d1730 rayas|BRA ffd21f 0b8a4b 0b7a42|URU 74b8e6 0d1730 0d1730|COL ffd21f 1f3c94 1f3c94|CHI d2202b 1f3c94 fff|ECU ffd21f 1f3c94 1f3c94 mangas|PER fff d2202b 0d1730 banda|PAR d2202b fff 0d1730 rayas|VEN 7a1230 ffd21f ffd21f|BOL 0b7a42 ffd21f fff|MEX 0c6b45 d2202b fff|USA fff 1b3f94 1b3f94|CAN d2202b fff fff|CRC d2202b 1b3f94 fff|PAN d2202b 1b3f94 fff mangas|JAM ffd21f 111318 0b7a42|HON 5aa9e6 fff fff|SLV 1c5fc0 fff fff|DOM 1b3f94 d2202b fff|TRI d2202b 111318 fff|CUW 1b3f94 ffd21f ffd21f|SUR fff 0b7a42 0b7a42|HAI 1b3f94 d2202b fff|ESP cf1f27 ffd21f ffd21f|POR a5182c 0c6b45 ffd21f|FRA 1b2f7a d2202b fff|ENG fff 13235b 13235b|SCO 13235b ffd21f fff|WAL c01526 0b7a42 fff|NIR 0b7a42 fff fff|IRL 0b7a42 f47a2a fff|GER fff 111318 111318|ITA 1c5fc0 fff fff|NED f47a2a 1b2f7a fff|BEL b8141f 111318 ffd21f|SUI d2202b fff fff|AUT d2202b 111318 fff|CRO fff d2202b 13235b damero|SRB c01526 1b3f94 fff|SVN fff 5aa9e6 0b7a42|SVK 1b3f94 fff fff|CZE d2202b 1b3f94 fff mangas|POL fff d2202b d2202b|HUN c01526 0b7a42 fff|ROU ffd21f c01526 1b3f94|BUL fff 0b7a42 0b7a42|GRE fff 1c5fc0 1c5fc0|TUR c01526 fff fff|UKR ffd21f 1c5fc0 1c5fc0|RUS b3251b fff fff|BLR c01526 0b7a42 fff|GEO fff c01526 c01526|ARM c01526 f47a2a fff|AZE 1c74d1 c01526 fff|KAZ 2aa3d8 ffd21f ffd21f|MDA 1b3f94 ffd21f ffd21f|ALB c01526 111318 111318|KOS 1b3f94 ffd21f ffd21f|MKD c01526 ffd21f ffd21f|MNE c01526 ffd21f ffd21f|BIH 1b3f94 ffd21f fff|CYP 1b5fc0 fff fff|DEN c8202b fff fff mangas|SWE ffd21f 1c5fc0 1c5fc0|NOR c01526 1b2f7a fff|FIN fff 1b3f94 1b3f94|ISL 1b3f94 c01526 fff|LUX c01526 5aa9e6 fff|FRO fff 1b3f94 1b3f94|EST 1c74d1 111318 fff|LVA 7a1230 fff fff|LTU ffd21f 0b7a42 0b7a42|ISR 1c5fc0 fff fff|MAR b8141f 0b7a42 fff|ALG fff 0b7a42 0b7a42|TUN fff c01526 c01526|EGY c01526 111318 fff|LBY 0c6b45 111318 fff|SEN fff 0b7a42 0b7a42|MLI ffd21f 0b7a42 0b7a42|CIV f47a2a 0b7a42 fff|GHA fff 111318 111318|NGA 0b8a4b fff fff|CMR 0b7a42 c01526 ffd21f|TOG ffd21f 0b7a42 0b7a42|BEN ffd21f 0b7a42 0b7a42|BFA 0b7a42 c01526 fff|GUI c01526 ffd21f ffd21f|EQG c01526 0b7a42 fff|GNB c01526 0b7a42 ffd21f|GAM c01526 1b3f94 fff|SLE 1c74d1 0b7a42 fff|GAB ffd21f 1c5fc0 1c5fc0|CGO c01526 ffd21f ffd21f|COD 1c74d1 c01526 ffd21f|ANG c01526 111318 ffd21f|ZAM 0b7a42 f47a2a fff|ZIM ffd21f 0b7a42 111318|MOZ c01526 111318 fff|RSA ffd21f 0b7a42 0b7a42|KEN c01526 111318 fff|TAN 1c74d1 ffd21f ffd21f|UGA ffd21f 111318 111318|BDI c01526 0b7a42 fff|CPV 1b3f94 c01526 fff|LBR c01526 1b3f94 fff|CTA 1b3f94 ffd21f fff|MTN 0b7a42 ffd21f ffd21f|MAD 0b7a42 c01526 fff|COM 0b7a42 fff fff|JPN 16255f fff fff|KOR d2202b 111318 111318|CHN c01526 ffd21f ffd21f|PRK c01526 1b3f94 fff|IRN fff c01526 0b7a42|IRQ 0b7a42 fff fff|KSA 0b7a42 fff fff|QAT 7a1230 fff fff|AUS ffd21f 0c6b45 0c6b45|NZL fff 111318 111318|IDN c01526 fff fff|PHI 1c5fc0 c01526 fff|SYR c01526 fff fff|UZB fff 1c74d1 1c74d1`.split("|").map((x) => {
   const [k, a, b, n, t] = x.split(" ");
   return [k, ["#" + a, "#" + b, "#" + n, t]];
@@ -1923,7 +1949,7 @@ const Son = (() => {
       }
     },
     sale(e) {
-      const N = { 1: [659, 988], 2: [523, 784, 1047, 1319], 3: [392, 523, 659, 784, 1047, 1319, 1568] }[e];
+      const N = { 1: [659, 988], 2: [523, 784, 1047, 1319], 3: [392, 523, 659, 784, 1047, 1319, 1568] }[e] || [587, 880];
       N.forEach((f, i) => {
         v.nota(f, i * (e === 3 ? 0.075 : 0.06), e === 3 ? 1.5 : 0.7, 0.24);
         if (e > 1) v.nota(f * 1.005, i * 0.07, 0.9, 0.08, "sawtooth");
@@ -1996,7 +2022,8 @@ const HC = [106.964, 27.0914, 450, 0, -22.5901, 758.128, 0, 0.060203], enCampo =
   return [(HC[0] * x + HC[1] * y + HC[2]) / w, (HC[3] * x + HC[4] * y + HC[5]) / w - z * 82, 1 / w];
 };
 const SITIOS = [[0, -4.95], [-2.3, -3.1], [-0.8, -3.5], [0.8, -3.5], [2.3, -3.1], [-1.6, -1.6], [0, -2], [1.6, -1.6], [-2, -0.5], [0, -0.25], [2, -0.5]];
-const DONDE = { 1: [0.2, 0.5], 2: [2.6, 2.7], 3: [0.7, 3.5], 4: [3.25, 5.1], 5: [0.9, 3.1], 6: [-0.6, -3.3], 7: [0, 1.9], 8: [0, -0.9], 9: [2.6, -2.9], 10: [0.3, -2.3], 11: [-0.8, -2.7], 12: [-1.1, -3.7], 13: [0.7, 4.1], 14: [3.3, 3.1], 15: [0.3, 4], 16: [0, 1.4], 17: [-3.2, -5], 18: [0.2, -1.9], 19: [-0.4, -2], 20: [0.5, -3.3] };
+const DONDE = { 1: [0.2, 0.5], 2: [2.6, 2.7], 3: [0.7, 3.5], 4: [3.25, 5.1], 5: [0.9, 3.1], 6: [-0.6, -3.3], 7: [0, 1.9], 8: [0, -0.9], 9: [2.6, -2.9], 10: [0.3, -2.3], 11: [-0.8, -2.7], 12: [-1.1, -3.7], 13: [0.7, 4.1], 14: [3.3, 3.1], 15: [0.3, 4], 16: [0, 1.4], 17: [-3.2, -5], 18: [0.2, -1.9], 19: [-0.4, -2], 20: [0.5, -3.3], 21: [2.7, 4], 22: [0.6, 2.6], 23: [0.4, 2], 24: [2.8, 4.8], 25: [-0.6, 1.6], 26: [1.2, 1.2], 27: [0.3, 3.3], 28: [-0.4, 3.2], 29: [-1.2, 0.8], 30: [1, 4.1], 31: [0.4, -0.2], 32: [2.7, 2.9], 33: [0.3, -3.4], 34: [-3.2, -3.6], 35: [0.2, -2.2], 36: [0.4, -4.1], 37: [-2.6, -2], 38: [-2.9, -3.6], 39: [0.6, -4], 40: [0.4, -2.9], 41: [-0.3, -3.9], 42: [2.4, -2] };
+const pista = (t) => /^p:/.test(t) ? `Soy de ${esc(PAIS[t.slice(2)] || t.slice(2))}.` : esc(t);
 const ESTILOS = { presion: ["Presión alta", "Aprietan muy arriba y dejan campo a la espalda."], cerrojo: ["El cerrojo", "Se meten atrás y esperan. Hay que tener paciencia y tirar."], toque: ["Mucho toque", "Mueven el balón de lado a lado. Hay que robárselo."], contra: ["Al contragolpe", "Te dejan el balón y salen corriendo."], aereo: ["Juego aéreo", "Todo por arriba: centros, córneres y cabezazos."] };
 const PUESTOS = { POR: "Portero", DEF: "Defensas", MED: "Medios", DEL: "Delanteros" };
 const OJO = () => T("M2.500 12c2.500-4.700 5.700-7 9.500-7s7 2.300 9.500 7c-2.500 4.700-5.700 7-9.500 7s-7-2.300-9.500-7ZM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"), CAMBIO = () => T("M7 20V5M7 5 3.500 8.500M7 5l3.500 3.500M17 4v15m0 0 3.500-3.500M17 19l-3.500-3.500"), FLECHA = () => T("M5 12h14M12 5l7 7-7 7");
@@ -2271,6 +2298,9 @@ async function juegaPartido(m, o) {
     raf = requestAnimationFrame(pinta);
   };
   raf = requestAnimationFrame(pinta);
+  const alPie = () => {
+    if (pn.scrollHeight > pn.clientHeight + 2) pn.scrollTo({ top: pn.scrollHeight, behavior: lento ? "smooth" : "auto" });
+  };
   const minuto = (n) => {
     q("#mi").textContent = n >= 120 ? "Prórroga" : n ? `${n}’` : sub;
     q("#ba").style.width = Math.min(100, n / 0.9) + "%";
@@ -2440,6 +2470,7 @@ async function juegaPartido(m, o) {
     (_c2 = pn.querySelector(".pd-f")) == null ? void 0 : _c2.remove();
     const di = at ? r.ok ? ["Lo has visto perfecto.", "No era la mejor, pero sale.", "De milagro, pero sale."][r.q] : ["Bien visto, pero la cortan.", "La cortan. Había algo mejor.", "Se la regalas."][r.q] : r.ok ? ["Lo has leído perfecto. Robas.", "Por los pelos, pero robas.", "De milagro, pero robas."][r.q] : ["Bien visto, pero se escapa.", "Se escapa. Había algo mejor.", "Se lo has puesto fácil."][r.q];
     pn.insertAdjacentHTML("beforeend", `<p class="pd-r ${r.ok ? "si" : "no"}">${di}</p>`);
+    alPie();
     r.ok ? Son.bien(1) : Son.mal();
     const A = B.dueno;
     if (at && r.ok) lanza(A.x * 0.4, Math.min(4.6, A.y + 1.1), 0, 620, 0.25).catch(() => {
@@ -2525,12 +2556,14 @@ async function juegaPartido(m, o) {
     });
     nombres = [{ p: T2, t: at ? dorsal((de[s.a] || { nombre: "Canterano" }).nombre, (de[s.a] || {}).pais) : rv(s.r), c: at ? "a" : "r" }];
     await pausa(320);
-    let fin, tu = -1;
-    const TT = ((e.sg || 24) - 6) * 1e3, t0 = performance.now();
+    let fin, tu = -1, vis = 0;
+    const TT = ((e.sg || 24) - 6) * 1e3, t0 = performance.now(), nPi = () => Math.min(4, 1 + Math.floor((performance.now() - t0) / Math.min(4500, TT / 4.4)));
     Son.late();
+    const cab = () => s.fo === "soy" ? `<h2 class="pd-pr">¿Quién soy?</h2><ol class="pis0" aria-live="polite">${s.pi.map((t, i) => `<li class="${i < nPi() ? "ve" : ""}" data-pi="${i}"><i class="num">${i + 1}</i><span>${pista(t)}</span></li>`).join("")}</ol>` : s.fo === "pared" ? `<h2 class="pd-pr">${esc(s.t)}</h2><div class="prd">${s.x.map((f) => `<span>${prenda(espalda(f), { vb: "34 4 132 176" })}<b>${esc(dorsal(f.nombre, f.pais))}</b><small>${esc(f.c)}</small></span>`).join("<i>?</i>")}</div>` : `<h2 class="pd-pr">${JUEGOS.penaltis.texto(s)}</h2>`;
     const dib = () => {
+      vis = s.fo === "soy" ? nPi() : 0;
       const no = s.no || [], cu = at ? JUEGOS.penaltis.arco(s.o) : `<div class="ops pd-op">${s.o.map((t, i) => `<button data-o="${i}" class="${lar(op(t))}">${esc(op(t))}</button>`).join("")}</div>`;
-      sube(`<div class="pd-cr"><i></i></div><p class="pd-k">${at ? `Acierta y ${s.a ? `marca ${nom(s.a)}` : "marcas"}` : `Acierta y se la paras a ${esc(s.r)}`}</p><h2 class="pd-pr">${JUEGOS.penaltis.texto(s)}</h2>${cu}${e.co ? `<button class="pd-j">Comodín: quitar dos${e.co > 1 ? ` (${e.co})` : ""}</button>` : ""}`, "pre " + (at ? "at" : "def"));
+      sube(`<div class="pd-cr"><i></i></div><p class="pd-k">${s.fo === "soy" ? at ? `Cuanto antes aciertes, mejor tira ${s.a ? nom(s.a) : "tu canterano"}` : `Acierta pronto y se la paras a ${esc(s.r)}` : at ? `Acierta y ${s.a ? `marca ${nom(s.a)}` : "marcas"}` : `Acierta y se la paras a ${esc(s.r)}`}</p>${cab()}${cu}${e.co ? `<button class="pd-j">Comodín: quitar dos${e.co > 1 ? ` (${e.co})` : ""}</button>` : ""}`, "pre " + (at ? "at" : "def") + (s.fo ? " f-" + s.fo : ""));
       pn.querySelectorAll("[data-o]").forEach((b) => {
         if (no.includes(+b.dataset.o)) {
           b.disabled = true;
@@ -2557,6 +2590,7 @@ async function juegaPartido(m, o) {
       clearInterval(tim);
       let ult = 9;
       tim = setInterval(() => {
+        var _a3;
         const k = 1 - (performance.now() - t0) / TT, b = pn.querySelector(".pd-cr i");
         if (b) {
           b.style.width = Math.max(0, k * 100) + "%";
@@ -2566,6 +2600,11 @@ async function juegaPartido(m, o) {
         if (sg <= 5 && sg > 0 && sg !== ult) {
           ult = sg;
           Son.late();
+        }
+        if (s.fo === "soy" && nPi() > vis) {
+          vis = nPi();
+          (_a3 = pn.querySelector(`[data-pi="${vis - 1}"]`)) == null ? void 0 : _a3.classList.add("ve");
+          Son.nota(392 + vis * 66, 0, 0.14, 0.12);
         }
         if (k <= 0) r2(9);
       }, 120);
@@ -2587,14 +2626,93 @@ async function juegaPartido(m, o) {
       b.classList.add(i === r.ok ? "bien" : i === tu ? "fuera" : "ap");
     });
     (_b2 = pn.querySelector(".pd-j")) == null ? void 0 : _b2.remove();
+    pn.querySelectorAll(".pis0 li").forEach((l) => l.classList.add("ve"));
     (_c2 = pn.querySelector(".pd-cr")) == null ? void 0 : _c2.classList.add("fin");
-    pn.insertAdjacentHTML("beforeend", `<p class="pd-r ${r.bien ? "si" : "no"}"><b>${r.bien ? "¡Correcto!" : tu === 9 ? "Se acabó el tiempo." : "No era esa."}</b> ${esc(r.e || "")}${/[.!?]$/.test(r.e || "") ? "" : "."}</p>`);
+    pn.insertAdjacentHTML("beforeend", `<p class="pd-r ${r.bien ? "si" : "no"}"><b>${r.bien ? s.fo === "soy" && vis < 3 ? "¡A la primera!" : "¡Correcto!" : tu === 9 ? "Se acabó el tiempo." : "No era esa."}</b> ${esc(r.e || "")}${/[.!?]$/.test(r.e || "") ? "" : "."}</p>`);
+    alPie();
     r.bien ? Son.bien(1) : Son.mal();
     vibra(r.bien ? 25 : 60);
     prisa = false;
     await pausa(r.bien ? 1350 : 2300);
     await remata(r, at, tu >= 0 && tu < 4 && at ? [-1, 1, -1, 1][tu] : void 0);
     if (r.bien && r.q !== "gol" && at || !r.bien && r.q === "gol") avisa(at && r.bien ? "Acertaste, pero el portero voló." : "¡Fallaste, pero entra de rebote!");
+    await canta(r);
+  };
+  const rafaga = async (s) => {
+    var _a2, _b2;
+    const at = s.d === "ataque";
+    mira(0, at ? 4.75 : -4.75, 1.9, 0.27);
+    const T2 = at ? de1(s.a) : su(9);
+    T2.va = [0.1, at ? 3.9 : -3.9];
+    Q = at ? 1 : -1;
+    lanza(0.1, at ? 3.9 : -3.9, 0, 420, 0.2).then(() => B.dueno = T2).catch(() => {
+    });
+    nombres = [{ p: T2, t: at ? dorsal((de[s.a] || { nombre: "Canterano" }).nombre, (de[s.a] || {}).pais) : rv(s.r), c: at ? "a" : "r" }];
+    await pausa(320);
+    let r;
+    for (; ; ) {
+      const H = s.h || [], dos = s.f.length > 1, cam = (f) => prenda(espalda({ ...f, ano: f.ano || 2e3 }), { vb: "34 4 132 176" }), TT = Math.max(8, 8 + (e.sg || 24) - 24) * 1e3, t0 = performance.now();
+      let fin;
+      Son.late();
+      const o0 = await toque((y2) => {
+        fin = y2;
+        sube(`<div class="pd-cr"><i></i></div><p class="pd-k">${at ? `Dos aciertos y ${s.a ? `marca ${nom(s.a)}` : "marcas"}` : `Dos aciertos y se la paras a ${esc(s.r)}`}</p><div class="raf0" aria-label="Pregunta ${s.i} de 3">${[0, 1, 2].map((i) => `<i class="${i < H.length ? H[i] ? "g" : "f" : i === H.length ? "a" : ""}">${i < H.length ? H[i] ? ICO.si : ICO.no : ""}</i>`).join("")}</div><h2 class="pd-pr">${esc(s.t)}</h2>${dos ? `<div class="raf2">${s.f.map((f, i) => `<button data-o="${i}">${cam(f)}<b>${esc(f.nombre)}</b></button>`).join("")}</div>` : `<div class="raf1">${cam(s.f[0])}<b>${esc(s.f[0].nombre)}</b></div><div class="rafb">${s.o.map((t, i) => `<button data-o="${i}" class="${i ? "n" : "s"}">${i ? ICO.no : ICO.si}<b>${t}</b></button>`).join("")}</div>`}`, "pre raf " + (at ? "at" : "def"));
+        if (s.i > 1) {
+          pn.style.transition = "none";
+          pn.classList.add("va");
+          void pn.offsetWidth;
+          pn.style.transition = "";
+        }
+        pn.querySelectorAll("[data-o]").forEach((b) => b.onclick = () => fin(b.dataset.o));
+        clearInterval(tim);
+        let ult = 9;
+        tim = setInterval(() => {
+          const k = 1 - (performance.now() - t0) / TT, b = pn.querySelector(".pd-cr i");
+          if (b) {
+            b.style.width = Math.max(0, k * 100) + "%";
+            b.classList.toggle("pr", k < 0.35);
+          }
+          const sg = Math.ceil(k * TT / 1e3);
+          if (sg <= 3 && sg > 0 && sg !== ult) {
+            ult = sg;
+            Son.late();
+          }
+          if (k <= 0) y2("9");
+        }, 120);
+      });
+      clearInterval(tim);
+      pn.classList.add("esp");
+      (_a2 = pn.querySelector(`[data-o="${o0}"]`)) == null ? void 0 : _a2.classList.add("ele");
+      let y;
+      try {
+        y = await manda({ o: o0 });
+      } catch (z) {
+        if (!vivo) throw z;
+        return;
+      }
+      r = y.res;
+      pn.querySelectorAll("[data-o]").forEach((b) => {
+        const i = +b.dataset.o;
+        b.classList.remove("ele");
+        b.classList.add(i === r.ok ? "bien" : String(i) === o0 ? "fuera" : "ap");
+      });
+      const u = pn.querySelectorAll(".raf0 i")[s.i - 1];
+      if (u) {
+        u.className = r.bien ? "g" : "f";
+        u.innerHTML = r.bien ? ICO.si : ICO.no;
+      }
+      (_b2 = pn.querySelector(".pd-cr")) == null ? void 0 : _b2.classList.add("fin");
+      pn.insertAdjacentHTML("beforeend", `<p class="pd-r ${r.bien ? "si" : "no"}"><b>${r.bien ? "¡Bien!" : o0 === "9" ? "Tarde." : "Fallo."}</b> ${esc(r.e || "")}.</p>`);
+      alPie();
+      r.bien ? Son.bien(s.i) : Son.mal();
+      vibra(r.bien ? 20 : 55);
+      prisa = false;
+      await pausa(r.bien ? 950 : 1750);
+      if (y.si.k !== "rafaga" || r.i === 3) break;
+      s = y.si;
+    }
+    await remata(r, at);
+    if (r.n >= 2 && r.q !== "gol" && at || r.n < 2 && (r.q === "gol" || r.q === "paras") || r.n >= 2 && r.q === "encajas") avisa(r.n >= 2 ? at ? "Bien contestado, pero el portero voló." : "Bien contestado, pero era imparable." : at ? "¡Fallaste, pero entra de rebote!" : "¡Fallaste, pero la salva el palo!");
     await canta(r);
   };
   const tira = async (s) => {
@@ -2750,6 +2868,7 @@ async function juegaPartido(m, o) {
         await pausa(lento ? 420 : 0);
         await elige(s);
       } else if (s.k === "pregunta") await pregunta(s);
+      else if (s.k === "rafaga") await rafaga(s);
       else if (s.k === "descanso") await descanso(s);
       else {
         if (/p$|^penalti$/.test(s.k) && s.k !== "tiro" && ultK !== "pen" && (s.k === "penalti" || s.k === "atajarp")) {
@@ -3425,14 +3544,24 @@ const Mun = /* @__PURE__ */ (() => {
   }));
   return { html, pinta, saca, trae, W, H };
 })();
-const PORNUM = ["", "Uno", "Dos", "Tres", "Cuatro", "Cinco", "Seis", "Siete", "Ocho", "Nueve", "Diez", "Once"], CONTI = { AS: "sudamericanos", AN: "de Norteamérica, Centroamérica o el Caribe", AF: "africanos", AO: "de Asia u Oceanía" };
+const PORNUM = ["", "Uno", "Dos", "Tres", "Cuatro", "Cinco", "Seis", "Siete", "Ocho", "Nueve", "Diez", "Once"], CONTI = { EU: "europeos", AS: "sudamericanos", AN: "de Norteamérica, Centroamérica o el Caribe", AF: "africanos", AO: "de Asia u Oceanía" };
+const LINEA = { DEF: "Los cuatro defensas", MED: "Los tres medios", DEL: "Los tres delanteros" };
 const condTx = (c) => {
   const n = PORNUM[c.n] || c.n, V = `<b>${esc(c.t === "pais" ? PAIS[c.v] || c.v : c.v || "")}</b>`;
-  return { club: `${n} que hayan jugado en este club: ${V}`, pais: `${n} de ${V}`, cont: `${n} <b>${CONTI[c.v] || c.v}</b>`, antes: `${n} nacidos <b>antes de ${c.v}</b>`, desde: `${n} nacidos <b>en ${c.v} o después</b>`, dec: `${n} nacidos <b>en los ${+c.v < 2e3 ? "años " + c.v % 100 : "2000"}</b>`, trota: `${n} que hayan pasado por <b>${c.v} clubes o más</b>`, letra: `${n} cuyo nombre empiece por ${V}`, mismo: `${n} <b>del mismo país</b>`, paises: `Jugadores de <b>${c.n} países distintos</b>`, juntos: `Al menos <b>${c.n} líneas de química</b>`, tope: `Nadie que pase de <b>${c.v} de fuerza</b>` }[c.t];
+  return { club: `${n} que hayan jugado en este club: ${V}`, pais: `${n} de ${V}`, cont: `${n} <b>${CONTI[c.v] || c.v}</b>`, antes: `${n} nacidos <b>antes de ${c.v}</b>`, desde: `${n} nacidos <b>en ${c.v} o después</b>`, dec: `${n} nacidos <b>en los ${+c.v < 2e3 ? "años " + c.v % 100 : "2000"}</b>`, trota: `${n} que hayan pasado por <b>${c.v} clubes o más</b>`, letra: `${n} cuyo nombre empiece por ${V}`, mismo: `${n} <b>del mismo país</b>`, paises: `Jugadores de <b>${c.n} países distintos</b>`, juntos: `Al menos <b>${c.n} líneas de química</b>`, tope: `Nadie que pase de <b>${c.v} de fuerza</b>`, sin: `<b>Nadie</b> que haya jugado en este club: ${V}`, linea: `${LINEA[c.l]}, ${c.s === "club" ? `con pasado en este club: ${V}` : c.s === "pais" ? `de <b>${PAIS[c.v] || c.v}</b>` : `<b>${CONTI[c.v] || c.v}</b>`}`, decadas: `Jugadores nacidos en <b>${n.toLowerCase()} décadas distintas</b>`, estreno: `${n} que no hayan jugado todavía <b>ningún partido contigo</b>` }[c.t];
 };
-const condAy = (c) => ({ juntos: "Las líneas unen a dos vecinos del campo que pasaron por el mismo club.", tope: "Hoy no valen las estrellas: hay que buscar en el fondo del álbum.", paises: "Cuantos más pasaportes, mejor.", letra: "El nombre completo, tal como sale en la lista." })[c.t] || "Yo sé quiénes son. Tú, lo verás al salir al campo.";
+const condAy = (c) => ({ juntos: "Las líneas unen a dos vecinos del campo que pasaron por el mismo club.", tope: "Hoy no valen las estrellas: hay que buscar en el fondo del álbum.", paises: "Cuantos más pasaportes, mejor.", letra: "El nombre completo, tal como sale en la lista.", sin: "Repásalos bien: siempre hay uno que pasó por allí y nadie se acuerda.", linea: "Las otras líneas, como tú quieras.", decadas: "Del blanco y negro al vídeo. El año sale debajo de cada uno.", antes: "Debajo de cada uno sale el año en que nació.", desde: "Debajo de cada uno sale el año en que nació.", dec: "Debajo de cada uno sale el año en que nació.", pais: "Debajo de cada uno sale su país.", cont: "Debajo de cada uno sale su país.", estreno: "Hay gente en tu álbum esperando su oportunidad." })[c.t] || "Yo sé quiénes son. Tú, lo verás al salir al campo.";
 const CIRC = { barro: ["Barro", "Empiezas con tres cansados"], nieve: ["Frío de verdad", "Tienes seis segundos menos para contestar"], grada: ["Campo en contra", "Tu equipo sale nervioso"], sinca: ["Sin cambios", "Los once que salgan, acaban"], sinco: ["Sin comodín", "Nada de quitar dos respuestas"], abajo: ["Empiezas perdiendo", "Un gol nada más salir: 0-1"], leyenda: ["Uno a uno", "Y queda media hora, como en 1974"], cansados: ["Piernas pesadas", "Empiezas con tres cansados"] };
 const ICIR = { barro: "M12 3c4 5 6 7.500 6 11a6 6 0 0 1-12 0c0-3.500 2-6 6-11Z", nieve: "M12 2v20M3.500 7l17 10M20.500 7l-17 10", grada: "M4 9.500v5h3.500l5 4v-13l-5 4ZM16 8.500c1.800 1.800 1.800 5.200 0 7M18.500 6c3.300 3.300 3.300 8.700 0 12", sinca: "M7 20V5M7 5 3.500 8.500M7 5l3.500 3.500M17 4v15m0 0 3.500-3.500M17 19l-3.500-3.500M3 3l18 18", sinco: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM6 6l12 12", abajo: "M12 4v15m0 0 6-6m-6 6-6-6", leyenda: "M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", cansados: "M4 14c2-5 6-5 8 0s6 5 8 0" };
+const PILA = (n) => `<svg class="pil p${n}" viewBox="0 0 28 16" aria-hidden="true"><rect x="1" y="1" width="23" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 5.500v5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>${n > 0 ? '<rect x="4" y="4" width="8" height="8" rx="1.500" fill="currentColor"/>' : ""}${n > 1 ? '<rect x="13" y="4" width="8" height="8" rx="1.500" fill="currentColor"/>' : ""}</svg>`;
+const deId = (id) => {
+  const n = NOMBRES.find((k) => k[0] === id);
+  return n ? dorsal(n[1], "") : "";
+}, enL = (L, m = 2) => {
+  const N = L.map(deId).filter(Boolean), r = N.length - m;
+  return r > 0 ? `${N.slice(0, m).join(", ")} y ${r} más` : N.length > 1 ? `${N.slice(0, -1).join(", ")} y ${N.at(-1)}` : N[0] || "";
+};
+const PIDE0 = ["club", "pais", "cont", "antes", "desde", "dec", "trota", "letra", "linea"];
 const chipC = (w) => (w || []).map((k) => `<li>${T(ICIR[k])}<b>${CIRC[k][0]}</b><span>${CIRC[k][1]}</span></li>`).join("");
 const OBRA = { grada: ["Grada", "Más público, más balones.", (n) => `+${8 * n} % de balones en cada partido`], gimnasio: ["Gimnasio", "Tus jugadores aprenden antes y se cansan menos.", (n) => `+${7 * n} % de experiencia${n >= 8 ? " y solo un cansado por partido" : n >= 4 ? " y un cansado menos por partido" : ""}`], cantera: ["Cantera", "Los canteranos cumplen cualquier condición. Aquí se hacen fuertes.", (n) => `Canteranos de ${60 + 3 * n} de fuerza`], video: ["Sala de vídeo", "Más tiempo para pensar y más ayuda.", (n) => `+${n} s por pregunta${n >= 10 ? ", tres comodines" : n >= 5 ? ", dos comodines" : ""}${n >= 7 ? " y tres avisos de Nico" : n >= 3 ? " y dos avisos de Nico" : ""}`], ojeador: ["Ojeador", "Te trae tres cromos que no tienes. Te quedas uno, siempre especial.", (n) => `Un viaje cada ${n > 8 ? "día" : (n > 6 ? 2 : n > 4 ? 3 : n > 2 ? 4 : 5) + " días"}${n >= 8 ? ", con Noche grande o Eterno" : n >= 4 ? ", a veces en Noche grande" : ""}`] };
 const OCU = [60, 120, 220, 360, 560, 850, 1250, 1800, 2500, 3400], OMI = [10, 60, 180, 480, 960, 1440, 2880, 4320, 7200, 10080], durac = (m) => m < 60 ? `${m} min` : m < 1440 ? `${m / 60} h` : m === 1440 ? "1 día" : `${m / 1440} días`;
@@ -3606,6 +3735,7 @@ async function portadaPrensa({ d, clave, datos, kit, kr, jefe, num, vista, coron
 }
 const Historia = (X) => {
   const { v, $, $$, ir, carga, falla, viste, barra, quieto, espera, vibra, celebra, abre, cierra, hoja, comparte, mil, pl, DIVI, vistaDe, lugar, kitL, BAL, siete, sube1, yL, App } = X;
+  const anuTx = (c) => c && PIDE0.includes(c.t) ? "Dos futbolistas nuevos, y uno es de los que pide Chelo" : "Dos futbolistas nuevos, de los puestos que te faltan";
   let H = null, alb = null, tic = 0;
   const mio = () => (H == null ? void 0 : H.camiseta) ? { ...kitL(H.camiseta, H.club) } : kitDe(X.ini.apodo, X.ini.camiseta), miK = () => (H == null ? void 0 : H.camiseta) || ((k) => `${k.t || "lisa"}-${k.a.slice(1)}-${k.b.slice(1)}`)(kitDe(X.ini.apodo, X.ini.camiseta)), nomC = () => (H == null ? void 0 : H.club) || X.ini.apodo;
   const pend = () => X.pgHoy().filter((j) => {
@@ -3969,7 +4099,7 @@ const Historia = (X) => {
     clearInterval(tic);
     let g;
     try {
-      [g, X.ini] = await Promise.all([Api.rpc("t_historia"), Api.rpc("t_inicio")]);
+      [g, X.ini] = await Promise.all([Api.rpc("t_historia2"), Api.rpc("t_inicio")]);
     } catch (e) {
       return falla(e, historia);
     }
@@ -3983,7 +4113,7 @@ const Historia = (X) => {
     const h = await cuentaPendientes();
     if (h === null || !X.es(n) && location.hash.slice(1) !== "historia") return;
     if (h) {
-      const y = await Api.rpc("t_historia").catch(() => null);
+      const y = await Api.rpc("t_historia2").catch(() => null);
       if (!X.es(n)) return;
       if (y) H = y;
     }
@@ -3999,7 +4129,7 @@ const Historia = (X) => {
   const lista = () => H.liga_ok && H.media >= H.llave && !H.intento;
   const pide = (c, q = "chelo", x = "") => `<div class="pid ${x}">${Mun.html(q, "", 1)}<p><small>${GENTE[q][0]} pide</small>${condTx(c)}</p></div>`;
   function pinta() {
-    var _a, _b;
+    var _a, _b, _c, _d;
     const g = H, d = g.d, yo = mio(), fi = lista(), rp = !!g.repesca && !fi, R = fi ? { n: g.final.n, k: g.final.k, f: g.final.f, es: g.final.es } : g.rival, rk = kitL(R.k, R.n), px = fi ? g.final : g.prox, p = pend(), f = g.fuerza, dif = f.total - R.f, ini = X.ini, O = ord(g.tabla || []), yoi = O.findIndex((x) => x.yo), N = O.length, li = g.equipo.filter(Boolean).filter(sube1).length, ab = g.abierto, obN = Object.values(g.obras).reduce((a, b) => a + b, 0);
     viste("#0a1024", "#fff");
     barra("#0a1330");
@@ -4008,14 +4138,14 @@ const Historia = (X) => {
     v.innerHTML = `<section class="hi ${fi ? "fnl" : ""}" id="hi"><div class="w hi-t"><button class="hi-e" id="hc" aria-label="Cambiar el club">${escudo(g.escudo, g.club)}</button><div><small>Capítulo ${d}</small><h1 style="--n:${CAPS[d][0].length}">${CAPS[d][0]}</h1><p>${esc(g.club)}, ${DIVI[d]}${g.coronas ? `. ${pl(g.coronas, "corona", "coronas")}` : ""}</p></div></div>
    ${maqueta(d, "grd")}<div class="w hi-p">${fi ? `<p class="hi-r">La final</p>` : rp ? `<p class="hi-r">Repesca</p>` : ""}<div class="hi-v"><div><span>${prenda(yo, { liso: 1 })}</span><b>${esc(g.club)}</b></div><div class="hi-m"><strong class="num">${f.total}<i>–</i>${R.f}</strong><small>${pronos(dif)}</small></div><div><span>${prenda(rk, { liso: 1 })}</span><b>${esc(R.n)}</b></div></div>
    ${(px == null ? void 0 : px.c) ? pide(px.c) : ""}${((_a = px == null ? void 0 : px.w) == null ? void 0 : _a.length) ? `<ul class="cir">${chipC(px.w)}</ul>` : ""}
-   <button class="am x" id="hj" data-a="${cta[2]}"><b>${cta[0]}</b><small>${cta[1]}</small></button>${g.premio ? `<p class="hi-q">${siete(7 - p, g.premio)}<span>${pl(g.premio, "partido", "partidos")} con premio hoy</span></p>` : p ? `<p class="hi-q">${siete(7 - p, 0)}<span>${p === 1 ? "Queda 1 juego" : `Quedan ${p} juegos`} hoy</span></p>` : ""}</div></section>
+   <button class="am x" id="hj" data-a="${cta[2]}"><b>${cta[0]}</b><small>${cta[1]}</small></button>${g.premio ? `<p class="hi-q">${siete(7 - p, g.premio)}<span>${pl(g.premio, "partido", "partidos")} con premio hoy</span></p>` : p ? `<p class="hi-q">${siete(7 - p, 0)}<span>${p === 1 ? "Queda 1 juego" : `Quedan ${p} juegos`} hoy</span></p>` : ""}${cta[2] === "juega" && !(px == null ? void 0 : px.c) ? '<button class="hi-o" id="ho">Cambiar el once</button>' : ""}${((_b = g.fundidos) == null ? void 0 : _b.length) ? `<button class="pil0" id="hf">${PILA(0)}<span><b>${esc(enL(g.fundidos))}</b> ${g.fundidos.length > 1 ? "descansan" : "descansa"} este partido</span></button>` : ""}</div></section>${g.total ? X.filaAnu(anuTx(px == null ? void 0 : px.c)) : ""}
   <section class="w"><h2 class="tit">${d < 10 ? `Para subir a ${DIVI[d + 1]}` : "Para ser inmortal"}</h2><ol class="lla"><li class="${g.liga_ok ? "ok" : ""}"><i>${g.liga_ok ? ICO.si : LLAVE}</i><div><b>Gana la liga</b><small>${g.liga_ok ? "Hecho. Esta llave ya es tuya." : rp ? "Estás en la repesca: gana al campeón y es tuya." : g.puesto ? `Vas ${g.puesto}.º de ${N}, tras ${pl(g.j, "jornada", "jornadas")}. Del 2.º al 4.º hay repesca.` : `${N} equipos, ${g.js} jornadas. Del 2.º al 4.º hay repesca.`}</small></div></li>
    <li class="${g.media >= g.llave ? "ok" : ""}"><i>${g.media >= g.llave ? ICO.si : LLAVE}</i><div><b>Un once de ${g.llave}</b><small>${g.media >= g.llave ? `Hecho. Tu once tiene ${g.media} de media.` : `Ahora tiene ${g.media} de media. Sube de nivel a los tuyos.`}</small><span class="barra0"><i style="width:${Math.max(4, Math.min(100, 100 * (g.media - 58) / (g.llave - 58))).toFixed(0)}%"></i></span></div>${li ? `<a class="b l" href="#album" id="hs">Subir</a>` : ""}</li>
    <li class="fin1 ${fi ? "aq" : ""}"><i>${prenda(kitL(g.final.k, g.final.n), { liso: 1 })}</i><div><b>La final: ${esc(g.final.n)}</b><small>${g.intento ? "Hoy no pudo ser. Mañana tienes otra oportunidad." : fi ? "Tienes las dos llaves. Es la hora." : "Se juega cuando tengas las dos llaves."}</small>${g.final.c ? `<small class="ppe">Pedirá: ${condTx(g.final.c).replace(/^./, (x) => x.toLowerCase())}.</small>` : ""}</div></li></ol></section>
   <section class="w tes"><a class="te te-c ${d < 2 ? "no" : ""}" href="${d < 2 ? "#historia" : "#club"}"><canvas id="tcl" width="600" height="380" aria-hidden="true"></canvas><b>El club</b><small id="tob">${d < 2 ? "Se abre al subir a Regional" : g.obra ? `En obras: ${OBRA[g.obra.k][0].toLowerCase()}` : obN ? "No hay ninguna obra en marcha" : "Empieza tu primera obra"}</small>${d > 1 && !g.obra ? "<u></u>" : ""}</a>
    <a class="te te-p ${g.hay.length ? "" : "no"}" href="${g.hay.length ? "#postales" : "#historia"}"><span>${g.hay.length ? g.hay.slice(-3).map((n, i) => `<i style="--i:${i}">${postalSVG(n, 1)}</i>`).join("") : '<i style="--i:1" class="vcc"></i>'}</span><b>Las postales</b><small>${g.hay.length ? `${g.hay.length} de 36${g.postales.length ? `, ${g.postales.length === 1 ? "una" : g.postales.length} por contestar` : ""}` : "Alguien las manda. Aún no ha llegado ninguna"}</small>${g.postales.length ? `<u class="num">${g.postales.length}</u>` : ""}</a>
    <a class="te te-r" href="#pista"><i style="background-image:url(esc-calle.webp)"></i><b>Rey de la pista</b><small>${g.rey ? `Llevas ${pl(g.rey, "victoria seguida", "victorias seguidas")}` : g.rey_max ? `Tu récord: ${g.rey_max} seguidas` : "Todas las partidas que quieras"}</small></a>
-   <a class="te te-k" href="#copa"><i style="background-image:url(tunel.webp)"></i><img src="copa.webp" width="66" height="81" alt=""><b>La Copa</b><small>${((_b = ini.copa) == null ? void 0 : _b.hoy) ? "La de hoy ya está jugada" : "Un partido al día contra selecciones"}</small></a></section>
+   <a class="te te-k" href="#copa"><i style="background-image:url(tunel.webp)"></i><img src="copa.webp" width="66" height="81" alt=""><b>La Copa</b><small>${((_c = ini.copa) == null ? void 0 : _c.hoy) ? "La de hoy ya está jugada" : "Un partido al día contra selecciones"}</small></a></section>
   ${g.tabla && !rp ? `<section class="w"><h2 class="tit">La liga de ${DIVI[d]}</h2><table class="lgt"><thead><tr><th></th><th></th><th>PJ</th><th>DG</th><th>Pt</th></tr></thead><tbody>${O.map((x, i) => `<tr class="${x.yo ? "yo" : ""} ${i < 1 ? "su" : i < 4 ? "rp" : ""}" ${N > 8 && i > 3 && Math.abs(i - yoi) > 1 ? "hidden" : ""}><td class="num">${i + 1}</td><td>${prenda(x.yo ? yo : kitL(x.k, x.n), { liso: 1 })}<b>${x.yo ? esc(g.club) : esc(x.n)}</b></td><td class="num">${x.pj}</td><td class="num">${x.gf - x.gc > 0 ? "+" : ""}${x.gf - x.gc}</td><td class="num"><b>${x.pt}</b></td></tr>`).join("")}</tbody></table>${N > 8 ? '<button class="l x mt" id="ht">Ver la tabla entera</button>' : ""}</section>` : ""}
   <section class="cmn"><div class="w"><h2>Del barrio a las leyendas</h2></div><ol>${DIVI.slice(1).map((t, i) => {
       const k = i + 1;
@@ -4031,6 +4161,25 @@ const Historia = (X) => {
       e.preventDefault();
       X.aSubir();
     };
+    X.ataAnu(() => {
+      alb = null;
+      historia();
+    });
+    if ($("#hf")) $("#hf").onclick = () => piernas();
+    if ($("#ho")) $("#ho").onclick = async () => {
+      try {
+        const o = await alinea(px, "liga");
+        if (o) await juega("liga", o);
+      } catch (x) {
+        App.avisa(x.message);
+      }
+    };
+    if (((_d = g.fundidos) == null ? void 0 : _d.length) && !X.ls.get("pila")) setTimeout(() => {
+      if ($("#hf") && !hoja.open && !document.querySelector(".hcap") && !X.ls.get("pila")) {
+        X.ls.set("pila", 1);
+        piernas();
+      }
+    }, 500);
     if ($("#ht")) $("#ht").onclick = (e) => {
       $$(".lgt tr[hidden]").forEach((r) => r.hidden = false);
       e.target.remove();
@@ -4058,13 +4207,18 @@ const Historia = (X) => {
         const z = $("#tob");
         if (!z) return clearInterval(tic);
         const s = Math.max(0, Math.round((t0 - Date.now()) / 1e3));
-        z.textContent = s ? `${OBRA[g.obra.k][0]}: faltan ${horas(s)}` : "¡Obra terminada!";
+        z.textContent = s ? `${OBRA[g.obra.k][0]}: faltan ${horas(s).replace(/ /g, " ")}` : "¡Obra terminada!";
       };
       clearInterval(tic);
       tic = setInterval(f2, 1e3);
       f2();
     }
   }
+  const piernas = () => {
+    var _a;
+    abre(`<div class="niq">${Mun.html("chelo", "", 1)}<p>«Nadie aguanta tres partidos seguidos. Estos se sientan hoy, y no me discutas.»</p></div>${((_a = H.fundidos) == null ? void 0 : _a.length) ? `<ul class="pil1">${H.fundidos.map((i) => `<li>${PILA(0)}<b>${esc(deId(i))}</b></li>`).join("")}</ul>` : ""}<ul class="reg"><li><b>Dos partidos y a descansar</b>Quien juega dos seguidos se sienta en el tercero. Después, vuelve como nuevo.</li><li><b>Sale otro por él</b>Ponemos al mejor de su puesto que esté fresco. Puedes cambiarlo.</li><li><b>Hay excepciones</b>Los porteros no se cansan, a las finales se llega fresco y por la noche descansan todos.</li></ul>`, "Entendido", "am");
+    Mun.pinta(hoja);
+  };
   const LLAVE = T("M14.500 9.500a4.500 4.500 0 1 1-2 3.700L5 20.500 3 18.500l1.500-1.500M7 16l2 2M14.500 9.500 16 8");
   async function prepara(cual) {
     const px = cual === "final" ? H.final : H.prox;
@@ -4086,19 +4240,20 @@ const Historia = (X) => {
       throw e;
     }
     if (!c.viva) return null;
-    const de = Object.fromEntries(alb.mios.map((f) => [f.id, f])), ini0 = H.fuerza.equipo.slice(), C = px.c, cant = 60 + 3 * (H.obras.cantera || 0), K = mio();
-    let o = ini0.slice(), ch = H.chivos;
+    let de = Object.fromEntries(alb.mios.map((f) => [f.id, f]));
+    const ini0 = H.fuerza.equipo.slice(), C = px.c, cant = 60 + 3 * (H.obras.cantera || 0), K = mio(), fu = new Set(cual === "final" ? [] : H.fundidos || []), un = new Set(cual === "final" ? [] : H.uno || []), Tc = C ? C.t === "linea" ? C.s : C.t : "", dato = (f) => ["pais", "cont", "paises", "mismo"].includes(Tc) ? PAIS[f.pais] : ["antes", "desde", "dec", "decadas"].includes(Tc) ? f.ano : Tc === "estreno" && !f.pj ? "Sin estrenar" : "";
+    let o = ini0.slice(), ch = H.chivos, nue = /* @__PURE__ */ new Set();
     const { PUESTO, SITIO, TAM } = X, med = () => Math.round(o.reduce((s, i) => s + (i ? de[i].fu : cant), 0) / 11);
     return c.espera((fin) => {
       const pon = () => {
-        var _a;
-        const L = (H.fuerza.enlaces || []).filter(([a, b]) => o[a] === ini0[a] && o[b] === ini0[b] && o[a] && o[b]), dif = o.some((x, i) => x !== ini0[i]), chi = C && !["tope", "paises", "mismo", "juntos"].includes(C.t);
-        c.e.innerHTML = `<div class="al-c"><button class="pd-x" id="ax" aria-label="Volver">${ICO.no}</button>${C ? pide(C, "chelo", "grd") : `<h2 class="al-h">Tu once para la final</h2>`}${C ? `<p class="al-a">${condAy(C)}</p>` : ""}${((_a = px.w) == null ? void 0 : _a.length) ? `<ul class="cir">${chipC(px.w)}</ul>` : ""}
-     <div class="campo">${X.lineas(L)}${o.map((id, i) => {
+        var _a, _b, _c;
+        const L = (H.fuerza.enlaces || []).filter(([a, b]) => o[a] === ini0[a] && o[b] === ini0[b] && o[a] && o[b]), dif = o.some((x, i) => x !== ini0[i]), chi = C && !["tope", "paises", "mismo", "juntos", "decadas", "estreno"].includes(C.t);
+        c.e.innerHTML = `<div class="al-c"><button class="pd-x" id="ax" aria-label="Volver">${ICO.no}</button>${C ? pide(C, "chelo", "grd") : `<h2 class="al-h">${cual === "final" ? "Tu once para la final" : "Tu once de hoy"}</h2>`}${C && !((_a = px.w) == null ? void 0 : _a.length) ? `<p class="al-a">${condAy(C)}</p>` : ""}${((_b = px.w) == null ? void 0 : _b.length) ? `<ul class="cir">${chipC(px.w)}</ul>` : ""}
+     <div class="campo${o.some((i) => de[i] && dato(de[i])) ? " condt" : ""}">${X.lineas(L)}${o.map((id, i) => {
           const f = de[id];
-          return `<button type="button" data-pu="${i}" class="${id !== ini0[i] ? "cam1" : ""}" style="left:${SITIO[i][0]}%;top:${SITIO[i][1]}%;width:${TAM[i]}%" aria-label="${POS[PUESTO[i]]}: ${f ? esc(f.nombre) : "canterano"}">${prenda(f ? espalda(f) : { ...K, num: i + 1, nom: "" }, { liso: 1 })}<i class="f${f ? f.e || 0 : 0}">${f ? f.fu : cant}</i><b>${f ? esc(dorsal(f.nombre, f.pais)) : "Canterano"}</b></button>`;
+          return `<button type="button" data-pu="${i}" class="${id !== ini0[i] ? "cam1" : ""}" style="left:${SITIO[i][0]}%;top:${SITIO[i][1]}%;width:${TAM[i]}%" aria-label="${POS[PUESTO[i]]}: ${f ? esc(f.nombre) : "canterano"}">${prenda(f ? espalda(f) : { ...K, num: i + 1, nom: "" }, { liso: 1 })}<i class="f${f ? f.e || 0 : 0}">${f ? f.fu : cant}</i><b>${f ? esc(dorsal(f.nombre, f.pais)) : "Canterano"}</b>${f && dato(f) ? `<em class="dt0">${dato(f)}</em>` : ""}${f && un.has(id) ? `<u class="pl1">${PILA(1)}</u>` : ""}</button>`;
         }).join("")}</div>
-     <div class="al-b"><p><b class="num">${med()}</b> de media${dif ? `, antes ${H.media}` : ""}</p>${dif ? '<button class="l" id="ar">Mi once de siempre</button>' : ""}${chi ? `<button class="al-n" id="an" ${ch > 0 ? "" : "disabled"}>${Mun.html("nico", "", 1)}<span><b>Pregúntale a Nico</b><small>${ch > 0 ? ch === 1 ? "Te chiva a uno" : `Te chiva a ${ch}` : "Hoy ya no suelta prenda"}</small></span></button>` : ""}<button class="am x" id="av0"><b>Salir al campo</b><small>${C ? "Toca un puesto para cambiarlo" : "No hay vuelta atrás"}</small></button></div></div>`;
+     <div class="al-b"><p><b class="num">${med()}</b> de media${dif ? `, antes ${H.media}` : ""}</p>${o.some((i) => un.has(i)) ? `<p class="pi1">${PILA(1)}<span>Si juegan hoy, el siguiente descansan</span></p>` : ""}${dif ? '<button class="l" id="ar">Mi once de siempre</button>' : ""}<div class="al-2">${chi ? `<button class="al-n" id="an" ${ch > 0 ? "" : "disabled"}>${Mun.html("nico", "", 1)}<span><b>Nico</b><small>${ch > 0 ? ch === 1 ? "Te chiva a uno" : `Te chiva a ${ch}` : "Ya no suelta más"}</small></span></button>` : ""}${((_c = X.ini.anuncio) == null ? void 0 : _c.quedan) ? `<button class="al-n anu1" id="aa">${cajon("anuncio")}<span><b>Fichar a dos</b><small>${C && PIDE0.includes(C.t) ? "Un anuncio, y uno vale" : "Por ver un anuncio"}</small></span></button>` : ""}</div><button class="am x" id="av0"><b>Salir al campo</b><small>${C ? "Toca un puesto para cambiarlo" : "No hay vuelta atrás"}</small></button></div></div>`;
         Mun.pinta(c.e);
         c.q("#ax").onclick = () => {
           c.fuera(200);
@@ -4114,6 +4269,22 @@ const Historia = (X) => {
           pon();
         };
         c.qq("[data-pu]").forEach((b) => b.onclick = () => elige(+b.dataset.pu));
+        if (c.q("#aa")) c.q("#aa").onclick = async () => {
+          c.q("#aa").disabled = true;
+          if (await X.verAnuncio()) {
+            try {
+              const antes = new Set(alb.mios.map((f) => f.id));
+              alb = await Api.rpc("t_album");
+              de = Object.fromEntries(alb.mios.map((f) => [f.id, f]));
+              nue = new Set(alb.mios.filter((f) => !antes.has(f.id)).map((f) => f.id));
+              if (c.viva) App.avisa("Ya los tienes: están los primeros en su puesto.");
+            } catch (x) {
+              App.avisa(x.message);
+            }
+          }
+          document.body.style.overflow = "hidden";
+          if (c.viva) pon();
+        };
         if (c.q("#an")) c.q("#an").onclick = async () => {
           c.q("#an").disabled = true;
           try {
@@ -4124,7 +4295,16 @@ const Historia = (X) => {
             }
             ch--;
             H.chivos = ch;
-            const f = de[r.id], i = PUESTO.map((p, j) => [p, j]).filter(([p]) => p === f.pos).sort((a, b) => (o[a[1]] ? de[o[a[1]]].fu : 0) - (o[b[1]] ? de[o[b[1]]].fu : 0));
+            const f = de[r.id];
+            if (r.sobra) {
+              const j = o.indexOf(r.id);
+              pon();
+              abre(`<div class="niq">${Mun.html("nico", "", 1)}<p>«Quita a <b>${esc(f.nombre)}</b>. Ese pasó por allí.»</p></div><div class="cromos mt">${cromo(f, 0, "fu").replace("data-cr=", "data-x9=")}</div><button class="am x mt" id="nq"><b>Buscar a otro</b></button>`, "Lo dejo", "txt");
+              Mun.pinta(hoja);
+              hoja.querySelector("#nq").onclick = () => elige(j);
+              return;
+            }
+            const i = PUESTO.map((p, j) => [p, j]).filter(([p]) => p === f.pos).sort((a, b) => (o[a[1]] ? de[o[a[1]]].fu : 0) - (o[b[1]] ? de[o[b[1]]].fu : 0));
             abre(`<div class="niq">${Mun.html("nico", "", 1)}<p>«<b>${esc(f.nombre)}</b>. Ese vale seguro. ¿Dónde lo pongo?»</p></div><div class="cromos mt">${cromo(f, 0, "fu").replace("data-cr=", "data-x9=")}</div>${i.map(([, j]) => `<button class="l x mt" data-j="${j}">Por ${o[j] ? esc(muestra(de[o[j]])) : "el canterano"}</button>`).join("")}`, "No lo pongo");
             Mun.pinta(hoja);
             hoja.querySelectorAll("[data-j]").forEach((b) => b.onclick = () => {
@@ -4140,12 +4320,12 @@ const Historia = (X) => {
         };
       };
       const elige = (i) => {
-        const L = alb.mios.filter((f) => f.pos === PUESTO[i] && (!o.includes(f.id) || o[i] === f.id)).sort((x, y) => (o[i] === y.id) - (o[i] === x.id) || y.fu - x.fu || x.nombre.localeCompare(y.nombre, "es"));
+        const L = alb.mios.filter((f) => f.pos === PUESTO[i] && (!o.includes(f.id) || o[i] === f.id)).sort((x, y) => (o[i] === y.id) - (o[i] === x.id) || fu.has(x.id) - fu.has(y.id) || nue.has(y.id) - nue.has(x.id) || y.fu - x.fu || x.nombre.localeCompare(y.nombre, "es"));
         let q = "";
         abre(`<h2>${POS[PUESTO[i]]}</h2>${C ? `<p class="al-re">${condTx(C)}</p>` : ""}${L.length > 12 ? '<label class="vh" for="aq">Buscar</label><input id="aq" autocomplete="off" placeholder="Nombre, país o año">' : ""}<div class="alis" id="al"></div>`);
         const li = () => {
           const z = nor(q), M = (z ? L.filter((f) => nor(f.nombre + " " + muestra(f) + " " + PAIS[f.pais] + " " + f.ano).includes(z)) : L).slice(0, 90);
-          hoja.querySelector("#al").innerHTML = (o[i] && !z ? `<button type="button" data-el="0"><span>${prenda({ ...K, num: i + 1, nom: "" }, { liso: 1 })}</span><b>Un canterano<small>Cumple siempre</small></b><em class="num">${cant}</em></button>` : "") + M.map((f) => `<button type="button" data-el="${f.id}" ${o[i] === f.id ? 'aria-current="true"' : ""}><span>${prenda(espalda(f), { liso: 1 })}</span><b>${esc(f.nombre)}<small>${PAIS[f.pais]}, ${f.ano}</small></b><em class="num">${f.fu}</em></button>`).join("") || '<p class="soft mt">Nadie con ese nombre.</p>';
+          hoja.querySelector("#al").innerHTML = (o[i] && !z ? `<button type="button" data-el="0"><span>${prenda({ ...K, num: i + 1, nom: "" }, { liso: 1 })}</span><b>Un canterano<small>Cumple siempre</small></b><em class="num">${cant}</em></button>` : "") + M.map((f) => `<button type="button" data-el="${f.id}" ${o[i] === f.id ? 'aria-current="true"' : ""} ${fu.has(f.id) ? "disabled" : ""}><span>${prenda(espalda(f), { liso: 1 })}</span><b>${esc(f.nombre)}<small>${fu.has(f.id) ? `${PILA(0)} Descansa hoy` : `${PAIS[f.pais]}, ${f.ano}${nue.has(f.id) ? ". <s>Recién llegado</s>" : Tc === "estreno" && !f.pj ? ". <s>Sin estrenar</s>" : ""}${un.has(f.id) ? ` ${PILA(1)}` : ""}`}</small></b><em class="num">${f.fu}</em></button>`).join("") || '<p class="soft mt">Nadie con ese nombre.</p>';
         };
         li();
         const en = hoja.querySelector("#aq");
@@ -4155,7 +4335,7 @@ const Historia = (X) => {
         };
         hoja.querySelector("#al").onclick = (e) => {
           const b = e.target.closest("[data-el]");
-          if (!b) return;
+          if (!b || b.disabled) return;
           o[i] = +b.dataset.el;
           Son.nota(523, 0, 0.12, 0.14);
           cierra();
@@ -4190,9 +4370,10 @@ const Historia = (X) => {
     };
     h.append(d);
     if (!co) return cara();
-    const n = e.eq.length, si = new Set(co.si), K = mio(), bien = co.falta === 0;
-    d.innerHTML = `<div class="rev"><p class="rev-c">${condTx(co)}</p><div class="rev-g">${e.eq.map((id, i2) => {
+    const n = co.t === "linea" ? co.n : e.eq.length, si = new Set(co.si), K = mio(), bien = co.falta === 0;
+    d.innerHTML = `<div class="rev"><p class="rev-c">${condTx(co)}</p><div class="rev-g ${n < 5 ? "l" + n : ""}">${e.eq.map((id, i2) => {
       const f = de[id], k2 = !id && co.t !== "tope" && co.t !== "juntos" || si.has(id);
+      if (co.t === "linea" && !({ DEF: [1, 4], MED: [5, 7], DEL: [8, 10] }[co.l] || [0, 10]).reduce((a, b) => i2 >= a && i2 <= b)) return "";
       return `<span data-k="${+k2}">${prenda(f ? espalda(f) : { ...K, num: i2 + 1, nom: "" }, { liso: 1 })}<b>${f ? esc(dorsal(f.nombre, f.pais)) : "Canterano"}</b><i>${k2 ? ICO.si : ""}</i></span>`;
     }).join("")}</div><div class="rev-f"></div></div>`;
     const S = [...d.querySelectorAll(".rev-g span")];
@@ -4209,7 +4390,7 @@ const Historia = (X) => {
         return setTimeout(sig, quieto() ? 15 : ok1 ? 190 : 95);
       }
       const f = d.querySelector(".rev-f");
-      f.innerHTML = bien ? `<b class="ok">Alineación perfecta</b><p>+4 de fuerza y más balones al acabar.</p>` : `<b>${co.falta === 1 ? "Falta uno" : `Faltan ${co.falta}`}</b><p>−${3 * co.falta} de fuerza. Mira sus carreras en el álbum y la próxima no se te escapa.</p>`;
+      f.innerHTML = bien ? `<b class="ok">Alineación perfecta</b><p>+4 de fuerza y más balones al acabar.</p>` : `<b>${co.falta === 1 ? "Falta uno" : `Faltan ${co.falta}`}</b><p>−${3 * co.falta} de fuerza. ${["pais", "cont", "antes", "desde", "dec", "paises", "decadas", "estreno", "letra", "tope", "juntos"].includes(co.t === "linea" ? co.s : co.t) ? "La próxima sale mejor." : "Mira sus carreras en el álbum y la próxima no se te escapa."}</p>`;
       bien ? Son.bien(3) : Son.mal();
       vibra(bien ? [30, 40, 80] : 60);
       d.classList.add("ve");
@@ -4244,7 +4425,7 @@ const Historia = (X) => {
     return L[Math.floor(Math.random() * L.length)];
   };
   async function acta(e, cierraP, yo, rk, h) {
-    var _a, _b;
+    var _a, _b, _c, _d;
     const g = e.si.g, gana = g.pasa, emp = !gana && e.gl === e.gv, rey = h === "rey", po = h === "postal";
     if (e.balones != null) X.ini.balones = e.balones;
     if (e.cofre) X.ini.cofre = e.cofre;
@@ -4261,7 +4442,7 @@ const Historia = (X) => {
     const fr = rey || po ? null : e.cond && e.cond.falta ? dela("k") : g.clava && Math.random() < 0.5 ? dela("c") : gana && e.gl - e.gv >= 3 ? dela("G") : dela(gana ? "g" : emp ? "e" : "p"), d = document.createElement("div");
     d.className = "pd-fin " + (gana ? "g" : emp ? "e" : "p");
     d.innerHTML = `<div class="pd-fc">${gana ? '<div class="ray"></div>' : ""}<h2 style="--n:${TT.length}">${TT}</h2><div class="pd-mr"><span>${prenda(yo)}</span><strong class="num">${e.gl}–${e.gv}</strong><span>${prenda(rk)}</span></div>${e.pe ? `<p class="pd-pe num">${e.pe.gy}–${e.pe.gs} en los penaltis</p>` : ""}${Object.keys(gol).length ? `<p class="pd-go">${ICO.balon}${Object.entries(gol).map(([k, x]) => `<span class="gl0">${esc(k)} <span class="num">${x.join(", ")}</span></span>`).join(" ")}</p>` : ""}
-  <div class="pd-pr0"><div>${BAL}<b class="num" id="pb">+${g.balones + (g.extra || 0)}</b><span>balones</span></div><div><i class="xp">XP</i><b class="num">+${g.exp}</b><span>a cada uno</span></div>${rey ? `<div><i class="xp pu">${CORONA}</i><b class="num">${g.racha}</b><span>${g.racha ? "seguidas" : "y a empezar"}</span></div>` : g.puesto ? `<div><i class="xp pu ${g.antes && g.puesto < g.antes ? "up" : ""}">${g.puesto}.º</i><b class="num">${g.jornada}/${g.jornadas}</b><span>jornada</span></div>` : ""}</div>${g.clava ? '<p class="cvd">Alineación perfecta: van incluidos los balones extra.</p>' : ""}
+  <div class="pd-pr0"><div>${BAL}<b class="num" id="pb">+${g.balones + (g.extra || 0)}</b><span>balones</span></div><div><i class="xp">XP</i><b class="num">+${g.exp}</b><span>a cada uno</span></div>${rey ? `<div><i class="xp pu">${CORONA}</i><b class="num">${g.racha}</b><span>${g.racha ? "seguidas" : "y a empezar"}</span></div>` : g.puesto ? `<div><i class="xp pu ${g.antes && g.puesto < g.antes ? "up" : ""}">${g.puesto}.º</i><b class="num">${g.jornada}/${g.jornadas}</b><span>jornada</span></div>` : ""}</div>${g.clava ? '<p class="cvd">Alineación perfecta: van incluidos los balones extra.</p>' : ""}${((_c = g.debut) == null ? void 0 : _c.length) && H.total ? `<p class="dbt">${ICO.balon}<span>${g.debut.length > 1 ? "Debutan" : "Debuta"} <b>${esc(enL(g.debut, 3))}</b></span></p>` : ""}${((_d = g.fundidos) == null ? void 0 : _d.length) ? `<p class="dbt f">${PILA(0)}<span><b>${esc(enL(g.fundidos, 3))}</b> ${g.fundidos.length > 1 ? "descansan" : "descansa"} en el siguiente</span></p>` : ""}
   ${rey ? `<p>${gana ? g.cofre ? "Cinco seguidas: te llevas un cofre sorpresa." : g.racha < 5 && g.racha ? `A ${5 - g.racha} de las cinco. El siguiente viene más fuerte.` : "El siguiente viene más fuerte." : g.antes ? `Se acabó en ${g.antes}. Tu récord es ${g.record}.` : "El que gana se queda. A la próxima."}</p>` : po ? `<p>${g.sello ? "Postal sellada en oro." : gana ? "Ya la tenías sellada, pero sienta igual de bien." : "Se puede repetir cuantas veces quieras."}</p>` : ""}${fr ? `<div class="fra">${Mun.html(fr[0], "", 1)}<p><b>${GENTE[fr[0]][0]}</b>${esc(rep(fr[1]))}</p></div>` : ""}
   ${cre.length && !rey ? `<h3>${li.length ? li.length === 1 ? "Uno puede subir de nivel" : `${li.length} pueden subir de nivel` : "Tus jugadores crecen"}</h3><ul class="pd-cr0">${cre.slice(0, 3).map((f) => `<li class="${sube1(f) ? "li" : ""}"><span>${prenda(espalda(f), { vb: "34 4 132 176" })}</span><b>${esc(dorsal(f.nombre, f.pais))}</b><i class="nvn ${f.es ? "es" : ""}">${f.es || f.n}</i><span class="nvb"><u style="width:${f.cu ? Math.min(100, 100 * f.x / f.cu[0]).toFixed(0) : 100}%"></u></span></li>`).join("")}</ul>` : ""}
   <div class="pd-bo"><button class="am x" id="f1"><b>${rey ? gana ? "El siguiente" : "Volver a la cola" : "Seguir"}</b></button>${li.length && !rey ? '<button class="l x" id="f3">Subirlos de nivel</button>' : ""}${rey ? '<button class="txt" id="f2">Dejarlo aquí</button>' : ""}</div></div>`;
@@ -4450,7 +4631,7 @@ const Historia = (X) => {
     clearInterval(tic);
     let g;
     try {
-      [g, X.ini] = await Promise.all([Api.rpc("t_historia"), (_a = X.ini) != null ? _a : Api.rpc("t_inicio")]);
+      [g, X.ini] = await Promise.all([Api.rpc("t_historia2"), (_a = X.ini) != null ? _a : Api.rpc("t_inicio")]);
     } catch (e) {
       return falla(e, club);
     }
@@ -4586,7 +4767,7 @@ const Historia = (X) => {
     clearInterval(tic);
     let g;
     try {
-      [g, X.ini] = await Promise.all([Api.rpc("t_historia"), (_a = X.ini) != null ? _a : Api.rpc("t_inicio")]);
+      [g, X.ini] = await Promise.all([Api.rpc("t_historia2"), (_a = X.ini) != null ? _a : Api.rpc("t_inicio")]);
     } catch (e) {
       return falla(e, () => postales());
     }
@@ -4676,7 +4857,7 @@ const Historia = (X) => {
     clearInterval(tic);
     let g;
     try {
-      [g, X.ini] = await Promise.all([Api.rpc("t_historia"), Api.rpc("t_inicio")]);
+      [g, X.ini] = await Promise.all([Api.rpc("t_historia2"), Api.rpc("t_inicio")]);
     } catch (e) {
       return falla(e, pista);
     }
@@ -4702,7 +4883,7 @@ const Historia = (X) => {
     };
   }
   return { historia, club, postales, pista, maqueta, prologo: async () => {
-    H = await Api.rpc("t_historia");
+    H = await Api.rpc("t_historia2");
     if (H.club) return true;
     return await cuentaPendientes() !== null;
   }, get h() {
@@ -4866,6 +5047,137 @@ const Avisos = (() => {
     vez = null;
     obra0 = "";
   }, al };
+})();
+</script>
+<script>
+const Anuncios = /* @__PURE__ */ (() => {
+  const CASA = [
+    { f: "esc-bar.webp", q: "paco", m: "Bar La Escuadra", t: "El café más malo y el futbolín más justo de la ciudad.", p: "Tortilla, sí. Fiado, no.", n: [262, 330, 392, 523] },
+    { f: "esc-futbolin.webp", m: "@trotagol", t: "La portada de tu club merece salir en más sitios.", p: "Estamos en Instagram y en TikTok.", b: "Ver el Instagram", u: "https://www.instagram.com/trotagol/", n: [392, 494, 587, 784] },
+    { f: "esc-autobus.webp", q: "valdes", m: "Autocares Valdés", t: "Salimos tarde. Pero llegamos.", p: "Ventanilla o pasillo, lo que quede.", n: [196, 247, 294, 392] },
+    { f: "taquilla.webp", m: "Se busca rival", t: "Tu primo dice que sabe más de fútbol que tú.", p: "Crea un grupo, pásale el código y que lo demuestre.", b: "Crear un grupo", h: "grupos", n: [330, 392, 494, 659] },
+    { f: "esc-calle.webp", q: "bufalo", m: "Gimnasio El Búfalo", t: "El primer mes, gratis. Al segundo no ha llegado nadie.", p: "Pesas de verdad. Espejos, ninguno.", n: [131, 165, 196, 262] },
+    { f: "esc-aeropuerto.webp", m: "Agencia L.", t: "Viaja a donde quieras. No hace falta que digas a quién buscas.", p: "Enviamos postales a todo el mundo.", n: [294, 349, 440, 587] },
+    { f: "esc-mesa.webp", q: "marga", m: "La Farola", t: "El único periódico que cuenta lo que pasa en tu campo.", p: "Mañana, en portada, tú.", n: [330, 415, 494, 659] },
+    { f: "esc-despacho.webp", q: "nico", m: "Clases de repaso con Nico", t: "Once años y se sabe todas las carreras de memoria.", p: "Matemáticas no da.", n: [440, 554, 659, 880] }
+  ];
+  const C = () => {
+    var _a;
+    return ((_a = window.CONFIG) == null ? void 0 : _a.anuncios) || {};
+  }, espera = (ms) => new Promise((r) => setTimeout(r, ms));
+  async function red() {
+    var _a;
+    const A = C();
+    if (!A.activo) return null;
+    if ((_a = window.Nativo) == null ? void 0 : _a.premio) return Nativo.premio(A).catch(() => null);
+    if (typeof window.adBreak !== "function") return null;
+    return Promise.race([new Promise((r) => {
+      let v = null;
+      try {
+        adBreak({ type: "reward", name: "cofre", beforeReward: (ve) => ve(), adViewed: () => {
+          v = true;
+        }, adDismissed: () => {
+          v = false;
+        }, adBreakDone: () => r(v) });
+      } catch {
+        r(null);
+      }
+    }), espera(9e4).then(() => null)]);
+  }
+  const cual = (ini) => {
+    var _a;
+    const P = (_a = ini.anuncio) == null ? void 0 : _a.patro;
+    if (P) return { patro: P, m: P.nombre, t: P.frase || "", u: P.enlace, b: P.enlace ? "Visitar" : "", n: [392, 494, 587, 784] };
+    let k = 0;
+    try {
+      k = +localStorage.getItem("tm.anc") || 0;
+      localStorage.setItem("tm.anc", k + 1);
+    } catch {
+    }
+    return CASA[k % CASA.length];
+  };
+  const SEG = 8;
+  function casa(ini, quieto) {
+    return new Promise((fin) => {
+      const a = cual(ini), P = a.patro, e = document.createElement("div");
+      e.className = "anc" + (P ? " pat" : "");
+      e.setAttribute("role", "dialog");
+      e.setAttribute("aria-modal", "true");
+      e.setAttribute("aria-label", "Anuncio: " + a.m);
+      if (P) e.style.cssText = `--pf:#${P.fondo};--pl:#${P.letra}`;
+      e.innerHTML = `<div class="anc-f">${P ? "" : `<i style="background-image:url(${a.f})"></i>`}</div><div class="anc-t"><b>Publicidad</b><span>${P ? "Patrocinador de hoy" : "De la casa"}</span></div><button class="anc-x" aria-label="Salir sin el cofre">${ICO.no}</button><div class="anc-c">${a.q ? `<span class="anc-m">${Mun.html(a.q)}</span>` : ""}<h2 style="--n:${a.m.length}">${esc(a.m)}</h2><p>${esc(a.t)}</p>${a.p ? `<small>${esc(a.p)}</small>` : ""}${a.b ? `<a class="l" ${a.h ? `href="#${a.h}" data-ah` : `href="${esc(a.u)}" target="_blank" rel="${P ? "sponsored nofollow " : ""}noopener"`}>${esc(a.b)}</a>` : ""}</div><div class="anc-b"><span class="anc-l"><i></i></span><button class="am x" disabled><b>Tu cofre, en <span class="num">${SEG}</span></b></button></div>`;
+      document.body.append(e);
+      const antes = document.body.style.overflow;
+      document.body.style.overflow = "hidden";
+      Mun.pinta(e);
+      const q = (x) => e.querySelector(x), b = q(".am"), t0 = performance.now();
+      let vivo = true;
+      const sal = (ok, nav) => {
+        if (!vivo) return;
+        vivo = false;
+        clearInterval(tic);
+        removeEventListener("hashchange", va);
+        e.classList.add("va");
+        setTimeout(() => e.remove(), quieto ? 0 : 220);
+        document.body.style.overflow = antes;
+        fin(ok);
+      }, va = () => sal(false);
+      addEventListener("hashchange", va);
+      a.n.forEach((f, i) => Son.nota(f, 0.12 + i * 0.13, 0.3, 0.14));
+      Son.nota(a.n[3], 0.72, 0.9, 0.12);
+      const tic = setInterval(() => {
+        const s = SEG - (performance.now() - t0) / 1e3;
+        q(".anc-l i").style.width = Math.min(100, 100 - 100 * s / SEG) + "%";
+        if (s > 0) {
+          q(".anc-b .num") && (q(".anc-b .num").textContent = Math.ceil(s));
+          return;
+        }
+        clearInterval(tic);
+        b.disabled = false;
+        b.innerHTML = "<b>Recoger el cofre</b>";
+        b.focus({ preventScroll: true });
+        Son.bien(1);
+        e.classList.add("ya");
+      }, 100);
+      b.onclick = () => sal(true);
+      q(".anc-x").onclick = () => sal(false);
+      const ah = q("[data-ah]");
+      if (ah) ah.onclick = (x) => {
+        if (!e.classList.contains("ya")) {
+          x.preventDefault();
+        }
+      };
+    });
+  }
+  let ocu = false;
+  async function cofre({ ini, abre, avisa, quieto }) {
+    var _a;
+    if (ocu) return false;
+    ocu = true;
+    try {
+      Son.listo();
+      await Api.rpc("t_anuncio", { paso: "empieza" });
+      const mus = (_a = Son.pistaDe) == null ? void 0 : _a.call(Son);
+      let ok = await red();
+      if (ok === null) ok = await casa(ini, quieto);
+      if (!ok) {
+        avisa("Sin ver el anuncio entero no hay cofre. Puedes volver cuando quieras.");
+        return false;
+      }
+      const r = await Api.rpc("t_anuncio", { paso: "acaba" });
+      ini.cofre = r.cofre;
+      ini.anuncio = { quedan: r.quedan, patro: r.patro };
+      await new Promise((z) => abre("anuncio", z, 1));
+      return true;
+    } catch (x) {
+      avisa(x.message);
+      if (x.codigo === "anuncio_tope") ini.anuncio = { ...ini.anuncio, quedan: 0 };
+      return false;
+    } finally {
+      ocu = false;
+    }
+  }
+  return { cofre, CASA };
 })();
 </script>
 <script>
@@ -5155,7 +5467,7 @@ const App = { teclado: null, sel: null };
     const c = d.cofre, k = d.copa, h = k == null ? void 0 : k.hoy;
     if (!c) return "";
     const n = c.listos.length, ya = Object.values(d.juegos).some((x) => x.fin), am = (_a2 = d.mediados) == null ? void 0 : _a2.includes("copa");
-    return `<div class="fil0">${solo === "copa" ? "" : `<a class="fl0 fc ${n ? "listo" : ""}" href="#cofre"><span class="vi">${cajon(n ? c.listos[0] : c.tipo)}</span><span class="tx"><b>${n ? n > 1 ? `${n} cofres por abrir` : NOMC(c.listos[0]) : "Próximo cofre"}</b>${n ? `<small>${n > 1 ? `El primero, ${c.listos[0] === "sorpresa" ? "sorpresa" : "de " + c.listos[0]}` : "Es tuyo. Ábrelo cuando quieras"}</small>` : `<span class="barra0"><i style="width:${Math.max(6, 100 * (c.puntos - c.desde) / (c.hasta - c.desde)).toFixed(0)}%"></i><span class="num">${mil(c.puntos)} / ${mil(c.hasta)}</span></span>`}</span>${n ? "<u>Abrir</u>" : ICO.mas}</a>`}
+    return `<div class="fil0">${solo === "copa" ? "" : `<a class="fl0 fc ${n ? "listo" : ""}" href="#cofre"><span class="vi">${cajon(n ? c.listos[0] : c.tipo)}</span><span class="tx"><b>${n ? n > 1 ? `${n} cofres por abrir` : NOMC(c.listos[0]) : "Próximo cofre"}</b>${n ? `<small>${n > 1 ? `El primero, ${{ sorpresa: "sorpresa", anuncio: "del patrocinador" }[c.listos[0]] || "de " + c.listos[0]}` : "Es tuyo. Ábrelo cuando quieras"}</small>` : `<span class="barra0"><i style="width:${Math.max(6, 100 * (c.puntos - c.desde) / (c.hasta - c.desde)).toFixed(0)}%"></i><span class="num">${mil(c.puntos)} / ${mil(c.hasta)}</span></span>`}</span>${n ? "<u>Abrir</u>" : ICO.mas}</a>`}
   <a class="fl0 fk" href="#copa"><span class="vi"><img src="copa.webp" width="86" height="106" alt="">${h ? "" : prenda(kitPais(k.rival), { liso: 1 })}</span><span class="tx"><b>${h ? h.pasa ? h.ronda === 6 ? "¡Campeón!" : `${RONDA[h.ronda]} superada` : "Fuera de La Copa" : `La Copa: ${PAIS[k.rival]}`}</b><small>${h ? h.pasa ? `Ganaste ${h.gf}–${h.gc}${h.pf != null ? " y en penaltis" : ""}. Mañana, más` : "Mañana empieza otra" : am ? "Tienes el partido a medias" : ya ? `${RONDA[k.ronda]}. Uno al día` : `${RONDA[k.ronda]}. Antes, un juego`}</small></span>${!h && ya ? `<u>${am ? "Seguir" : "Jugar"}</u>` : ICO.mas}</a></div>`;
   };
   const tuyo = (d, h, nueva) => {
@@ -5163,7 +5475,7 @@ const App = { teclado: null, sel: null };
     if (!d.cofre) return "";
     const L = d.historia, D = (L == null ? void 0 : L.d) || 1, m5 = (_a2 = d.mediados) == null ? void 0 : _a2.includes("liga"), p = d.premio || 0, fi = (L == null ? void 0 : L.liga_ok) && L.media >= L.llave && !L.intento, ob = L == null ? void 0 : L.obra, toca = (L == null ? void 0 : L.club) && (((_b = L.postales) == null ? void 0 : _b.length) || L.ojeo === 0 || ob && !ob.queda);
     const que = m5 ? "Dejaste un partido a medias." : !(L == null ? void 0 : L.club) ? "En el futbolín del Bar La Escuadra falta un muñeco. Empieza ahí." : fi ? "Tienes las dos llaves. Hoy se puede jugar la final." : ob && !ob.queda ? "La obra del club ha terminado." : ((_c = L.postales) == null ? void 0 : _c.length) ? "Ha llegado una postal. No tiene remite." : L.ojeo === 0 ? "Ha vuelto el ojeador con tres nombres." : L.repesca ? "Te espera la repesca contra el campeón." : L.puesto ? `${esc(L.club)} va ${L.puesto}.º. Quedan ${pl(L.js - L.j, "jornada", "jornadas")}.` : `${esc(L.club)} empieza la liga de ${DIVI[D]}.`;
-    return `<div class="w tuy"><a class="tph" href="#historia">${Hist.maqueta(D)}<span class="tx1"><small>${(L == null ? void 0 : L.club) ? `Capítulo ${D}` : "La historia"}</small><b class="t">${CAPS[D][0]}</b><i>${que}</i></span><span class="pre ${(L == null ? void 0 : L.club) ? "" : "pla2"}">${siete(h, p)}<em>${queda(d, h)}</em><u class="${m5 || p || fi || toca || !(L == null ? void 0 : L.club) ? "" : "es"}">${m5 ? "Seguir" : !(L == null ? void 0 : L.club) ? "Empezar" : p ? "Jugar" : "Entrar"}</u></span></a>${nueva ? "" : filas(d)}</div>`;
+    return `<div class="w tuy"><a class="tph" href="#historia">${Hist.maqueta(D)}<span class="tx1"><small>${(L == null ? void 0 : L.club) ? `Capítulo ${D}` : "La historia"}</small><b class="t">${CAPS[D][0]}</b><i>${que}</i></span><span class="pre pla2">${siete(h, p)}<em>${queda(d, h)}</em><u class="${m5 || p || fi || toca || !(L == null ? void 0 : L.club) ? "" : "es"}">${m5 ? "Seguir" : !(L == null ? void 0 : L.club) ? "Empezar" : p ? "Jugar" : "Entrar"}</u></span></a>${nueva ? "" : filas(d)}</div>`;
   };
   const anuncio = (p) => p ? `<a class="patro" ${p.enlace ? `href="${esc(p.enlace)}" target="_blank" rel="sponsored nofollow noopener"` : ""} data-pt="${p.id}"><small>Publicidad</small><b style="background:#${p.fondo};color:#${p.letra}">${esc(p.nombre)}</b><span>${esc(p.frase)}</span></a>` : "";
   const mini = (x, hoyF) => {
@@ -6157,12 +6469,13 @@ ${G.em(e)}`);
       }
     });
   }
-  const NOMC = (t) => t === "sorpresa" ? "Cofre sorpresa" : `Cofre de ${t}`, SALE = { sorpresa: [60, 32, 8], bronce: [82, 16, 2], plata: [55, 40, 5], oro: [30, 55, 15] }, SEGURO = { sorpresa: "Un cromo especial", bronce: "Tres cromos especiales", plata: "Tres cromos y uno, al menos, de Noche grande", oro: "Tres cromos y uno Eterno seguro" };
+  const NOMC = (t) => t === "sorpresa" ? "Cofre sorpresa" : t === "anuncio" ? "Cofre del patrocinador" : `Cofre de ${t}`, SALE = { sorpresa: [60, 32, 8], bronce: [82, 16, 2], plata: [55, 40, 5], oro: [30, 55, 15] }, SEGURO = { sorpresa: "Un cromo especial", anuncio: "Dos futbolistas que no tienes", bronce: "Tres cromos especiales", plata: "Tres cromos y uno, al menos, de Noche grande", oro: "Tres cromos y uno Eterno seguro" };
   const NUMDE = (n) => {
     const x = NOMBRES.find((k) => k[1] === n);
     return x ? DORSALES[x[0] - 1] : 0;
   };
   const REV = (e) => `<span class="cr dorso d${e}"><span class="ca"><svg viewBox="0 0 132 176" aria-hidden="true"><path d="M7 7h118v162H7Z" fill="none" stroke="#ffffff2e" stroke-width="1.200"/><path d="M12 12h108v152H12Z" fill="none" stroke="currentColor" stroke-width="1.600"/><path d="M12 88h26m56 0h26" stroke="currentColor" stroke-width="1.200" opacity=".6"/><circle cx="66" cy="88" r="38" fill="none" stroke="currentColor" stroke-width="1.200" opacity=".6"/><g transform="translate(36 58) scale(2.500)">${ICO.balon.replace(/^<svg[^>]*>|<\/svg>$/g, "")}</g></svg></span></span>`;
+  const CUANTOS = (t) => ({ sorpresa: 1, anuncio: 2 })[t] || 3;
   const pasoCofre = (i) => i ? i * 1e3 : 300, tipoCofre = (i) => !i ? "plata" : i % 20 === 0 ? "oro" : i % 5 === 0 ? "plata" : "bronce";
   async function cofre() {
     carga();
@@ -6200,16 +6513,32 @@ ${G.em(e)}`);
       var _a2;
       return (_a2 = ini.juegos[j]) == null ? void 0 : _a2.fin;
     }) ? "Jugar La Copa" : "Jugar y sumar"}</b></a>`}</div></section>
-  <section class="cam0"><div class="w"><h2>Tu camino</h2><p><b class="num">${mil(c.puntos)}</b> puntos</p></div><div class="desl" id="ds"><ol style="width:${28 + (ult2 - pri + 2) * PASO}px"><span class="lin0"><i style="width:${hoyX}px"></i></span><span class="tu" style="left:${hoyX}px">${prenda(kitDe(ini.apodo, ini.camiseta), { liso: 1 })}</span>${nodos}</ol></div><p class="w soft">Hay más por ganar: el escondido de cada día, la pizarra de la semana, la colección de figuras y La Copa.</p></section>`;
+  ${filaAnu()}<section class="cam0"><div class="w"><h2>Tu camino</h2><p><b class="num">${mil(c.puntos)}</b> puntos</p></div><div class="desl" id="ds"><ol style="width:${28 + (ult2 - pri + 2) * PASO}px"><span class="lin0"><i style="width:${hoyX}px"></i></span><span class="tu" style="left:${hoyX}px">${prenda(kitDe(ini.apodo, ini.camiseta), { liso: 1 })}</span>${nodos}</ol></div><p class="w soft">Hay más por ganar: el escondido de cada día, la pizarra de la semana, la colección de figuras y La Copa.</p></section>`;
     const d = $("#ds");
     d.scrollLeft = hoyX - d.clientWidth / 2 + 30;
     $("#qs").onclick = queSale;
+    ataAnu(sala);
     for (const b of [$("#ab"), $("#bx")]) if (b) b.onclick = () => abreCofre(t);
   }
+  const filaAnu = (tx = "Dos futbolistas que no tienes, a cambio de un anuncio") => {
+    var _a2;
+    return ((_a2 = ini.anuncio) == null ? void 0 : _a2.quedan) > 0 ? `<div class="w anf"><button class="fl0 anu" data-anu><span class="vi">${cajon("anuncio")}</span><span class="tx"><b>Cofre del patrocinador</b><small>${tx}. ${ini.anuncio.quedan === 1 ? "Hoy te queda uno" : `Hoy te quedan ${ini.anuncio.quedan}`}.</small></span><u>Ver</u></button></div>` : "";
+  };
+  const verAnuncio = () => Anuncios.cofre({ ini, abre: abreCofre, avisa: App.avisa, quieto: quieto() }).then((ok) => {
+    if (ok) alb = null;
+    return ok;
+  }), ataAnu = (luego) => $$("[data-anu]").forEach((b) => b.onclick = async () => {
+    b.disabled = true;
+    const n = turno, ok = await verAnuncio();
+    if (n === turno) {
+      if (ok) luego();
+      else b.disabled = false;
+    }
+  });
   const queSale = () => abre(`<h2>Qué puede salir</h2><div class="tresed mt">${[1, 2, 3].map((e) => `<div>${cromo({ nombre: EDI[e], pais: ["", "BRA", "ARG", "ESP"][e], pos: "DEL", ano: 1995, nivel: 1, e, id: 0 }, 0).replace('type="button"', 'type="button" tabindex="-1" disabled')}</div>`).join("")}</div>
   <table class="prob mt"><thead><tr><th>Cromo</th><th>Sorpresa</th><th>Bronce</th><th>Plata</th><th>Oro</th></tr></thead><tbody>${[1, 2, 3].map((e) => `<tr><td><b>${EDI[e]}</b> +${MASF[e]}</td>${["sorpresa", "bronce", "plata", "oro"].map((x) => `<td class="num">${SALE[x][e - 1]} %</td>`).join("")}</tr>`).join("")}</tbody></table>
-  <p class="soft mt" style="text-align:left">El sorpresa trae un cromo; los demás, tres. El de plata lleva al menos uno de Noche grande, y el de oro, un Eterno seguro. El + es la fuerza extra en La Copa. Nunca sale repetido: si ya tenías al futbolista, su cromo mejora.</p><p class="soft mt" style="text-align:left">El primero, de plata, llega a los 300 puntos. Luego hay uno cada 1.000: de bronce, de plata cada 5.000 y de oro cada 20.000. El sorpresa se esconde cada día en uno de los siete juegos. Con los tres retos de la pizarra ganas uno de plata; con las siete figuras de la semana o La Copa, uno de oro. Solo se consiguen jugando: no se venden ni dan ventaja en el Mundial ni en los grupos.</p>`);
-  const TINTE = { 1: ["#d9f1ff", "#6fc3ff"], 2: ["#8fb4ff", "#2f6bff"], 3: ["#ffe69a", "#ffb300"] }, CUADROS = 12;
+  <p class="soft mt" style="text-align:left">El sorpresa trae un cromo; los demás, tres. El de plata lleva al menos uno de Noche grande, y el de oro, un Eterno seguro. El + es la fuerza extra en La Copa. Nunca sale repetido: si ya tenías al futbolista, su cromo mejora.</p><p class="soft mt" style="text-align:left">El primero, de plata, llega a los 300 puntos. Luego hay uno cada 1.000: de bronce, de plata cada 5.000 y de oro cada 20.000. El sorpresa se esconde cada día en uno de los siete juegos. Con los tres retos de la pizarra ganas uno de plata; con las siete figuras de la semana o La Copa, uno de oro. El del patrocinador trae dos futbolistas que no tienes a cambio de ver un anuncio, hasta tres al día. Ninguno se vende ni da ventaja en el Mundial ni en los grupos.</p>`);
+  const TINTE = { 0: ["#e6edfb", "#7f93c4"], 1: ["#d9f1ff", "#6fc3ff"], 2: ["#8fb4ff", "#2f6bff"], 3: ["#ffe69a", "#ffb300"] }, CUADROS = 12;
   async function abreCofre(t, luego, guiado) {
     const n = turno;
     Son.listo();
@@ -6218,7 +6547,7 @@ ${G.em(e)}`);
     e.className = `ap0 t-${t}`;
     e.setAttribute("role", "dialog");
     e.setAttribute("aria-label", `Abriendo: ${NOMC(t).toLowerCase()}`);
-    e.innerHTML = `<div class="fondo"></div><div class="velo"></div><div class="ray"></div><div class="huecos">${"<i></i>".repeat(t === "sorpresa" ? 1 : 3)}</div><div class="bx"><span class="halo"></span><span class="som"></span><span class="onda"></span><span class="bau"><span class="sec" style="background-image:url(cofre-${t}.webp)"></span></span><em class="num" hidden></em></div><div class="esce" id="es0"></div><div class="dice" id="di0" aria-live="polite"></div><p class="tqs" id="tc0" hidden></p><div class="fl"></div><button class="son" id="so0" aria-label="Sonido" aria-pressed="${!Son.mudo}">${T(Son.mudo ? "M4 9.500v5h3.500l5 4v-13l-5 4ZM16 9.500l5 5M21 9.500l-5 5" : "M4 9.500v5h3.500l5 4v-13l-5 4ZM16 8.500c1.800 1.800 1.800 5.200 0 7M18.500 6c3.300 3.300 3.300 8.700 0 12")}</button><button class="txt" id="sl0">Saltar</button>`;
+    e.innerHTML = `<div class="fondo"></div><div class="velo"></div><div class="ray"></div><div class="huecos">${"<i></i>".repeat(CUANTOS(t))}</div><div class="bx"><span class="halo"></span><span class="som"></span><span class="onda"></span><span class="bau"><span class="sec" style="background-image:url(cofre-${t}.webp)"></span></span><em class="num" hidden></em></div><div class="esce" id="es0"></div><div class="dice" id="di0" aria-live="polite"></div><p class="tqs" id="tc0" hidden></p><div class="fl"></div><button class="son" id="so0" aria-label="Sonido" aria-pressed="${!Son.mudo}">${T(Son.mudo ? "M4 9.500v5h3.500l5 4v-13l-5 4ZM16 9.500l5 5M21 9.500l-5 5" : "M4 9.500v5h3.500l5 4v-13l-5 4ZM16 8.500c1.800 1.800 1.800 5.200 0 7M18.500 6c3.300 3.300 3.300 8.700 0 12")}</button><button class="txt" id="sl0">Saltar</button>`;
     document.body.append(e);
     document.body.style.overflow = "hidden";
     const q = (x2) => e.querySelector(x2), cof = q(".bx"), sec = q(".sec"), es = q("#es0"), di = q("#di0"), tc = q("#tc0"), rapido = quieto();
@@ -6369,7 +6698,7 @@ ${G.em(e)}`);
       Son.sale(f.e);
       vibra(f.e === 3 ? [60, 40, 60, 40, 240] : f.e === 2 ? [40, 30, 90] : 30);
       es.insertAdjacentHTML("beforeend", `<div class="chis">${Array.from({ length: f.e === 3 ? 34 : f.e === 2 ? 20 : 12 }, (_, k2) => `<i style="--a:${k2 * 137.5 % 360}deg;--l:${90 + k2 * 53 % 130}px;--d:${k2 * 29 % 140}ms;--z:${5 + k2 * 7 % 8}px"></i>`).join("")}</div>`);
-      di.innerHTML = `<b style="--n:${Math.max(muestra(f).length, 9)}">${esc(muestra(f))}</b>${mote(f) ? `<em class="mt0">«${esc(mote(f))}»</em>` : ""}<p><span class="ed e-${f.e}">${EDI[f.e]}</span><span class="fz0">Fuerza <strong class="num">${f.fu}</strong></span></p><small>${f.tenia == null ? "Nuevo en tu álbum" : `Ya lo tenías: ahora suma ${MASF[f.e] - (MASF[f.tenia] || 0)} más`}</small>`;
+      di.innerHTML = `<b style="--n:${Math.max(muestra(f).length, 9)}">${esc(muestra(f))}</b>${mote(f) ? `<em class="mt0">«${esc(mote(f))}»</em>` : ""}<p>${f.e ? `<span class="ed e-${f.e}">${EDI[f.e]}</span>` : `<span class="ed e-0">${POS[f.pos]}</span>`}<span class="fz0">Fuerza <strong class="num">${f.fu}</strong></span></p><small>${f.tenia == null ? "Nuevo en tu álbum" : `Ya lo tenías: ahora suma ${MASF[f.e] - (MASF[f.tenia] || 0)} más`}</small>`;
       await pausa(f.e === 3 ? 900 : 380);
       if (!vivo || salta) break;
       tc.hidden = false;
@@ -6398,8 +6727,8 @@ ${G.em(e)}`);
     const k = ini.cofre.listos.length, mj = C.reduce((a, b) => b.e > a.e || b.e === a.e && b.fu > a.fu ? b : a);
     e.style.setProperty("--rc", TINTE[mj.e][0]);
     e.style.setProperty("--rd", TINTE[mj.e][1]);
-    es.innerHTML = `<h2>Esto te llevas</h2><div class="tres${C.length < 2 ? " uno" : ""}">${C.map((f, i) => `<div style="--i:${i}">${cromo(f).replace("data-cr=", "data-x1=")}<b>${EDI[f.e]}</b><small>${f.tenia == null ? "Nuevo" : "Mejorado"}</small></div>`).join("")}</div>`;
-    di.innerHTML = `<div class="bots">${guiado ? '<button class="am x" id="cp0"><b>Seguir</b><small>Ya está en tu álbum</small></button>' : k ? `<button class="am x" id="ot0"><b>Abrir otro</b><small>${k === 1 ? "Te queda uno" : `Te quedan ${k}`}</small></button>` : '<button class="am x" id="cp0"><b>Jugar La Copa</b><small>Ya cuentan para tu once</small></button>'}${guiado ? "" : '<div class="dos0"><button class="l" id="al0">Ver mi once</button><button class="l" id="ce0">Cerrar</button></div>'}</div>`;
+    es.innerHTML = `<h2>Esto te llevas</h2><div class="tres${C.length < 2 ? " uno" : C.length < 3 ? " dos" : ""}">${C.map((f, i) => `<div style="--i:${i}">${cromo(f).replace("data-cr=", "data-x1=")}<b>${f.e ? EDI[f.e] : POS[f.pos]}</b><small>${f.tenia == null ? "Nuevo" : "Mejorado"}</small></div>`).join("")}</div>`;
+    di.innerHTML = `<div class="bots">${guiado ? `<button class="am x" id="cp0"><b>Seguir</b><small>${C.length > 1 ? "Ya están" : "Ya está"} en tu álbum</small></button>` : k ? `<button class="am x" id="ot0"><b>Abrir otro</b><small>${k === 1 ? "Te queda uno" : `Te quedan ${k}`}</small></button>` : '<button class="am x" id="cp0"><b>Jugar La Copa</b><small>Ya cuentan para tu once</small></button>'}${guiado ? "" : '<div class="dos0"><button class="l" id="al0">Ver mi once</button><button class="l" id="ce0">Cerrar</button></div>'}</div>`;
     if (!rapido) {
       Son.nota(523, 0, 0.5, 0.2);
       Son.nota(784, 0.09, 0.7, 0.2);
@@ -6649,7 +6978,7 @@ ${G.em(e)}`);
       return App.avisa(x.message);
     }
     const N = { 5: "Leyenda: de los que hicieron historia.", 4: "Joya: no sale en ninguna pregunta.", 3: "Oro: de los difíciles.", 2: "Plata." }[f.nivel] || "Clásico.";
-    abre(`<div class="gc">${cromo(f)}</div><h2>${esc(f.nombre)}</h2>${mote(f) ? `<p class="mt0">«${esc(mote(f))}»</p>` : ""}<p class="soft">${POS[f.pos]}, ${PAIS[f.pais]}, ${f.ano}</p><ol class="carrera">${f.ruta.map((c2) => `<li>${esc(c2.replace("*", ""))}${c2.endsWith("*") ? "<small>cedido</small>" : ""}</li>`).join("")}</ol>${f.cu || f.n >= 10 ? `<div class="nv0"><p><b>${nivT(f)}</b><span>${f.cu ? `<span class="num">${Math.min(f.x, f.cu[0])} / ${f.cu[0]}</span> de experiencia` : "Al máximo"}</span></p><div class="barra0"><i style="width:${f.cu ? Math.max(3, Math.min(100, 100 * f.x / f.cu[0])).toFixed(0) : 100}%"></i></div>${sube1(f) ? `<button class="am x" id="sn" ${f.balones < f.cu[1] ? "disabled" : ""}><b>${f.n >= 10 ? `Subir a ${pl((f.es || 0) + 1, "estrella", "estrellas")}` : `Subir a nivel ${f.n + 1}`}</b><small>${f.balones < f.cu[1] ? `Cuesta ${f.cu[1]} balones y tienes ${f.balones}` : `Cuesta ${f.cu[1]} balones. Tienes ${mil(f.balones)}`}</small></button>` : f.cu ? '<p class="soft">Gana experiencia jugando partidos o cuando lo vuelves a acertar en un juego.</p>' : ""}</div>` : ""}<p class="mt"><b>${f.e ? `${EDI[f.e]}. ` : ""}Fuerza ${f.fu}</b></p><p class="soft">${N} Lo conseguiste ${f.juego === "cofre" ? "en un cofre" : f.juego === "figura" ? "al completar la etapa: era la figura del día" : `en ${((_a2 = JUEGOS[f.juego]) == null ? void 0 : _a2.n) || "un juego"}`}${f.tienen < 100 ? ` y lo tiene el ${f.tienen} % de los jugadores` : ""}.</p>`);
+    abre(`<div class="gc">${cromo(f)}</div><h2>${esc(f.nombre)}</h2>${mote(f) ? `<p class="mt0">«${esc(mote(f))}»</p>` : ""}<p class="soft">${POS[f.pos]}, ${PAIS[f.pais]}, ${f.ano}</p><ol class="carrera">${f.ruta.map((c2) => `<li>${esc(c2.replace("*", ""))}${c2.endsWith("*") ? "<small>cedido</small>" : ""}</li>`).join("")}</ol>${f.cu || f.n >= 10 ? `<div class="nv0"><p><b>${nivT(f)}</b><span>${f.cu ? `<span class="num">${Math.min(f.x, f.cu[0])} / ${f.cu[0]}</span> de experiencia` : "Al máximo"}</span></p><div class="barra0"><i style="width:${f.cu ? Math.max(3, Math.min(100, 100 * f.x / f.cu[0])).toFixed(0) : 100}%"></i></div>${sube1(f) ? `<button class="am x" id="sn" ${f.balones < f.cu[1] ? "disabled" : ""}><b>${f.n >= 10 ? `Subir a ${pl((f.es || 0) + 1, "estrella", "estrellas")}` : `Subir a nivel ${f.n + 1}`}</b><small>${f.balones < f.cu[1] ? `Cuesta ${f.cu[1]} balones y tienes ${f.balones}` : `Cuesta ${f.cu[1]} balones. Tienes ${mil(f.balones)}`}</small></button>` : f.cu ? '<p class="soft">Gana experiencia jugando partidos o cuando lo vuelves a acertar en un juego.</p>' : ""}</div>` : ""}<p class="mt"><b>${f.e ? `${EDI[f.e]}. ` : ""}Fuerza ${f.fu}</b></p><p class="soft">${N} Lo conseguiste ${f.juego === "cofre" ? "en un cofre" : f.juego === "ojeador" ? "gracias al ojeador" : f.juego === "figura" ? "al completar la etapa: era la figura del día" : `en ${((_a2 = JUEGOS[f.juego]) == null ? void 0 : _a2.n) || "un juego"}`}${f.tienen < 100 ? ` y lo tiene el ${f.tienen} % de los jugadores` : ""}.</p>`);
     if (hoja.querySelector("#sn")) hoja.querySelector("#sn").onclick = () => subeNivel(f, () => {
       const h = location.hash.slice(1);
       if (h === "album") {
@@ -6853,12 +7182,12 @@ ${G.em(e)}`);
     ["etapa", "La etapa", () => `<div class="ledp"><b class="num">700</b><span>puntos al día</span></div>`, [["Siete juegos cada día", "Los mismos para todo el mundo, sacados de catorce. Cambian a las 0:00, hora de Madrid."], ["Hasta 100 puntos cada uno", "La suma del día es tu puntuación de la etapa."], ["¿Se te pasó un día?", "La etapa de ayer sigue abierta hasta las 0:00. Vale la mitad y te salva la racha."], ["Los domingos, doble", "Desde el 4 de enero, cuando empieza la temporada."]]],
     ["juegos", "Los catorce juegos", () => "", []],
     ["album", "El álbum", () => `<div class="tresed">${[["Fernando Torres", "ESP", "DEL", 1984, 1], ["George Weah", "LBR", "DEL", 1966, 2], ["Pelé", "BRA", "DEL", 1940, 5]].map((x) => cromo(muestraDe(...x)).replace(/data-cr="\d+"/, 'tabindex="-1"')).join("")}</div>`, [["Lo que aciertas, te lo quedas", "Cada futbolista que aciertas en un juego es un cromo."], ["Cinco niveles", "Clásico, Plata y Oro salen en las preguntas. Las Joyas y las Leyendas no: para ganarlas, úsalas en Cuadrícula o en Minuto 90. Las Leyendas también salen en los cofres."], ["Tu once", "Con tus cromos montas un equipo. Es el que juega los partidos."], ["El dorsal es el de verdad", "El que llevó en su club o en su selección. Todos llevan uno que usaron alguna vez."]]],
-    ["cofres", "Los cofres", () => `<div class="cua4">${["sorpresa", "bronce", "plata", "oro"].map((t) => `<span>${cajon(t)}<b>${t[0].toUpperCase() + t.slice(1)}</b></span>`).join("")}</div>`, [["Sorpresa: un cromo", "Se esconde cada día en uno de los siete juegos, distinto para cada jugador. Sale si sacas 60 o más."], ["Bronce, plata y oro: tres cromos", "El primero, de plata, a los 300 puntos. Después, uno cada 1.000."], ["Dentro hay ediciones especiales", "Brillante suma 5 de fuerza; Noche grande, 9, y Eterno, 14. Los Eternos con mote lo llevan en la espalda."], ["No se venden", "Solo se ganan jugando y no dan ventaja en el Mundial ni en los grupos."]]],
+    ["cofres", "Los cofres", () => `<div class="cua4">${["sorpresa", "bronce", "plata", "oro"].map((t) => `<span>${cajon(t)}<b>${t[0].toUpperCase() + t.slice(1)}</b></span>`).join("")}</div>`, [["Sorpresa: un cromo", "Se esconde cada día en uno de los siete juegos, distinto para cada jugador. Sale si sacas 60 o más."], ["Bronce, plata y oro: tres cromos", "El primero, de plata, a los 300 puntos. Después, uno cada 1.000."], ["Dentro hay ediciones especiales", "Brillante suma 5 de fuerza; Noche grande, 9, y Eterno, 14. Los Eternos con mote lo llevan en la espalda."], ["El del patrocinador: dos futbolistas", "Ves un anuncio corto y te llevas dos que no tienes. Uno sirve para lo que te pidan en la historia. Hasta tres al día."], ["No se venden", "Ni dan ventaja en el Mundial ni en los grupos."]]],
     ["figura", "La figura del día", () => "", [["Un futbolista cada día", "Completa los siete juegos y te llevas su cromo en edición Brillante."], ["La colección de la semana", "Son siete figuras de la ciudad que toca. Si las consigues todas, ganas un cofre de oro."], ["Se puede recuperar", "Si ayer no terminaste, acaba hoy la etapa de ayer y también te la llevas."]]],
     ["pizarra", "La pizarra del míster", () => "", [["Tres retos por semana", "Cambian cada lunes y son iguales para todos."], ["Los tres, un cofre de plata", "Verás cómo vas en la pantalla de hoy."]]],
     ["historia", "La historia", () => `<div class="regm">${Hist.maqueta(1)}${Hist.maqueta(6)}${Hist.maqueta(10)}</div>`, [["Tu club, desde el bar", "Fundas un equipo en el Bar La Escuadra y lo llevas del barrio a las leyendas. Son diez capítulos, y se tarda: alrededor de un año jugando casi todos los días."], ["Un juego, un partido", "Cada juego de hoy que termines te da un partido, hasta siete al día. Es la única manera de avanzar."], ["Dos llaves para subir", "Una se gana en la liga: el campeón la tiene, y del segundo al cuarto juegan una repesca. La otra es tener un once que aguante la categoría de arriba."], ["Y una final", "Con las dos llaves se juega la final contra un rival de los que dejan huella. Si la pierdes, mañana hay otra. Nunca se baja, y faltar un día no quita nada."]]],
-    ["partidos", "Los partidos", () => `<div class="regp">${prenda(kitDe("", "rayas-d7261e-0d1730-9"), { liso: 1 })}<b>VS</b>${prenda(kitDe("", "aros-1d5fc4-ffffff-10"), { liso: 1 })}</div>`, [["Tú decides cada jugada", "Lee la pista, porque te dice cuál de las tres salidas es la buena."], ["Los goles se contestan", "Cuando llegas al área sale una pregunta, muchas veces sobre el que va a tirar. Si aciertas, casi siempre es gol. También hay remates en los que eliges el sitio."], ["En defensa, igual", "Lee bien y robas. Si se te escapan, contesta o tírate al lado bueno para pararla."], ["El rey de la pista", "Partidos cortos sin límite, contra rivales cada vez más fuertes. El premio es pequeño, pero cinco victorias seguidas dan un cofre a la semana."]]],
-    ["alineacion", "La alineación", () => `<div class="regc">${condTx({ t: "club", v: "Barcelona", n: 4 })}</div>`, [["Chelo pide, tú buscas", "Algunos partidos piden algo: cuatro que hayan jugado en un club, tres nacidos en los setenta, ninguno que pase de cierta fuerza… Siempre se puede con lo que hay en tu álbum."], ["Nadie te dice quién vale", "Se descubre al salir al campo. Si los clavas, +4 de fuerza y más balones. Por cada uno que falte, −3."], ["Si no llegas", "Un canterano cumple cualquier condición, aunque es flojo. Y Nico te puede chivar a uno."], ["Y hay días torcidos", "Barro, frío, la grada en contra, sin cambios, sin comodín o un gol nada más salir."]]],
+    ["partidos", "Los partidos", () => `<div class="regp">${prenda(kitDe("", "rayas-d7261e-0d1730-9"), { liso: 1 })}<b>VS</b>${prenda(kitDe("", "aros-1d5fc4-ffffff-10"), { liso: 1 })}</div>`, [["Tú decides cada jugada", "Lee la pista, porque te dice cuál de las tres salidas es la buena."], ["Los goles se contestan", "Cuando llegas al área toca demostrar lo que sabes: una pregunta, adivinar quién es con cuatro pistas, encontrar la pared entre dos futbolistas o una ráfaga de tres. También hay remates en los que eliges el sitio."], ["En defensa, igual", "Lee bien y robas. Si se te escapan, contesta o tírate al lado bueno para pararla."], ["El rey de la pista", "Partidos cortos sin límite, contra rivales cada vez más fuertes. El premio es pequeño, pero cinco victorias seguidas dan un cofre a la semana."]]],
+    ["alineacion", "La alineación", () => `<div class="regc">${condTx({ t: "club", v: "Barcelona", n: 4 })}</div>`, [["Chelo pide, tú buscas", "Algunos partidos piden algo: cuatro que hayan jugado en un club, tres nacidos en los setenta, toda la defensa sudamericana, nadie que haya pasado por cierto equipo… Siempre se puede con lo que hay en tu álbum."], ["Nadie te dice quién vale", "Se descubre al salir al campo. Si los clavas, +4 de fuerza y más balones. Por cada uno que falte, −3."], ["Todos descansan", "Nadie aguanta tres partidos seguidos: quien juega dos se sienta en el siguiente. Los porteros no se cansan, a las finales se llega fresco y cada noche se recuperan todos."], ["Si no llegas", "Un canterano cumple cualquier condición, aunque es flojo. Y Nico te puede chivar a uno."], ["Y hay días torcidos", "Barro, frío, la grada en contra, sin cambios, sin comodín o un gol nada más salir."]]],
     ["club", "El club", () => "", [["Cinco obras, diez niveles", "Grada para ganar más balones, gimnasio para aprender antes, cantera para los canteranos, sala de vídeo para tener más tiempo y ojeador para fichar."], ["Una cada vez", "Las obras tardan de diez minutos a una semana y siguen aunque cierres. Cada división deja subir un nivel más."]]],
     ["postales", "Las postales", () => `<div class="regt">${postalSVG(5)}</div>`, [["Alguien te escribe", "Según juegas partidos llegan postales de todo el mundo. Cada una cuenta algo que pasó de verdad."], ["Pregunta y partido", "Contesta y ganas balones. Después, juega tú aquel partido: si lo ganas, la postal se sella en oro."]]],
     ["niveles", "Subir de nivel", () => `<div class="tresed">${[["Fernando Torres", "ESP", "DEL", 1984, 1], ["Andrés Iniesta", "ESP", "MED", 1984, 1], ["Pelé", "BRA", "DEL", 1940, 5]].map((x, i) => cromo({ ...muestraDe(...x), n: [2, 10, 10][i], es: [0, 0, 6][i] }).replace(/data-cr="\d+"/, 'tabindex="-1"')).join("")}</div>`, [["Diez niveles y diez estrellas", "Cada nivel suma un punto de fuerza, y cada estrella, otro."], ["Hace falta experiencia", "La ganan todos los que juegan un partido, y más los que marcan. También cuando vuelves a acertar en un juego a uno que ya tienes."], ["Y balones", "Se ganan en los juegos de cada día y en los partidos. No se venden."]]],
@@ -6927,7 +7256,7 @@ ${G.em(e)}`);
     var _a2;
     return (_a2 = App.asoma) == null ? void 0 : _a2.call(App);
   });
-  const Hist = Historia({ v, $, $$, ir, carga, falla, viste, barra, quieto, espera, vibra, celebra, abre, cierra, hoja, comparte, mil, pl, DIVI, vistaDe, lugar, kitL, BAL, siete, sube1, yL, App, ls, pgHoy, aSubir, lineas, PUESTO, SITIO, TAM, TELAS, COLOR, TRAMAN, FORMAN, verRacha, pideAvisos, get ini() {
+  const Hist = Historia({ v, $, $$, ir, carga, falla, viste, barra, quieto, espera, vibra, celebra, abre, cierra, hoja, comparte, mil, pl, DIVI, vistaDe, lugar, kitL, BAL, siete, sube1, yL, App, ls, pgHoy, aSubir, lineas, PUESTO, SITIO, TAM, TELAS, COLOR, TRAMAN, FORMAN, verRacha, pideAvisos, filaAnu, ataAnu, verAnuncio, get ini() {
     return ini;
   }, set ini(x) {
     ini = x;
