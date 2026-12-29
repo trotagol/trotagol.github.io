@@ -563,6 +563,16 @@ body.tec1 main{padding-bottom:52vh}
 .regm{display:grid;grid-template-columns:repeat(3,1fr);margin:0 -8px;padding:10px 0;border-radius:16px;background:radial-gradient(#2d4c9e,#101b42)}.regc{padding:16px 18px;border-radius:15px;background:#fff7dc;color:#0d1730;font-weight:600;font-size:18px;line-height:1.3;box-shadow:0 5px 0 #0002}.regt{max-width:260px;margin:0 auto;transform:rotate(-3deg);filter:drop-shadow(0 9px 10px #0006)}
 @media (max-height:640px){.mq.mqg{width:min(62vw,230px);margin:-22px auto -54px}.hi-v svg{width:76px;height:76px}}
 .fun.kb1 .fun-v{flex:0 0 112px;min-height:0}.fun.kb1 .esx-b{opacity:0}.fun.kb1 .fun-p{flex:1 0 auto;max-height:none;border-radius:22px 22px 0 0}
+/* avisos, denunciar y bloquear */
+.favi{margin-top:18px}.favi .vi{height:58px;width:58px;margin-left:3px}.favi .vi img{width:54px;height:54px;border-radius:13px;display:block;margin-top:2px;box-shadow:0 0 0 1px #ffffff2b,0 4px 9px #0007}.favi .vi i{position:absolute;right:-3px;top:-4px;min-width:22px;height:22px;border-radius:11px;background:#e0301e;color:#fff;font-style:normal;font-weight:800;font-size:14px;line-height:22px;text-align:center;box-shadow:0 0 0 2px #111b3a}
+.glb{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:center;text-align:left;margin:22px 0 4px;padding:13px 15px;border-radius:20px;background:linear-gradient(120deg,#2b3c70,#1a2750);color:#e8edfb;font-size:15px;font-weight:500;line-height:1.3;box-shadow:inset 0 1px 0 #ffffff4d,inset 0 0 0 1px #ffffff1f,0 12px 26px #0a102459}.glb img{border-radius:10px;display:block}.glb b{display:block;color:#fff;font-size:16px;line-height:1.25}.glb small{display:flex;justify-content:space-between;font-size:13px;color:#b9c5e8}.glb small i{font-style:normal}
+.icn{display:grid;grid-template-columns:repeat(4,62px);justify-content:center;gap:16px;margin:22px 0 6px;padding:20px 10px 14px;border-radius:20px;background:linear-gradient(150deg,#3c5aa8,#16224a 75%)}.icn i{width:62px;height:62px;border-radius:15px;background:#ffffff24}.icn span{color:#fff;font-size:12.500px;font-weight:600;text-align:center;line-height:1.5}.icn img{border-radius:15px;display:block;box-shadow:0 0 0 3px #ffcf1a,0 6px 14px #0008}
+.pasos{list-style:none;margin:14px 0 0;padding:0;text-align:left}.pasos li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--linea);font-size:15.500px;line-height:1.4;color:var(--suave)}.pasos li:last-child{border:0}.pasos b{display:block;color:var(--tinta);font-size:17px;line-height:1.3}.pasos i{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:color-mix(in srgb,var(--tinta) 9%,#0000);color:#1c6fe0}.pasos svg{width:27px;height:27px}.pasos img{border-radius:8px;display:block}
+.motis{display:grid;gap:9px}.dosb{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dosb .l{min-height:48px;font-size:16px;padding:10px 8px}
+.bls{list-style:none;margin:8px 0 0;padding:0}.bls li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--linea)}.bls b{overflow-wrap:anywhere;min-width:0}.bls .l{min-height:42px;padding:6px 14px;font-size:15px;flex:none}
+.snd .hra select{width:auto;min-width:104px;min-height:46px;padding:8px 12px}#avp .txt{margin-top:4px}#hoja .snd{text-align:left}
+@media (max-width:350px){.icn{grid-template-columns:repeat(4,54px);gap:11px}.icn i,.icn img{width:54px;height:54px}}
+@media (max-width:424px){.tph .pre.pla2{flex-wrap:wrap}.tph .pre.pla2 .bals{flex-basis:100%}}
 
 </style>
 </head><body class="fuera">
@@ -582,6 +592,8 @@ window.CONFIG = {
   clave: "sb_publishable_ukz3MXFRwQcYVGvEXQZmMg_Gqov_ECX",
   titular: "Alejandro López Sabariego",
   // nombre de la persona responsable (aparece en privacidad y aviso legal)
+  web: "https://trotagol.github.io/",
+  // dirección pública: la usa la app al compartir
   correo: "trotagol@gmail.com"
   // correo de contacto público
 };
@@ -593,7 +605,8 @@ const POPULAR = { "2427": "Donato", "1652": "Éder", "1778": "Alex", "1425": "We
 </script>
 <script>
 const Api = (() => {
-  const C = window.CONFIG, LS = "tm.sesion";
+  var _a;
+  const C = window.CONFIG, LS = "tm.sesion", NP = (_a = window.Nativo) == null ? void 0 : _a.Preferences;
   let s = null, enCurso = null;
   try {
     s = JSON.parse(localStorage.getItem(LS));
@@ -605,8 +618,10 @@ const Api = (() => {
       x ? localStorage.setItem(LS, JSON.stringify(x)) : localStorage.removeItem(LS);
     } catch {
     }
+    if (NP) (x ? NP.set({ key: LS, value: JSON.stringify(x) }) : NP.remove({ key: LS })).catch(() => {
+    });
   };
-  const TXT = { club_formato: "De 3 a 22 letras o números, sin símbolos raros.", club_no: "Ese nombre no se puede usar.", obra_ya: "Ya hay una obra en marcha.", obra_division: "En esta división no se puede subir más.", ojeo_pronto: "El ojeador sigue de viaje.", sin_chivo: "Nico ya no suelta más nombres en este partido.", sin_premio: "Juega antes uno de los siete juegos de hoy: te da un partido.", sin_llaves: "Te falta una de las dos llaves.", final_manana: "Hoy ya has jugado la final. Mañana tienes otra oportunidad.", copa_hecha: "Ya has jugado La Copa de hoy. Mañana, más.", falta_exp: "Le falta experiencia. Juega partidos con él.", faltan_balones: "Te faltan balones. Se ganan jugando.", sin_partido: "Ese partido ya se ha cerrado.", otro_puesto: "Tiene que ser del mismo puesto.", sin_cofre: "No te queda ningún cofre por abrir.", copa_antes: "Juega antes algún juego de hoy: es el entrenamiento.", solo_dueno: "El escudo lo cambia quien creó el grupo.", apodo_formato: "El apodo lleva de 3 a 16 letras o números, sin espacios.", apodo_no: "Ese apodo no se puede usar.", apodo_usado: "Ese apodo ya está cogido.", correo_formato: "Revisa el correo.", correo_usado: "Ese correo ya tiene cuenta. Prueba a entrar.", clave_corta: "La contraseña necesita 8 caracteres o más.", acepta: "Tienes que aceptar las condiciones.", demasiados: "Demasiados intentos. Espera un rato.", credenciales: "Correo o contraseña incorrectos.", codigo_no: "No existe ningún grupo con ese código.", nombre_formato: "El nombre del grupo lleva de 2 a 30 caracteres.", repetido: "Eso ya lo has probado.", ocupada: "Esa casilla ya está resuelta.", otro_dia: "Ese reto ya se ha cerrado. Vuelve a Hoy.", sin_abrir: "Vuelve a abrir el juego.", no_vale: "Eso no vale aquí.", promesa_edad: "Para ser promesa tiene que haber nacido en 2003 o después.", red: "No hay conexión con el servidor. Inténtalo otra vez." };
+  const TXT = { club_formato: "De 3 a 22 letras o números, sin símbolos raros.", club_no: "Ese nombre no se puede usar.", pancarta_no: "Con este jugador no hay pancartas.", obra_ya: "Ya hay una obra en marcha.", obra_division: "En esta división no se puede subir más.", ojeo_pronto: "El ojeador sigue de viaje.", sin_chivo: "Nico ya no suelta más nombres en este partido.", sin_premio: "Juega antes uno de los siete juegos de hoy: te da un partido.", sin_llaves: "Te falta una de las dos llaves.", final_manana: "Hoy ya has jugado la final. Mañana tienes otra oportunidad.", copa_hecha: "Ya has jugado La Copa de hoy. Mañana, más.", falta_exp: "Le falta experiencia. Juega partidos con él.", faltan_balones: "Te faltan balones. Se ganan jugando.", sin_partido: "Ese partido ya se ha cerrado.", otro_puesto: "Tiene que ser del mismo puesto.", sin_cofre: "No te queda ningún cofre por abrir.", copa_antes: "Juega antes algún juego de hoy: es el entrenamiento.", solo_dueno: "El escudo lo cambia quien creó el grupo.", apodo_formato: "El apodo lleva de 3 a 16 letras o números, sin espacios.", apodo_no: "Ese apodo no se puede usar.", apodo_usado: "Ese apodo ya está cogido.", correo_formato: "Revisa el correo.", correo_usado: "Ese correo ya tiene cuenta. Prueba a entrar.", clave_corta: "La contraseña necesita 8 caracteres o más.", acepta: "Tienes que aceptar las condiciones.", demasiados: "Demasiados intentos. Espera un rato.", credenciales: "Correo o contraseña incorrectos.", codigo_no: "No existe ningún grupo con ese código.", nombre_formato: "El nombre del grupo lleva de 2 a 30 caracteres.", repetido: "Eso ya lo has probado.", ocupada: "Esa casilla ya está resuelta.", otro_dia: "Ese reto ya se ha cerrado. Vuelve a Hoy.", sin_abrir: "Vuelve a abrir el juego.", no_vale: "Eso no vale aquí.", promesa_edad: "Para ser promesa tiene que haber nacido en 2003 o después.", red: "No hay conexión con el servidor. Inténtalo otra vez." };
   class Fallo extends Error {
     constructor(c) {
       super(TXT[c] || "Algo ha fallado. Inténtalo otra vez.");
@@ -642,7 +657,7 @@ const Api = (() => {
     })().finally(() => enCurso = null);
   }
   async function rpc(f, a) {
-    var _a;
+    var _a2;
     if (s && Date.now() > s.c) await renueva();
     let r = await pide("/rest/v1/rpc/" + f, a, { token: s == null ? void 0 : s.a });
     if (r.estado === 401 && s) {
@@ -650,10 +665,11 @@ const Api = (() => {
       r = await pide("/rest/v1/rpc/" + f, a, { token: s == null ? void 0 : s.a });
     }
     if (!r.ok) {
-      const m = ((_a = r.d) == null ? void 0 : _a.message) || "";
+      const m = ((_a2 = r.d) == null ? void 0 : _a2.message) || "";
       if (m === "sin_sesion") guarda(null);
       throw new Fallo(r.estado >= 500 ? "red" : m);
     }
+    if (f === "t_inicio" && r.d) r.d.cuando = Date.now();
     return r.d;
   }
   async function entra(correo, clave) {
@@ -662,9 +678,9 @@ const Api = (() => {
     sesion(r.d);
   }
   async function registra(d) {
-    var _a;
+    var _a2;
     const r = await pide("/functions/v1/registro", d);
-    if (!r.ok) throw new Fallo(((_a = r.d) == null ? void 0 : _a.error) || "red");
+    if (!r.ok) throw new Fallo(((_a2 = r.d) == null ? void 0 : _a2.error) || "red");
     await entra(d.correo, d.clave);
   }
   async function sal() {
@@ -672,7 +688,14 @@ const Api = (() => {
     });
     guarda(null);
   }
-  return { rpc, entra, registra, sal, olvida: () => guarda(null), get dentro() {
+  async function recupera() {
+    if (!s && NP) try {
+      const { value } = await NP.get({ key: LS });
+      if (value) guarda(JSON.parse(value));
+    } catch {
+    }
+  }
+  return { rpc, entra, registra, sal, recupera, olvida: () => guarda(null), get dentro() {
     return !!s;
   } };
 })();
@@ -1625,10 +1648,26 @@ const Son = (() => {
       (_a = p == null ? void 0 : p.catch) == null ? void 0 : _a.call(p, no);
     });
   };
-  try {
-    if (navigator.audioSession) navigator.audioSession.type = "ambient";
-  } catch {
-  }
+  const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  let mudito;
+  const sesion = () => {
+    const si = al.get("alto") !== "0" && al.get("musica") !== "0";
+    try {
+      if (navigator.audioSession) navigator.audioSession.type = si ? "playback" : "ambient";
+      else if (iOS) {
+        if (si && v.tocado) {
+          if (!mudito) {
+            mudito = new Audio("data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YaAAAACA" + "gICA".repeat(53));
+            mudito.loop = true;
+            mudito.setAttribute("playsinline", "");
+          }
+          mudito.play().catch(() => {
+          });
+        } else mudito == null ? void 0 : mudito.pause();
+      }
+    } catch {
+    }
+  };
   const rota = (k) => {
     const n = (+al.get("pista." + k) || Math.floor(Math.random() * VARIAS[k])) % VARIAS[k] + 1;
     al.set("pista." + k, n);
@@ -1647,7 +1686,20 @@ const Son = (() => {
     },
     set musica(x) {
       al.set("musica", x ? null : "0");
+      sesion();
       x ? (v.listo(1), v.pista(tipo)) : para(0.4);
+    },
+    /* solo en iPhone: que suene aunque el móvil esté en silencio */
+    callable: iOS,
+    get siempre() {
+      return al.get("alto") !== "0";
+    },
+    set siempre(x) {
+      var _a;
+      al.set("alto", x ? null : "0");
+      sesion();
+      (_a = c == null ? void 0 : c.suspend) == null ? void 0 : _a.call(c).then(() => c.resume()).catch(() => {
+      });
     },
     /* la canción de fondo: entra cuando ya has tocado la pantalla, que antes el móvil no deja */
     async pista(k) {
@@ -1914,13 +1966,15 @@ const Son = (() => {
     }
   };
   const abre = () => {
+    const p = !v.tocado;
     v.tocado = 1;
-    if (!quiero && !c) return;
+    if (p) sesion();
+    if (!v.musica && v.mudo) return;
     v.listo(1);
     v.pista(tipo);
   };
   for (const e of ["pointerup", "click", "keydown"]) addEventListener(e, () => {
-    if (!v.tocado || c && c.state !== "running" || quiero && !suena) abre();
+    if (!v.tocado || !c || c.state !== "running" || quiero && !suena) abre();
   }, { capture: true, passive: true });
   document.addEventListener("visibilitychange", () => {
     var _a, _b, _c, _d, _e, _f;
@@ -1930,6 +1984,7 @@ const Son = (() => {
     });
   });
   v.estado = () => ({ c: c == null ? void 0 : c.state, suena: suena == null ? void 0 : suena.k, fx: !!fx, quiero });
+  sesion();
   return v;
 })();
 const DALTA = ["M4 9.500v5h3.500l5 4v-13l-5 4ZM16 8.500c1.800 1.800 1.800 5.200 0 7M18.500 6c3.300 3.300 3.300 8.700 0 12", "M4 9.500v5h3.500l5 4v-13l-5 4ZM16 9.500l5 5M21 9.500l-5 5"], DNOTA = ["M9 18V6l11-2.500v12.300M9 18a2.900 2.900 0 1 1-5.800 0 2.900 2.900 0 0 1 5.800 0ZM20 15.800a2.900 2.900 0 1 1-5.800 0 2.900 2.900 0 0 1 5.800 0Z", "M9 18V9.500M9 6l11-2.500v12.300M9 18a2.900 2.900 0 1 1-5.800 0 2.900 2.900 0 0 1 5.800 0ZM3 3l18 18"];
@@ -4452,11 +4507,16 @@ const Historia = (X) => {
         const r = await Api.rpc("t_obra", { k });
         Object.assign(H, { obra: r.obra, obras: r.obras, balones: r.balones });
         X.ini.balones = r.balones;
+        if (X.ini.historia) X.ini.historia.obra = r.obra;
         cierra();
         Son.golpe();
         vibra([30, 60, 30]);
         App.avisa(`Obra en marcha: ${durac(OMI[nv])}.`);
         pintaClub();
+        if (Date.now() - (+Avisos.al.get("avn") || 0) > 6048e5) setTimeout(() => {
+          if ($("#clu") && !hoja.open) X.pideAvisos("obra");
+        }, 1500);
+        else if (window.Nativo) Avisos.repasa(X.ini);
       } catch (x) {
         b.disabled = false;
         App.avisa(x.message);
@@ -4653,6 +4713,162 @@ const Historia = (X) => {
 };
 </script>
 <script>
+const Avisos = (() => {
+  const N = window.Nativo, al = { get(k) {
+    try {
+      return localStorage.getItem("tm." + k);
+    } catch {
+      return null;
+    }
+  }, set(k, x) {
+    try {
+      x == null ? localStorage.removeItem("tm." + k) : localStorage.setItem("tm." + k, x);
+    } catch {
+    }
+  } };
+  const UA = navigator.userAgent, iOS = /iPhone|iPad|iPod/.test(UA) || navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1, dentroDe = /Instagram/.test(UA) ? "Instagram" : /FBAN|FBAV/.test(UA) ? "Facebook" : /BytedanceWebview|musical_ly|TikTok/i.test(UA) ? "TikTok" : "";
+  const casa = () => matchMedia("(display-mode:standalone)").matches || navigator.standalone === true, hay = () => "PushManager" in window && "serviceWorker" in navigator && "Notification" in window;
+  const tras = (p, ms) => Promise.race([p, new Promise((r) => setTimeout(r, ms))]);
+  let aj = null, vez = null;
+  const ajustes = async (otra) => {
+    if (otra || !aj) aj = await Api.rpc("t_avisos");
+    return aj;
+  };
+  const registro = async () => {
+    const r = await navigator.serviceWorker.getRegistration();
+    return r && (r.active ? r : await tras(navigator.serviceWorker.ready, 6e3));
+  };
+  const llave = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - s.length % 4) % 4)), (c) => c.charCodeAt(0)), letra = (b) => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  async function estado() {
+    if (N) {
+      const p = (await N.LocalNotifications.checkPermissions()).display;
+      return p === "granted" ? al.get("av.no") ? "no" : "si" : p === "denied" ? "negado" : "no";
+    }
+    if (iOS && !casa()) return "instala";
+    if (!hay()) return dentroDe ? "instala" : "nada";
+    if (Notification.permission === "denied") return "negado";
+    if (Notification.permission !== "granted") return "no";
+    const r = await registro();
+    return r && await r.pushManager.getSubscription() ? "si" : "no";
+  }
+  async function apunta() {
+    var _a;
+    const a = await ajustes();
+    if (!a.clave) throw new Error("Los avisos todavía no están listos. Prueba en un rato.");
+    const r = await registro();
+    if (!r) throw new Error("Este navegador no deja poner avisos.");
+    const k = llave(a.clave);
+    let s = await r.pushManager.getSubscription();
+    if (((_a = s == null ? void 0 : s.options) == null ? void 0 : _a.applicationServerKey) && letra(s.options.applicationServerKey) !== a.clave) {
+      await s.unsubscribe();
+      s = null;
+    }
+    s != null ? s : s = await r.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: k });
+    await Api.rpc("t_avisos_alta", { destino: s.endpoint, p256dh: letra(s.getKey("p256dh")), auth: letra(s.getKey("auth")) });
+    al.set("av.d", `${Date.now()}|${s.endpoint}`);
+  }
+  async function activa(ini) {
+    if (N) {
+      const p = await N.LocalNotifications.requestPermissions();
+      if (p.display !== "granted") return false;
+      al.set("av.no", null);
+      await ajustes(true);
+      await programa(ini);
+      return true;
+    }
+    if (await Notification.requestPermission() !== "granted") return false;
+    await apunta();
+    return true;
+  }
+  async function quita() {
+    if (N) {
+      al.set("av.no", "1");
+      return limpia();
+    }
+    const r = hay() && await registro(), s = r && await r.pushManager.getSubscription();
+    al.set("av.d", null);
+    if (s) {
+      await Api.rpc("t_avisos_baja", { destino: s.endpoint }).catch(() => {
+      });
+      await s.unsubscribe().catch(() => {
+      });
+    }
+  }
+  async function ajusta(o, ini) {
+    Object.assign(aj, o);
+    await Api.rpc("t_avisos_pon", { hora: aj.hora, dia: aj.dia, racha: aj.racha, club: aj.club });
+    if (N) await programa(ini);
+  }
+  async function repasa(ini) {
+    if (!ini) return;
+    try {
+      if (N) {
+        if (await estado() === "si") await programa(ini);
+        return;
+      }
+      if (vez === ini.apodo) return;
+      vez = ini.apodo;
+      if (!hay() || Notification.permission !== "granted") return;
+      const r = await registro(), s = r && await r.pushManager.getSubscription();
+      if (!s) return;
+      const [t, d] = (al.get("av.d") || "0|").split("|");
+      if (d !== s.endpoint || Date.now() - t > 6048e5) await apunta();
+    } catch (e) {
+      console.warn(e);
+    }
+  }
+  async function limpia() {
+    const p = await N.LocalNotifications.getPending();
+    if (p.notifications.length) await N.LocalNotifications.cancel({ notifications: p.notifications.map((x) => ({ id: x.id })) });
+  }
+  function plan(ini, a, ya = Date.now()) {
+    const DIA = 864e5, fin = (ini.cuando || ya) + ini.faltan * 1e3, en = (i, m) => fin + (i - 1) * DIA + m * 6e4, P = ini.programa || [], n = P.filter((j) => {
+      var _a;
+      return (_a = ini.juegos[j]) == null ? void 0 : _a.fin;
+    }).length, L = [], r = ini.racha || {}, h = ini.historia, mete = (t, [ti, c], u) => {
+      if (t > ya + 3e4) L.push({ t, ti, c, u });
+    };
+    if (a.dia) for (const i of [0, 1, 2, 3, 4, 5, 6, 9, 13]) {
+      if (!i && n === 7) continue;
+      const k = 7 - n;
+      mete(en(i, a.hora), i || !n ? a.textos[i] : [k === 1 ? "Te queda un juego" : `Te quedan ${k} juegos`, a.quedan[1]], "#hoy");
+    }
+    const lejos = !a.dia || a.hora < 1260 || a.hora > 1320;
+    if (a.racha && r.dias >= 2 && !r.comodines && lejos) mete(en(n ? 1 : 0, 1320), [a.texto_racha[0].replace(/\d+/, r.dias), a.texto_racha[1]], "#hoy");
+    const dia = (t) => {
+      const m = ((t - fin) / 6e4 % 1440 + 1440) % 1440;
+      return m < 540 ? t + (540 - m) * 6e4 : m > 1350 ? t + (1440 - m + 540) * 6e4 : t;
+    };
+    if (a.club && (h == null ? void 0 : h.obra) && a.texto_obra) mete(dia(Date.parse(h.obra.fin)), a.texto_obra, "#club");
+    if (a.club && (h == null ? void 0 : h.ojeo) > 0) mete(dia((ini.cuando || ya) + h.ojeo * 1e3), a.texto_ojeo, "#club");
+    return L;
+  }
+  let obra0 = "";
+  async function programa(ini) {
+    var _a;
+    const o = (_a = ini == null ? void 0 : ini.historia) == null ? void 0 : _a.obra, k = o ? `${o.k}${o.n}` : "", a = await ajustes(k !== obra0);
+    obra0 = k;
+    await limpia();
+    const L = plan(ini, a);
+    if (N.plataforma === "android") await N.LocalNotifications.createChannel({ id: "trotagol", name: "Juegos y club", importance: 4, visibility: 1 }).catch(() => {
+    });
+    if (L.length) await N.LocalNotifications.schedule({ notifications: L.map((x, i) => ({ id: 100 + i, title: x.ti, body: x.c, schedule: { at: new Date(x.t), allowWhileIdle: true }, channelId: "trotagol", smallIcon: "ic_aviso", iconColor: "#0d1730", extra: { u: x.u } })) });
+  }
+  if (N) N.LocalNotifications.addListener("localNotificationActionPerformed", (e) => {
+    var _a, _b;
+    const u = (_b = (_a = e.notification) == null ? void 0 : _a.extra) == null ? void 0 : _b.u;
+    if (u) location.hash = u;
+  });
+  return { estado, activa, quita, ajusta, ajustes, repasa, plan, iOS, dentroDe, get instalada() {
+    return casa();
+  }, olvida() {
+    aj = null;
+    vez = null;
+    obra0 = "";
+  }, al };
+})();
+</script>
+<script>
 const App = { teclado: null, sel: null };
 (() => {
   var _a;
@@ -4675,13 +4891,13 @@ const App = { teclado: null, sel: null };
     } catch {
     }
   } };
-  const aqui = () => location.origin + location.pathname;
+  const aqui = () => window.Nativo ? CONFIG.web : location.origin + location.pathname;
   let tAv, ini = null, per = "semana", turno = 0, pru = null, reloj;
-  App.avisa = (t) => {
+  App.avisa = (t, ms = 3e3) => {
     av.textContent = t;
     av.hidden = false;
     clearTimeout(tAv);
-    tAv = setTimeout(() => av.hidden = true, 3e3);
+    tAv = setTimeout(() => av.hidden = true, ms);
   };
   App.confirma = (b, f) => {
     if (b.dataset.s) return f();
@@ -4717,6 +4933,8 @@ const App = { teclado: null, sel: null };
   }
   async function comparte(t, { url = aqui(), img } = {}) {
     var _a2;
+    if (window.Nativo) return Nativo.comparte(t, url, img).catch(() => {
+    });
     const f = img && new File([img], "trotagol.jpg", { type: "image/jpeg" }), d = { text: t + "\n" + url };
     if (navigator.share) try {
       return await navigator.share(f && ((_a2 = navigator.canShare) == null ? void 0 : _a2.call(navigator, { files: [f] })) ? { ...d, files: [f] } : d);
@@ -4746,12 +4964,17 @@ const App = { teclado: null, sel: null };
   const vibra = (p) => {
     var _a2;
     try {
-      (_a2 = navigator.vibrate) == null ? void 0 : _a2.call(navigator, p);
+      window.Nativo ? Nativo.vibra(p) : (_a2 = navigator.vibrate) == null ? void 0 : _a2.call(navigator, p);
     } catch {
     }
   };
   const ciudad = ciudadDe(hoyMadrid()), RAIZ = document.documentElement.style;
-  const barra = (c) => document.querySelector("meta[name=theme-color]").content = c || getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+  const barra = (c) => {
+    var _a2;
+    const m = document.querySelector("meta[name=theme-color]");
+    m.content = c || getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+    (_a2 = window.Nativo) == null ? void 0 : _a2.barra(m.content);
+  };
   matchMedia("(prefers-color-scheme:dark)").addEventListener("change", () => muda());
   const viste = (a, b) => {
     RAIZ.setProperty("--ka", a);
@@ -4940,7 +5163,7 @@ const App = { teclado: null, sel: null };
     if (!d.cofre) return "";
     const L = d.historia, D = (L == null ? void 0 : L.d) || 1, m5 = (_a2 = d.mediados) == null ? void 0 : _a2.includes("liga"), p = d.premio || 0, fi = (L == null ? void 0 : L.liga_ok) && L.media >= L.llave && !L.intento, ob = L == null ? void 0 : L.obra, toca = (L == null ? void 0 : L.club) && (((_b = L.postales) == null ? void 0 : _b.length) || L.ojeo === 0 || ob && !ob.queda);
     const que = m5 ? "Dejaste un partido a medias." : !(L == null ? void 0 : L.club) ? "En el futbolín del Bar La Escuadra falta un muñeco. Empieza ahí." : fi ? "Tienes las dos llaves. Hoy se puede jugar la final." : ob && !ob.queda ? "La obra del club ha terminado." : ((_c = L.postales) == null ? void 0 : _c.length) ? "Ha llegado una postal. No tiene remite." : L.ojeo === 0 ? "Ha vuelto el ojeador con tres nombres." : L.repesca ? "Te espera la repesca contra el campeón." : L.puesto ? `${esc(L.club)} va ${L.puesto}.º. Quedan ${pl(L.js - L.j, "jornada", "jornadas")}.` : `${esc(L.club)} empieza la liga de ${DIVI[D]}.`;
-    return `<div class="w tuy"><a class="tph" href="#historia">${Hist.maqueta(D)}<span class="tx1"><small>${(L == null ? void 0 : L.club) ? `Capítulo ${D}` : "La historia"}</small><b class="t">${CAPS[D][0]}</b><i>${que}</i></span><span class="pre">${siete(h, p)}<em>${queda(d, h)}</em><u class="${m5 || p || fi || toca || !(L == null ? void 0 : L.club) ? "" : "es"}">${m5 ? "Seguir" : !(L == null ? void 0 : L.club) ? "Empezar" : p ? "Jugar" : "Entrar"}</u></span></a>${nueva ? "" : filas(d)}</div>`;
+    return `<div class="w tuy"><a class="tph" href="#historia">${Hist.maqueta(D)}<span class="tx1"><small>${(L == null ? void 0 : L.club) ? `Capítulo ${D}` : "La historia"}</small><b class="t">${CAPS[D][0]}</b><i>${que}</i></span><span class="pre ${(L == null ? void 0 : L.club) ? "" : "pla2"}">${siete(h, p)}<em>${queda(d, h)}</em><u class="${m5 || p || fi || toca || !(L == null ? void 0 : L.club) ? "" : "es"}">${m5 ? "Seguir" : !(L == null ? void 0 : L.club) ? "Empezar" : p ? "Jugar" : "Entrar"}</u></span></a>${nueva ? "" : filas(d)}</div>`;
   };
   const anuncio = (p) => p ? `<a class="patro" ${p.enlace ? `href="${esc(p.enlace)}" target="_blank" rel="sponsored nofollow noopener"` : ""} data-pt="${p.id}"><small>Publicidad</small><b style="background:#${p.fondo};color:#${p.letra}">${esc(p.nombre)}</b><span>${esc(p.frase)}</span></a>` : "";
   const mini = (x, hoyF) => {
@@ -5130,10 +5353,22 @@ const App = { teclado: null, sel: null };
   ${sig ? amigos(d) + (d.cofre ? `<div class="w cabe"><h2>La historia</h2><p>${nueva ? "Los futbolistas que aciertas juegan contigo." : "Cada juego de hoy te da un partido."}</p></div>` : "") + tuyo(d, hechos.length, nueva) : `<div class="w cabe"><h2>Etapa completa</h2><p>${d.pos === 1 && d.jugadores > 1 ? "Vas en cabeza del mundo. " : ""}${d.premio ? "Ahora, al campo." : "Mañana, otros siete."}</p></div>${tuyo(d, 7)}${amigos(d)}`}
   ${nueva ? "" : figuraDe(d) + tablero(d.pizarra)}
   <div class="w">
+  <div id="avh"></div>
   ${pend.length && !nueva ? `<button class="fl0 fy" id="ay"><span class="vi">${ICO.racha}</span><span class="tx"><b>${pend.length === 7 ? "¿No jugaste ayer?" : `Ayer te ${pend.length === 1 ? "quedó 1 juego" : `quedaron ${pend.length} juegos`}`}</b><small>Vale la mitad y te salva la racha.${((x) => x && !x.va && x.f ? ` De premio, ${esc(muestra(x.f))}.` : "")((_b = d.coleccion) == null ? void 0 : _b.find((x) => x.fecha === an.fecha))}</small></span><u class="es">Jugar</u></button>` : ""}
   ${((_c = d.libres) == null ? void 0 : _c.length) && !nueva ? `<details class="mas0"><summary><span><b>Prueba los otros siete</b><small>Hoy no puntúan. Hasta que empiece la temporada, a tu aire.</small></span>${ICO.mas}</summary><div class="jus mt lib">${d.libres.map((j) => cartel(j, d.juegos[j])).join("")}</div></details>` : ""}
   ${!sig && d.manana ? `<p class="soft mt2 man"><b>Mañana${d.manana.ciudad ? `, primera etapa en ${esc(d.manana.ciudad)}` : ""}.</b> ${d.manana.programa ? `${yL(d.manana.programa.map((j) => JUEGOS[j].n))}. ` : ""}La ruta difícil empieza en ${esc(d.manana.ruta)}.${d.manana.doble ? " Y los puntos valen doble." : ""}</p>` : ""}
   <p class="soft mt2 pasa">${txS}</p></div>`;
+    if (!nueva) ofrece(n, hechos.length);
+    Avisos.repasa(d);
+    if (!App.miro) {
+      App.miro = 1;
+      Avisos.ajustes().then((a) => {
+        if (a.vetado && /^Jugador\d{5}$/.test(d.apodo) && n === turno && !hoja.open) {
+          abre(`<h2>Elige otro apodo</h2><p class="mt">Varios jugadores han denunciado «${esc(a.vetado)}» y lo hemos quitado. Si crees que es un error, escríbenos a ${esc(CONFIG.correo)}.</p><a class="b am x mt2" href="#perfil"><b>Cambiar el apodo</b></a>`, "Luego", "txt");
+        }
+      }).catch(() => {
+      });
+    }
     if (d.nuevo && !visto("bien") && !document.querySelector(".bvn,.hcap")) (async () => {
       if (!visto("prol")) {
         try {
@@ -5372,7 +5607,7 @@ ${P.map((j) => {
         return (_a4 = E.juegos[x]) == null ? void 0 : _a4.fin;
       }).length)}</small></span>${ini.premio ? '<u class="es">Jugar</u>' : ICO.mas}</a>` : ""}<a class="b p x mt2" href="#${e.libre ? "hoy" : sig ? enlaza(sig) : casa}">${e.libre ? "Volver a la etapa" : sig ? `Siguiente: ${JUEGOS[sig].n}` : "Ver la etapa completa"}</a><button class="x txt" id="sh">Compartir este resultado</button></div>`;
     };
-    const marco = () => `<div class="jb"><div class="w"><a href="#${casa}" aria-label="Volver a la etapa">${ICO.atras}</a><h1>${G.n}</h1>${e.fin ? "<span></span>" : `<span class="jbd"><button id="mu" aria-label="Música" aria-pressed="${Son.musica}">${NOTAM()}</button><button id="ay">Cómo va</button></span>`}</div>${e.libre ? "" : `<div class="av2" aria-hidden="true">${O.map((x) => {
+    const marco = () => `<div class="jb"><div class="w"><a href="#${casa}" aria-label="Volver a la etapa">${ICO.atras}</a><h1>${G.n}</h1>${e.fin ? "<span></span>" : `<span class="jbd"><button id="mu" aria-label="Sonido" aria-pressed="${Son.musica}">${NOTAM()}</button><button id="ay">Cómo va</button></span>`}</div>${e.libre ? "" : `<div class="av2" aria-hidden="true">${O.map((x) => {
       var _a3;
       return `<i class="${((_a3 = E.juegos[x]) == null ? void 0 : _a3.fin) ? "h" : x === j ? "s" : ""}"></i>`;
     }).join("")}</div>`}</div>`;
@@ -5384,10 +5619,13 @@ ${P.map((j) => {
       G.pinta($("#c"), e, mueve);
       if ($("#ay")) $("#ay").onclick = () => demo(j, 0, e.medio);
       if ($("#mu")) $("#mu").onclick = () => {
-        Son.musica = !Son.musica;
-        $("#mu").innerHTML = NOTAM();
-        $("#mu").setAttribute("aria-pressed", Son.musica);
-        App.avisa(Son.musica ? "Música puesta." : "Música quitada.");
+        abre(`<h2>Sonido</h2><div class="snd mt">${sonidos()}</div>`, "Listo", "am");
+        ataSon(hoja, () => {
+          if ($("#mu")) {
+            $("#mu").innerHTML = NOTAM();
+            $("#mu").setAttribute("aria-pressed", Son.musica);
+          }
+        });
       };
       if (e.fin) {
         $("#sh").onclick = () => comparte(`Trotagol, ${G.n}${E.num ? ` (etapa ${E.num})` : ""}: ${e.puntos} de 100
@@ -5436,6 +5674,8 @@ ${G.em(e)}`);
         e = y;
         E.juegos[j] = { p: y.puntos, fin: y.fin, medio: y.medio };
         if (nuevo && !y.libre && !y.medio) ini.premio = (ini.premio || 0) + 1;
+        if (nuevo && window.Nativo) Api.rpc("t_inicio").then(Avisos.repasa).catch(() => {
+        });
         const t = dice == null ? void 0 : dice(y);
         if (G.revela && !antes.fin) {
           $("#c").innerHTML = `${G.revela(y)}<button class="p x mt2" id="sg">${y.fin ? "Ver mi resultado" : "Siguiente"}</button>`;
@@ -5584,12 +5824,55 @@ ${G.em(e)}`);
       return App.avisa(x.codigo === "sin_sesion" ? "Crea tu cuenta para ver las fichas." : x.message);
     }
     const caja = (t, x, n) => `<div><h3>${t}</h3>${x ? cromo(x) : hueco(n)}</div>`;
+    if (f.bq) {
+      abre(`<div class="grande">${prenda(kitDe("", "lisa-c9d1de-67728a-0"))}</div><h2>${esc(f.apodo)}</h2><p class="mt">Lo tienes bloqueado: no ves su nombre, su camiseta ni sus pancartas. No lo sabe.</p><button class="p x mt2" id="bq1">Desbloquear</button>`, "Cerrar", "txt");
+      hoja.querySelector("#bq1").onclick = () => bloquea(f.apodo, false);
+      return;
+    }
     abre(`<div class="grande">${prenda(kitDe(f.apodo, f.c))}</div><h2>${esc(f.apodo)}</h2><div class="trio mt"><div><b class="num">${mil(f.puntos)}</b><span>puntos</span></div><div><b class="num">${f.racha}</b><span>${f.racha === 1 ? "día" : "días"} de racha</span></div><div><b class="num">${mil(f.cromos)}</b><span>${f.cromos === 1 ? "cromo" : "cromos"}</span></div></div>${f.copas || f.especiales ? `<div class="vit mt">${f.copas ? `<div><img src="copa.webp" width="52" height="64" alt=""><b class="num">${f.copas}</b><span>${f.copas === 1 ? "Copa" : "Copas"}</span></div>` : ""}${f.especiales ? `<div>${cajon("oro", "ab")}<b class="num">${f.especiales}</b><span>${f.especiales === 1 ? "especial" : "especiales"}</span></div>` : ""}</div>` : ""}
   ${c ? `<div class="cara mt2"><div>${prenda(kitDe((ini == null ? void 0 : ini.apodo) || "yo", ini == null ? void 0 : ini.camiseta))}<span>${c.dias.yo === 1 ? "día ganas" : "días ganas"} tú</span></div><b class="num">${c.dias.yo}<i>–</i>${c.dias.el}</b><div>${prenda(kitDe(f.apodo, f.c))}<span>${c.dias.el === 1 ? "día gana" : "días gana"} ${esc(f.apodo)}</span></div></div><details class="mt"><summary>Media por juego</summary><table class="mt"><thead><tr><th>Juego</th><th class="n">Tú</th><th class="n">${esc(f.apodo)}</th></tr></thead><tbody>${TODOS.filter((j) => c.juegos[j]).map((j) => {
       var _a3, _b, _c, _d;
       return `<tr><td>${JUEGOS[j].n}</td><td class="n">${(_b = (_a3 = c.juegos[j]) == null ? void 0 : _a3.yo) != null ? _b : "–"}</td><td class="n">${(_d = (_c = c.juegos[j]) == null ? void 0 : _c.el) != null ? _d : "–"}</td></tr>`;
     }).join("")}</tbody></table></details>` : ""}
-  <div class="dosc mt2">${caja("Su favorito", f.favorito, "Sin elegir")}${caja("Su promesa", f.promesa, "Sin elegir")}</div>${((_a2 = f.once) == null ? void 0 : _a2.filter(Boolean).length) > 2 ? `<h3 class="mt2">Su once</h3>${campo(f.once)}` : ""}`);
+  <div class="dosc mt2">${caja("Su favorito", f.favorito, "Sin elegir")}${caja("Su promesa", f.promesa, "Sin elegir")}</div>${((_a2 = f.once) == null ? void 0 : _a2.filter(Boolean).length) > 2 ? `<h3 class="mt2">Su once</h3>${campo(f.once)}` : ""}${f.yo ? "" : `<div class="dosb mt2"><button class="l" id="bq0">Bloquear</button><button class="l" id="dn0">Denunciar</button></div>`}`);
+    if (hoja.querySelector("#bq0")) {
+      hoja.querySelector("#bq0").onclick = (e) => App.confirma(e.target, () => bloquea(f.apodo, true));
+      hoja.querySelector("#dn0").onclick = () => denuncia("apodo", f.apodo);
+    }
+  }
+  async function bloquea(a, si) {
+    try {
+      await Api.rpc("t_bloquear", { a, si });
+      cierra();
+      const y = scrollY;
+      ini = null;
+      muda();
+      App.avisa(si ? "Bloqueado. Ya no verás su nombre ni sus pancartas." : "Desbloqueado.");
+      setTimeout(() => scrollTo(0, y), 400);
+    } catch (x) {
+      App.avisa(x.message);
+    }
+  }
+  const MOTIVO = [["insulto", "Insulta o acosa"], ["odio", "Odio o racismo"], ["sexual", "Contenido sexual"], ["suplanta", "Se hace pasar por alguien"], ["otro", "Otra cosa"]];
+  function denuncia(que, nom, g) {
+    abre(`<h2>Denunciar</h2><p class="mt0">«${esc(nom)}»</p><p class="soft mt">¿Qué pasa con ese nombre? Lo revisamos nosotros y nadie sabrá que has sido tú.</p><div class="motis mt">${MOTIVO.map(([k, t]) => `<button type="button" class="l x" data-mo="${k}">${t}</button>`).join("")}</div>`, "Cancelar", "txt");
+    hoja.querySelector(".motis").onclick = async (e) => {
+      const b = e.target.closest("[data-mo]");
+      if (!b) return;
+      b.disabled = true;
+      try {
+        await Api.rpc("t_denunciar", que === "grupo" ? { que, g, motivo: b.dataset.mo } : { que, a: nom, motivo: b.dataset.mo });
+        cierra();
+        if (que === "apodo") {
+          ini = null;
+          muda();
+        }
+        App.avisa(que === "grupo" ? "Gracias. Lo revisamos." : "Gracias. Lo revisamos, y tú ya no verás su nombre.", 4500);
+      } catch (x) {
+        b.disabled = false;
+        App.avisa(x.message);
+      }
+    };
   }
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-fi]");
@@ -5718,7 +6001,8 @@ ${G.em(e)}`);
   <h2 class="tit">Las pancartas</h2>${g.piques.length ? `<div class="gradas">${g.piques.slice(0, 6).map((p, i) => `<div class="lona" style="${lona(p.de)};--r:${[-1.2, 0.8, -0.5, 1.1, -0.9, 0.6][i]}deg">${esc((PIQUES[p.f] || "").replace("{a}", p.de).replace("{b}", p.para))}<small>${hace(p.hace)}</small></div>`).join("")}</div>` : '<p class="soft">La grada está callada. Estrénala tú.</p>'}<button class="p x mt" id="pq">Sacar una pancarta</button>
   ${g.campeones.length ? `<h2 class="tit">Campeones de la semana</h2><div class="palm">${g.campeones.map((c) => `<div><img src="copa.webp" width="66" height="81" alt="">${prenda(kd(c.apodo), { liso: 1 })}<b>${esc(c.apodo)}</b><small>${esc(ciudadDe(c.semana) || "Ensayo")}, ${mil(c.p)}</small></div>`).join("")}</div>` : ""}`}
   <div class="entrada mt2"><div><small>${otros.length ? "Entrada para uno más" : "Falta tu gente"}</small><b>${esc(g.nombre)}</b><p>${otros.length ? "Con este código se entra directo." : "Pásales el enlace: al abrirlo entran directamente."}</p></div><strong>${g.codigo}</strong><button class="am x" id="in"><b>Invitar</b></button></div>
-  <button class="x txt mt" id="sa">Salir del grupo</button></div></div>`;
+  <button class="x txt mt" id="sa">Salir del grupo</button>${g.dueno ? "" : '<button class="x txt" id="dg">Denunciar el nombre del grupo</button>'}</div></div>`;
+    if ($("#dg")) $("#dg").onclick = () => denuncia("grupo", g.nombre, id);
     $("#in").onclick = $("#in2").onclick = () => invita(g.nombre, g.codigo);
     {
       const l = $(".vst .yo"), o = $("#vt0");
@@ -6387,15 +6671,129 @@ ${G.em(e)}`);
     g.addEventListener("pointerup", suelta);
     g.addEventListener("pointercancel", suelta);
   });
-  const enApp = matchMedia("(display-mode:standalone)").matches || navigator.standalone, iOS = /iPhone|iPad/.test(navigator.userAgent) || navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  const enApp = Avisos.instalada;
   let pide = null;
+  const sonidos = () => `${[["musica", "Música", Son.musica], ["efectos", "Efectos", !Son.mudo], ...Son.callable ? [["siempre", "También en silencio", Son.siempre]] : []].map(([k, t, x]) => `<label><span>${t}</span><input type="checkbox" role="switch" data-sn="${k}" ${x ? "checked" : ""}></label>`).join("")}${Son.callable ? '<p class="soft">Suena aunque el iPhone esté en silencio. Si apagas el último, el juego respeta el silencio y puedes seguir con tu propia música.</p>' : ""}<button type="button" class="l x mt" data-pso>Probar el sonido</button><p class="soft" data-eso hidden></p>`;
+  const ataSon = (c, luego) => {
+    const pb = c.querySelector("[data-pso]"), es = c.querySelector("[data-eso]");
+    if (pb) pb.onclick = () => {
+      const m = Son.mudo;
+      if (m) Son.mudo = false;
+      Son.listo();
+      Son.bien(3);
+      Son.nota(523, 0.05, 0.5, 0.3);
+      Son.nota(784, 0.2, 0.7, 0.3);
+      setTimeout(() => {
+        if (m) Son.mudo = true;
+        const e = Son.estado();
+        es.hidden = false;
+        es.textContent = e.c === "running" ? "Tiene que haber sonado. Si no lo has oído, sube el volumen con los botones del móvil mientras juegas." : `El navegador no deja sonar (${e.c || "sin audio"}). Cierra la pestaña, ábrela otra vez y prueba de nuevo.`;
+      }, 1100);
+    };
+    c.querySelectorAll("[data-sn]").forEach((b) => b.onchange = () => {
+      const k = b.dataset.sn;
+      if (k === "musica") Son.musica = b.checked;
+      else if (k === "siempre") {
+        Son.siempre = b.checked;
+        Son.listo();
+        if (b.checked) Son.bien(1);
+      } else {
+        Son.mudo = !b.checked;
+        Son.listo();
+        if (b.checked) Son.bien(1);
+      }
+      luego == null ? void 0 : luego();
+    });
+  };
+  const globo = (t, c) => `<div class="glb" aria-hidden="true"><img src="icono-192.png" width="42" height="42" alt=""><span><small>Trotagol<i>ahora</i></small><b>${t}</b>${c}</span></div>`;
+  const SUBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.500M8 7l4-4 4 4M7 10H5.500v10.500h13V10H17"/></svg>', MASQ = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4ZM12 8.500v7M8.500 12h7"/></svg>';
+  const PIDE = { dia: ["Que no se te pase", "Los juegos de cada día, tu racha si peligra y las obras de tu club.", ["Paco ya ha abierto", "Los siete juegos de hoy están en la barra."]], obra: ["¿Te avisamos cuando acabe?", "La obra sigue aunque cierres. Te llega un aviso en cuanto terminen.", ["Obra terminada", "El gimnasio ya está a nivel 1."]] };
+  async function pideAvisos(que = "dia") {
+    const e = await Avisos.estado().catch(() => "nada"), [t, s, g] = PIDE[que] || PIDE.dia;
+    if (!["no", "instala"].includes(e)) return e;
+    Avisos.al.set("avn", Date.now());
+    if (e === "instala") {
+      const D = Avisos.dentroDe;
+      abre(`<h2>Llévalo en el móvil</h2><p class="mt0">Con su icono, a pantalla completa y con avisos. Se hace una vez.</p><div class="icn" aria-hidden="true"><i></i><i></i><span><img src="icono-192.png" width="62" height="62" alt="">Trotagol</span><i></i></div><ol class="pasos">${D ? `<li><i>${MASQ}</i><div><b>Sal de ${D}</b>Toca los tres puntos de arriba y elige «Abrir en ${Avisos.iOS ? "Safari" : "el navegador"}».</div></li>` : ""}${Avisos.iOS ? `<li><i>${SUBE}</i><div><b>Toca Compartir</b>Está en la barra de Safari. Si no lo ves, mira dentro de los tres puntos.</div></li><li><i>${MASQ}</i><div><b>Añadir a pantalla de inicio</b>Baja un poco en la lista hasta encontrarlo.</div></li><li><i><img src="icono-192.png" width="30" height="30" alt=""></i><div><b>Ábrelo desde el icono</b>Entra con tu cuenta y activa los avisos en tu perfil.</div></li>` : ""}</ol>`, "Entendido", "am");
+      return e;
+    }
+    abre(`<h2>${t}</h2><p class="mt0">${s}</p>${globo(...g)}<button class="am x mt2" id="av1"><b>Activar avisos</b><small>La hora la eliges tú</small></button>`, "Ahora no", "txt");
+    hoja.querySelector("#av1").onclick = async (b) => {
+      b = b.currentTarget;
+      b.disabled = true;
+      try {
+        const ok = await Avisos.activa(ini);
+        cierra();
+        vibra(30);
+        App.avisa(ok ? "Avisos puestos." : "Sin problema. Puedes activarlos en tu perfil.");
+        if ($("#avc") && ok) $("#avc").remove();
+        if ($("#avp")) pintaAvisos();
+      } catch (x) {
+        b.disabled = false;
+        App.avisa(x.message, 5e3);
+      }
+    };
+    return e;
+  }
+  async function ofrece(n, hechos) {
+    const u = +Avisos.al.get("avn") || 0;
+    if (Date.now() - u < 6048e5) return;
+    const e = await Avisos.estado().catch(() => "nada");
+    if (n !== turno || !["no", "instala"].includes(e) || !$("#avh")) return;
+    $("#avh").innerHTML = `<button class="fl0 favi" id="avc"><span class="vi"><img src="icono-192.png" width="54" height="54" alt=""><i class="num">1</i></span><span class="tx"><b>Que no se te pase</b><small>${e === "instala" ? "Ponlo en tu pantalla de inicio, con avisos" : "Un aviso con los juegos de cada día"}</small></span><u>Avisarme</u></button>`;
+    $("#avc").onclick = () => pideAvisos();
+    if (hechos > 1 && !u && !hoja.open && !document.querySelector(".bvn,.hcap,.ap0")) setTimeout(() => {
+      if (n === turno && !hoja.open && !document.querySelector(".bvn,.hcap,.ap0")) pideAvisos();
+    }, 1600);
+  }
+  const HORAS = Array.from({ length: 32 }, (_, i) => 480 + i * 30);
+  async function pintaAvisos() {
+    const c = $("#avp");
+    if (!c) return;
+    const n = turno, e = await Avisos.estado().catch(() => "nada");
+    if (n !== turno) return;
+    const bt = (t, k) => `<button class="p x mt" id="${k}">${t}</button>`;
+    if (e === "si") {
+      let a;
+      try {
+        a = await Avisos.ajustes();
+      } catch {
+        c.innerHTML = "<h3>Avisos</h3><p>No se han podido cargar.</p>";
+        return;
+      }
+      if (n !== turno) return;
+      c.innerHTML = `<h3>Avisos</h3>${[["dia", "Los juegos del día", a.dia], ["racha", "Mi racha, si se va a perder", a.racha], ["club", "Mi club: obras y ojeador", a.club]].map(([k, t, x]) => `<label><span>${t}</span><input type="checkbox" role="switch" data-aj="${k}" ${x ? "checked" : ""}></label>`).join("")}<label class="hra"><span>Los juegos, a las</span><select id="avr">${HORAS.map((h) => `<option value="${h}" ${h === a.hora ? "selected" : ""}>${Math.floor(h / 60)}:${dosDig(h % 60)}</option>`).join("")}</select></label><p class="soft">De noche no te molestamos.</p><button class="txt x" id="avq">Quitar los avisos de este móvil</button>`;
+      const pon = async (o) => {
+        try {
+          await Avisos.ajusta(o, ini);
+        } catch (x) {
+          App.avisa(x.message);
+        }
+      };
+      c.querySelectorAll("[data-aj]").forEach((b) => b.onchange = () => pon({ [b.dataset.aj]: b.checked }));
+      $("#avr").onchange = () => pon({ hora: +$("#avr").value }).then(() => App.avisa("Hora guardada."));
+      $("#avq").onclick = (x) => App.confirma(x.target, async () => {
+        await Avisos.quita();
+        Avisos.al.set("avn", Date.now());
+        pintaAvisos();
+        App.avisa("Avisos quitados.");
+      });
+    } else if (e === "no") {
+      c.innerHTML = `<h3>Avisos</h3><p>Los juegos de cada día, tu racha si peligra y las obras de tu club.</p>${bt("Activar avisos", "avk")}`;
+      $("#avk").onclick = () => pideAvisos();
+    } else if (e === "instala") {
+      c.innerHTML = `<h3>Icono y avisos</h3><p>Ponlo en tu pantalla de inicio y te avisará de los juegos de cada día.</p>${bt("Ver cómo se hace", "avk")}`;
+      $("#avk").onclick = () => pideAvisos();
+    } else if (e === "negado") c.innerHTML = `<h3>Avisos</h3><p>Los tienes apagados en el móvil. Se encienden en ${window.Nativo || enApp && Avisos.iOS ? "Ajustes, Notificaciones, Trotagol" : "los ajustes del navegador, en los permisos de esta página"}.</p>`;
+    else c.innerHTML = '<h3>Que no se te pase</h3><p>Añade un aviso diario a tu calendario. Puedes cambiar la hora allí.</p><a class="b x l mt" href="recordatorio.ics">Avisarme cada día</a>';
+  }
   addEventListener("beforeinstallprompt", (e) => {
     e.preventDefault();
     pide = e;
     const b = $("#ins");
     if (b) b.hidden = false;
   });
-  const instala = () => enApp || window.Capacitor ? "" : iOS ? `<div class="bloq mt"><h3>Llévalo como una app</h3><p class="mt">En Safari, pulsa Compartir ${ICO.compartir.replace("<svg", '<svg class="enl"')} y elige «Añadir a pantalla de inicio». Se abre a pantalla completa, con su icono.</p></div>` : `<div class="bloq mt" id="ins" ${pide ? "" : "hidden"}><h3>Llévalo como una app</h3><p class="mt">Se instala en un segundo y se abre a pantalla completa.</p><button class="p x mt" id="inb">Instalar Trotagol</button></div>`;
+  const instala = () => enApp || window.Nativo || Avisos.iOS ? "" : `<div class="bloq mt" id="ins" ${pide ? "" : "hidden"}><h3>Llévalo como una app</h3><p class="mt">Se instala en un segundo y se abre a pantalla completa.</p><button class="p x mt" id="inb">Instalar Trotagol</button></div>`;
   async function perfil() {
     var _a2, _b, _c;
     if (!$("#ck")) carga();
@@ -6409,20 +6807,20 @@ ${G.em(e)}`);
     }
     if (n !== turno) return;
     verRacha();
-    v.innerHTML = `${escena(ini.apodo, `${pl(ini.racha.dias, "día", "días")} de racha, ${pl(ini.cromos, "cromo", "cromos")}`, { cl: "yo", V: [[ini.apodo, "#1c5fc0", "#fff"]], dentro: `<div class="mia">${prenda(kitDe(ini.apodo, ini.camiseta))}</div><button class="am x" id="ck"><b>Diseñar mi camiseta</b><small>Es la que llevas en la clasificación</small></button>` })}<div class="w"><div class="dosc mt2">${[["favorito", "Mi favorito", "Elegir"], ["promesa", "Mi promesa", "Elegir"]].map(([q, t, b]) => `<div><h3>${t}</h3>${f[q] ? cromo(f[q]).replace("data-cr=", "data-x0=") : hueco("¿Quién?")}<button class="l x mt" data-q="${q}">${f[q] ? "Cambiar" : b}</button></div>`).join("")}</div><p class="soft mt">Los ve cualquiera que toque tu nombre en la clasificación.</p><h2 class="tit">Tu vitrina</h2><div class="vitr"><a href="#copa" class="${f.copas ? "" : "no"}"><img src="copa.webp" width="82" height="101" alt=""><b class="num">${f.copas || 0}</b><span>${f.copas === 1 ? "Copa" : "Copas"}</span></a><a href="#cofre">${cajon("oro", ((_a2 = ini.cofre) == null ? void 0 : _a2.abiertos) ? "ab" : "")}<b class="num">${((_b = ini.cofre) == null ? void 0 : _b.abiertos) || 0}</b><span>${((_c = ini.cofre) == null ? void 0 : _c.abiertos) === 1 ? "cofre abierto" : "cofres abiertos"}</span></a><a href="#album"><span class="mc">${cromo({ nombre: "", pais: "ESP", pos: "DEL", ano: 1995, nivel: 1, e: 3, id: 0 }).replace(/<button type="button"/, "<span").replace(/<\/button>/, "</span>").replace(/aria-label="[^"]*"/, 'aria-hidden="true"')}</span><b class="num">${f.especiales || 0}</b><span>${f.especiales === 1 ? "especial" : "especiales"}</span></a></div>${instala()}<div class="bloq mt"><h3>Que no se te pase</h3><p class="mt">Añade un aviso diario a tu calendario. Puedes cambiar la hora allí.</p><a class="b x l mt" href="recordatorio.ics">Avisarme cada día</a></div><div class="bloq mt snd"><h3>Sonido</h3>${[["musica", "Música", Son.musica], ["efectos", "Efectos", !Son.mudo]].map(([k, t, x]) => `<label><span>${t}</span><input type="checkbox" role="switch" data-sn="${k}" ${x ? "checked" : ""}></label>`).join("")}<p class="soft">Con el iPhone en silencio no suena nada.</p></div><form class="bloq mt" id="fa"><label for="na">Cambiar apodo</label><input id="na" maxlength="16" value="${esc(ini.apodo)}" autocomplete="off" required><p class="err mt" role="alert" hidden></p><button class="p x mt">Guardar apodo</button></form>
-  <a class="b l x mt" href="#reglas">Cómo se juega: el reglamento</a><button class="x mt" id="ce">Cerrar sesión</button><button class="x txt" id="bo">Borrar mi cuenta y mis datos</button>${pieLegal}</div>`;
+    v.innerHTML = `${escena(ini.apodo, `${pl(ini.racha.dias, "día", "días")} de racha, ${pl(ini.cromos, "cromo", "cromos")}`, { cl: "yo", V: [[ini.apodo, "#1c5fc0", "#fff"]], dentro: `<div class="mia">${prenda(kitDe(ini.apodo, ini.camiseta))}</div><button class="am x" id="ck"><b>Diseñar mi camiseta</b><small>Es la que llevas en la clasificación</small></button>` })}<div class="w"><div class="dosc mt2">${[["favorito", "Mi favorito", "Elegir"], ["promesa", "Mi promesa", "Elegir"]].map(([q, t, b]) => `<div><h3>${t}</h3>${f[q] ? cromo(f[q]).replace("data-cr=", "data-x0=") : hueco("¿Quién?")}<button class="l x mt" data-q="${q}">${f[q] ? "Cambiar" : b}</button></div>`).join("")}</div><p class="soft mt">Los ve cualquiera que toque tu nombre en la clasificación.</p><h2 class="tit">Tu vitrina</h2><div class="vitr"><a href="#copa" class="${f.copas ? "" : "no"}"><img src="copa.webp" width="82" height="101" alt=""><b class="num">${f.copas || 0}</b><span>${f.copas === 1 ? "Copa" : "Copas"}</span></a><a href="#cofre">${cajon("oro", ((_a2 = ini.cofre) == null ? void 0 : _a2.abiertos) ? "ab" : "")}<b class="num">${((_b = ini.cofre) == null ? void 0 : _b.abiertos) || 0}</b><span>${((_c = ini.cofre) == null ? void 0 : _c.abiertos) === 1 ? "cofre abierto" : "cofres abiertos"}</span></a><a href="#album"><span class="mc">${cromo({ nombre: "", pais: "ESP", pos: "DEL", ano: 1995, nivel: 1, e: 3, id: 0 }).replace(/<button type="button"/, "<span").replace(/<\/button>/, "</span>").replace(/aria-label="[^"]*"/, 'aria-hidden="true"')}</span><b class="num">${f.especiales || 0}</b><span>${f.especiales === 1 ? "especial" : "especiales"}</span></a></div><div class="bloq mt snd" id="avp"><h3>Avisos</h3><p class="soft">Un momento…</p></div>${instala()}<div class="bloq mt snd"><h3>Sonido</h3>${sonidos()}</div><form class="bloq mt" id="fa"><label for="na">Cambiar apodo</label><input id="na" maxlength="16" value="${esc(ini.apodo)}" autocomplete="off" required><p class="err mt" role="alert" hidden></p><button class="p x mt">Guardar apodo</button></form>
+  <a class="b l x mt" href="#reglas">Cómo se juega: el reglamento</a><div id="blq"></div><button class="x mt" id="ce">Cerrar sesión</button><button class="x txt" id="bo">Borrar mi cuenta y mis datos</button>${pieLegal}</div>`;
     envia($("#fa"), async () => {
       await Api.rpc("t_apodo", { nuevo: $("#na").value.trim() });
       await perfil();
       App.avisa("Apodo guardado.");
     });
-    $$("[data-sn]").forEach((b) => b.onchange = () => {
-      if (b.dataset.sn === "musica") Son.musica = b.checked;
-      else {
-        Son.mudo = !b.checked;
-        Son.listo();
-        if (b.checked) Son.bien(1);
-      }
+    ataSon(v);
+    pintaAvisos();
+    Api.rpc("t_bloqueados").then((L) => {
+      if (n !== turno || !L.length || !$("#blq")) return;
+      $("#blq").innerHTML = `<details class="bloq mt"><summary>Jugadores bloqueados (${L.length})</summary><ul class="bls">${L.map((x) => `<li><b>${esc(x.era)}</b><button class="l" data-db="${esc(x.era)}">Desbloquear</button></li>`).join("")}</ul></details>`;
+      $$("[data-db]").forEach((b) => b.onclick = () => bloquea(b.dataset.db, false));
+    }).catch(() => {
     });
     $("#ck").onclick = vestuario;
     $$("[data-q]").forEach((b) => b.onclick = () => eligeFutbolista(b.dataset.q, perfil));
@@ -6431,6 +6829,10 @@ ${G.em(e)}`);
       pide = null;
     };
     $("#ce").onclick = async () => {
+      await Avisos.quita().catch(() => {
+      });
+      if (window.Nativo) Avisos.al.set("av.no", null);
+      Avisos.olvida();
       await Api.sal();
       ini = null;
       ir("hoy");
@@ -6525,7 +6927,7 @@ ${G.em(e)}`);
     var _a2;
     return (_a2 = App.asoma) == null ? void 0 : _a2.call(App);
   });
-  const Hist = Historia({ v, $, $$, ir, carga, falla, viste, barra, quieto, espera, vibra, celebra, abre, cierra, hoja, comparte, mil, pl, DIVI, vistaDe, lugar, kitL, BAL, siete, sube1, yL, App, ls, pgHoy, aSubir, lineas, PUESTO, SITIO, TAM, TELAS, COLOR, TRAMAN, FORMAN, verRacha, get ini() {
+  const Hist = Historia({ v, $, $$, ir, carga, falla, viste, barra, quieto, espera, vibra, celebra, abre, cierra, hoja, comparte, mil, pl, DIVI, vistaDe, lugar, kitL, BAL, siete, sube1, yL, App, ls, pgHoy, aSubir, lineas, PUESTO, SITIO, TAM, TELAS, COLOR, TRAMAN, FORMAN, verRacha, pideAvisos, get ini() {
     return ini;
   }, set ini(x) {
     ini = x;
@@ -6581,9 +6983,40 @@ ${G.em(e)}`);
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden && ini && hoyMadrid() !== ini.fecha) location.reload();
   });
-  if ("serviceWorker" in navigator && location.protocol === "https:" && !window.Capacitor) navigator.serviceWorker.register("sw.js").catch(() => {
-  });
-  muda();
+  if ("serviceWorker" in navigator && !window.Nativo && (location.protocol === "https:" || window.PRUEBA_SW)) {
+    navigator.serviceWorker.register("sw.js").catch(() => {
+    });
+    navigator.serviceWorker.addEventListener("message", (e) => {
+      var _a2;
+      if ((_a2 = e.data) == null ? void 0 : _a2.ir) ir(e.data.ir);
+    });
+  }
+  if (window.Nativo) {
+    Nativo.atras(() => {
+      const c = [...document.querySelectorAll(".hcap,.bvn,.ap0,.fst,.pd0")].at(-1);
+      if (hoja.open) {
+        cierra();
+        return true;
+      }
+      const px = document.querySelector(".pd0 #px");
+      if (px) {
+        px.click();
+        return true;
+      }
+      if (c) return true;
+      const h = location.hash.slice(1) || "hoy";
+      if (["hoy", "portada", ""].includes(h) || !Api.dentro && h !== "crear" && h !== "entrar" && !h.startsWith("reglas") && h !== "mundial") return false;
+      if (/^juego|^cofre|^copa|^perfil|^reglas|^ayer|^historia|^album|^mundial|^grupos$|^crear|^entrar/.test(h)) ir("hoy");
+      else if (/^grupo-/.test(h)) ir("grupos");
+      else if (/^club|^postales|^pista/.test(h)) ir("historia");
+      else ir("hoy");
+      return true;
+    });
+    (Api.dentro ? Promise.resolve() : Api.recupera()).finally(() => {
+      muda();
+      Nativo.listo();
+    });
+  } else muda();
 })();
 </script>
 
